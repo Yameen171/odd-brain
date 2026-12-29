@@ -28,3 +28,9 @@ Before rendering, read the script as a bored stranger: at each line, is there a 
 | 13 | Why is the way home always shorter? | The obvious answer, knowing the road, is set up as true | It also happened on a different road back: expectations may explain it |
 | 14 | I'm going to describe you. Tell me if I'm right. | Reads out an eerily good description | Every single door got the same letter |
 | 15 LONG | Count the bounces. Don't lose count. | Viewer counts for real | Did you see what walked past? Rewind. Never mention it in the title or caption |
+
+## Long videos (over a minute): the money plan
+- **Now, until TikTok accepts the account into Creator Rewards:** 3 of the 15 each day are long (62 to 80 seconds). Target: 100,000 views in 30 days, about 220 a video at 15 a day.
+- **Once accepted:** raise to 6 a day if long videos hold viewers about as well as the short ones, then 8. Drop back if watch time falls. Only the owner applies or accepts terms.
+- **Shape:** 0 to 3s hook and open question; to 15s the viewer takes part; to 35s the story turns; to 55s the why, with a second question opened; the twist lands after 60s. Something new every 3 seconds. Never stretch a short idea.
+- **Best long ideas:** a test the viewer plays along with, or a famous experiment told as a story. Turn short videos with the best watch time into new, deeper long ones, with new scenes and script.
