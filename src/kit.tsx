@@ -11,7 +11,7 @@ export const clamp = {extrapolateLeft: "clamp", extrapolateRight: "clamp"} as co
 export const ease = {...clamp, easing: Easing.inOut(Easing.cubic)};
 export const easeOut = {...clamp, easing: Easing.out(Easing.cubic)};
 export type P = [number, number];
-export type Voice = {total: number; lines: {text: string; start: number; dur: number}[]};
+export type Voice = {total: number; lines: {text: string; start: number; dur: number; words?: number[]}[]};
 
 export const pop = (t: number, at: number, damping = 12, stiffness = 140) => t < at ? 0 : spring({frame: (t - at) * FPS, fps: FPS, config: {damping, stiffness}});
 export const ramp = (t: number, a: number, b: number, from = 0, to = 1) => interpolate(t, [a, b], [from, to], ease);
@@ -20,6 +20,7 @@ export const wobble = (t: number, at: number, size = 1, f = 24, d = 7) => t < at
 
 const weight = (w: string) => w.length + 1.5 + (/[.,?!]$/.test(w) ? 4 : 0);
 const timing = (line: Voice["lines"][number]) => {
+  const at = line.words; if (at) return line.text.split(" ").map((w, i) => ({w, start: at[i]})); // exact times from tools/say.py
   const words = line.text.split(" "), total = words.reduce((a, w) => a + weight(w), 0);
   let acc = 0;
   return words.map((w) => {
@@ -43,7 +44,7 @@ export const useFont = () => {
   }, [handle]);
 };
 
-export const Captions: React.FC<{t: number; voice: Voice}> = ({t, voice}) => {
+export const Captions: React.FC<{t: number; voice: Voice; box?: React.CSSProperties; edge?: number}> = ({t, voice, box, edge = 14}) => {
   const line = voice.lines.find((l) => t >= l.start - 0.05 && t < l.start + l.dur + 0.12);
   if (!line) return null;
   const timed = timing(line);
@@ -56,9 +57,9 @@ export const Captions: React.FC<{t: number; voice: Voice}> = ({t, voice}) => {
     return item;
   });
   return (
-    <div style={{position: "absolute", top: 1420, left: 90, right: 150, textAlign: "center", fontWeight: 900, fontSize: 80, lineHeight: 1.12, fontFamily: "Poppins, Montserrat, Arial, sans-serif"}}>
+    <div style={{position: "absolute", top: 1420, left: 90, right: 150, textAlign: "center", fontWeight: 900, fontSize: 80, lineHeight: 1.12, fontFamily: "Poppins, Montserrat, Arial, sans-serif", ...box}}>
       {paged.filter((w) => w.page === paged[active].page).map((w) => (
-        <span key={w.i} style={{display: "inline-block", scale: String(w.i === active ? interpolate(t - w.start, [0, 0.07, 0.18], [0.9, 1.12, 1.04], clamp) : 1), margin: "0 12px", color: w.i === active ? YELLOW : "white", WebkitTextStroke: `14px ${INK}`, paintOrder: "stroke fill"}}>{w.w}</span>
+        <span key={w.i} style={{display: "inline-block", scale: String(w.i === active ? interpolate(t - w.start, [0, 0.07, 0.18], [0.9, 1.12, 1.04], clamp) : 1), margin: "0 12px", color: w.i === active ? YELLOW : "white", WebkitTextStroke: `${edge}px ${INK}`, paintOrder: "stroke fill"}}>{w.w}</span>
       ))}
     </div>
   );
@@ -99,8 +100,8 @@ export const Face: React.FC<{t: number; look?: P; mood?: Mood; blinkSeed?: numbe
 };
 
 // The Odd Brain guy, posed by where his hands and feet are. Origin is the floor between his feet; faces right.
-export type GuyProps = {t: number; x: number; y?: number; s?: number; flip?: boolean; hip?: P; footN?: P; footF?: P; handN?: P; handF?: P; bendN?: 1 | -1; bendF?: 1 | -1; lean?: number; tilt?: number; look?: P; mood?: Mood; hair?: number; shadow?: boolean; held?: React.ReactNode; heldF?: React.ReactNode; shirt?: React.ReactNode; shoeN?: string; shoeF?: string};
-export const Guy: React.FC<GuyProps> = ({t, x, y = FLOOR, s = 1, flip = false, hip = [0, -205], footN = [22, -20], footF = [-22, -20], handN = [34, -214], handF = [-20, -214], bendN = 1, bendF = 1, lean = 0, tilt = 0, look = [0, 0], mood, hair = 0, shadow = true, held, heldF, shirt, shoeN = CREAM, shoeF = CREAM}) => {
+export type GuyProps = {t: number; x: number; y?: number; s?: number; flip?: boolean; hip?: P; footN?: P; footF?: P; handN?: P; handF?: P; bendN?: 1 | -1; bendF?: 1 | -1; lean?: number; tilt?: number; look?: P; mood?: Mood; hair?: number; shadow?: boolean; held?: React.ReactNode; heldF?: React.ReactNode; shirt?: React.ReactNode; shoeN?: string; shoeF?: string; hat?: React.ReactNode; suit?: {body: string; dark: string; lite: string; near: string; far: string}};
+export const Guy: React.FC<GuyProps> = ({t, x, y = FLOOR, s = 1, flip = false, hip = [0, -205], footN = [22, -20], footF = [-22, -20], handN = [34, -214], handF = [-20, -214], bendN = 1, bendF = 1, lean = 0, tilt = 0, look = [0, 0], mood, hair = 0, shadow = true, held, heldF, shirt, shoeN = CREAM, shoeF = CREAM, hat, suit = {body: CORAL, dark: "#dd4f33", lite: "#ff9a7d", near: "#ff8a6e", far: "#d94f31"}}) => {
   const breathe = Math.sin(t * 2.6) * 2;
   const h: P = [hip[0], hip[1] + breathe * 0.6];
   const sh: P = [0, -345 + breathe];
@@ -111,11 +112,11 @@ export const Guy: React.FC<GuyProps> = ({t, x, y = FLOOR, s = 1, flip = false, h
         <g key={i}><Limb pts={[h, ik(h, ft, 92, 96, -1), ft]} c={c} w={42} o={LINE} /><path d="M-20 -14H14Q42 -10 42 14H-20Z" fill={shoe} stroke={INK} strokeWidth={LINE} strokeLinejoin="round" transform={`translate(${ft[0]} ${ft[1] + 6})`} /></g>
       ))}
       <g transform={`translate(${hip[0]} ${hip[1] + 205}) rotate(${lean} 0 -190)`}>
-        <Limb pts={[sh, ik(sh, handF, 70, 70, bendF), handF]} c="#d94f31" w={36} o={LINE} />
+        <Limb pts={[sh, ik(sh, handF, 70, 70, bendF), handF]} c={suit.far} w={36} o={LINE} />
         <g transform={`translate(${handF[0]} ${handF[1]})`}>{heldF}<circle r={20} fill="#e0a577" stroke={INK} strokeWidth={LINE} /></g>
-        <rect x={-62} y={-392 + breathe} width={124} height={238 - breathe} rx={58} fill={CORAL} stroke={INK} strokeWidth={LINE * 2} paintOrder="stroke" />
-        <path d={`M-62 -330A58 58 0 0 1 -20 ${-388 + breathe}V-160Q-62 -170 -62 -215Z`} fill="#dd4f33" />
-        <path d={`M38 ${-372 + breathe}Q50 -352 50 -318`} stroke="#ff9a7d" strokeWidth={11} fill="none" strokeLinecap="round" />
+        <rect x={-62} y={-392 + breathe} width={124} height={238 - breathe} rx={58} fill={suit.body} stroke={INK} strokeWidth={LINE * 2} paintOrder="stroke" />
+        <path d={`M-62 -330A58 58 0 0 1 -20 ${-388 + breathe}V-160Q-62 -170 -62 -215Z`} fill={suit.dark} />
+        <path d={`M38 ${-372 + breathe}Q50 -352 50 -318`} stroke={suit.lite} strokeWidth={11} fill="none" strokeLinecap="round" />
         {shirt}
         <path d="M-22 -414V-380Q0 -364 22 -380V-414Z" fill="#d1935f" stroke={INK} strokeWidth={LINE} strokeLinejoin="round" />
         <g transform={`translate(0 ${breathe}) rotate(${tilt - lean * 0.5} 0 -400)`}>
@@ -124,8 +125,9 @@ export const Guy: React.FC<GuyProps> = ({t, x, y = FLOOR, s = 1, flip = false, h
           <g transform="translate(50 -470)"><Face t={t} look={look} mood={mood} /></g>
           <path d="M-90 -470A90 90 0 0 1 80 -518Q20 -502 -20 -522Q-40 -470 -90 -470Z" fill={INK} stroke={INK} strokeWidth={LINE} strokeLinejoin="round" /><path d="M-52 -530Q-24 -556 14 -552" stroke="#4d4a86" strokeWidth={11} fill="none" strokeLinecap="round" />
           <path d="M-14 -556Q-34 -604 6 -612Q-6 -590 20 -558Z" fill={INK} transform={`rotate(${hair - lean * 1.5} 0 -556)`} />
+          {hat && <g transform={`translate(-6 -545) rotate(${hair * 0.35})`}>{hat}</g>}
         </g>
-        <Limb pts={[sh, ik(sh, handN, 70, 70, bendN), handN]} c="#ff8a6e" w={36} o={LINE} />
+        <Limb pts={[sh, ik(sh, handN, 70, 70, bendN), handN]} c={suit.near} w={36} o={LINE} />
         <g transform={`translate(${handN[0]} ${handN[1]})`}>{held}<circle r={21} fill="#f3b98b" stroke={INK} strokeWidth={LINE} /></g>
       </g>
     </g>

@@ -7,7 +7,8 @@ D="$HOME/.cache/kokoro"; mkdir -p "$D"
 [ -d "$D/venv" ] || python3 -m venv "$D/venv"
 "$D/venv/bin/pip" -q install kokoro-onnx soundfile
 B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
-for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s "$D/$f" ] || { curl -sSfL -o "$D/$f.part" "$B/$f"; mv "$D/$f.part" "$D/$f"; }; done
+mkdir -p "$D/timed"; [ -s "$D/timed/model.onnx" ] || { curl -sSfL -o "$D/timed/m.part" https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX-timestamped/resolve/main/onnx/model.onnx; mv "$D/timed/m.part" "$D/timed/model.onnx"; } # same voice, reports word times
+for f in voices-v1.0.bin; do [ -s "$D/$f" ] || { curl -sSfL -o "$D/$f.part" "$B/$f"; mv "$D/$f.part" "$D/$f"; }; done
 # Animation references, pinned to reviewed versions. Read them for ideas and technique; our own look stays.
 R="$HOME/.cache/odd-brain-refs"; mkdir -p "$R" "$HOME/.claude/skills"
 get() { # repo commit
