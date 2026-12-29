@@ -15,7 +15,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 6. One of these is bouba, one is kiki (posted)
 7. A song is stuck in your head (posted)
 8. LONG: You have a hole in your vision right now (posted) [clean]
-9. The first night somewhere new is bad [cinematic]
+9. The first night somewhere new is bad (posted) [cinematic]
 10. LONG: You'd give a wrong answer to fit in [clean]
 11. Losing £10 hurts more than finding it feels good [character]
 12. Your phone didn't buzz [clean]
@@ -98,7 +98,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 ## 7. Sleep and dreams
 - [ ] Your brain cleans up at night | sleep and waste clearance (M) | tiny night cleaners
 - [ ] You forget most dreams by breakfast | dream forgetting | sandcastle and tide
-- [ ] The first night somewhere new is bad | first-night effect | half his brain stands guard
+- [x] The first night somewhere new is bad | first-night effect | half his brain stands guard
 - [ ] Learning continues while you sleep | memory consolidation | librarian on night shift
 - [ ] Why naps make you groggy | sleep inertia | brain boots up at 3%
 - [ ] Some people know they're dreaming | lucid dreaming | takes the director's chair
