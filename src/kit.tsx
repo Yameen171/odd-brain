@@ -146,3 +146,19 @@ export const Brain: React.FC<{t: number; x: number; y: number; s?: number; squas
     </g>
   );
 };
+
+// A shot that lives from `a` to `b` and arrives with a transition. Keep the previous shot alive for `over` seconds.
+export const Shot: React.FC<{t: number; a: number; b: number; enter?: "cut" | "slide" | "slideL" | "iris" | "drop"; over?: number; cx?: number; cy?: number; children: React.ReactNode}> = ({t, a, b, enter = "cut", over = 0.4, cx = 540, cy = 860, children}) => {
+  if (t < a || t >= b) return null;
+  const id = `s${Math.round(a * 1000)}`;
+  const u = enter === "cut" ? 1 : interpolate(t, [a, a + over], [0, 1], ease);
+  const move = enter === "slide" ? `translate(${(1 - u) * 1080} 0)` : enter === "slideL" ? `translate(${(u - 1) * 1080} 0)` : enter === "drop" ? `translate(0 ${(pop(t, a, 15, 120) - 1) * 1920})` : undefined;
+  return (
+    <g transform={move}>
+      <clipPath id={id}>{enter === "iris" ? <circle cx={cx} cy={cy} r={u * 1450} /> : <rect y={enter === "drop" ? -400 : 0} width={1080} height={enter === "drop" ? 2320 : 1920} />}</clipPath>
+      <g clipPath={`url(#${id})`}>{children}</g>
+    </g>
+  );
+};
+// Camera: look at (x, y) with zoom z
+export const Cam: React.FC<{x?: number; y?: number; z?: number; r?: number; children: React.ReactNode}> = ({x = 540, y = 960, z = 1, r = 0, children}) => <g transform={`translate(540 960) scale(${z}) rotate(${r}) translate(${-x} ${-y})`}>{children}</g>;
