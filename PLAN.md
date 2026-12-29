@@ -18,7 +18,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 9. The first night somewhere new is bad (posted) [cinematic]
 10. LONG: You'd give a wrong answer to fit in (posted) [clean]
 11. Losing £10 hurts more than finding it feels good (posted) [character]
-12. Your phone didn't buzz [clean]
+12. Your phone didn't buzz (posted) [clean]
 13. A new route home feels longer [cinematic]
 14. LONG: That horoscope is about everyone [cinematic]
 15. LONG: You can miss a gorilla [character]
@@ -74,7 +74,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 ## 5. Your body fooled you
 - [x] You can't tickle yourself | self-prediction | brain cancels the tickle with a stamp
 - [ ] A fake hand can feel like yours | rubber hand illusion | rubber hand gets high-fived
-- [ ] Your phone didn't buzz | phantom vibrations | pocket ghost
+- [x] Your phone didn't buzz | phantom vibrations | pocket ghost
 - [ ] The dot that is also a rabbit | cutaneous rabbit illusion | tiny rabbit hops up an arm
 - [ ] Holding your nose changes the flavour | smell and taste | apple and onion swap costumes
 - [ ] That jolt as you fall asleep | hypnic jerk | trips off a pavement in bed
