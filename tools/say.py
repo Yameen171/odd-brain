@@ -8,4 +8,4 @@ for l in lines:
     a,sr=k.create(l,voice=voice,speed=1.08,lang='en-us')
     meta.append(dict(text=l,start=t,dur=len(a)/sr)); g=np.zeros(int(sr*.12),dtype=a.dtype)
     parts+= [a,g]; t+=(len(a)+len(g))/sr
-a=np.concatenate(parts); sf.write(out+'.wav',a,sr); json.dump(dict(total=t,lines=meta),open(out+'.json','w'),indent=1); print(t,meta,abs(a).max())
+a=np.concatenate(parts); sf.write(out+'.wav',a,sr); os.system(f'ffmpeg -v error -y -i {out}.wav -af acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=7 -ar 48000 {out}.n.wav && mv {out}.n.wav {out}.wav'); json.dump(dict(total=t,lines=meta),open(out+'.json','w'),indent=1); print(t,meta,abs(a).max())
