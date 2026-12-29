@@ -1,0 +1,30 @@
+# Keeping people watching
+
+Rules for every script:
+1. **First 2 seconds:** speak to the viewer, with movement already happening. No greeting, no "did you know", no naming the effect.
+2. **Open a question** in the first line and do not answer it until late. Say or show that there is something still to come.
+3. **Make them do something** where the topic allows: guess, choose, test, count.
+4. **Something new every 2 to 3 seconds:** a new action, reveal or camera move that means something.
+5. **The best bit goes last.** The explanation sits in the middle; the twist is the final line. No summary, no "follow for more".
+6. **Loop:** the last frame and line lead back into the first where it feels natural.
+7. The caption never gives away the twist. End it with a question people want to answer.
+8. Cut any line that could be removed without being missed.
+Before rendering, read the script as a bored stranger: at each line, is there a reason to stay? If not, rewrite it. Facts below come from memory: check every one against sources and change the script if they do not hold up.
+
+## 29 December
+| # | First line | Kept open until the end | Twist |
+|---|---|---|---|
+| 2 | Try to tickle yourself. Go on. It won't work. | What your brain is blocking, and whether anything gets round it | Researchers got round it with a robot that added a tiny delay |
+| 3 | The medium popcorn isn't really there for you to buy. | So why is it on the menu? | Take it away and the large stops looking like a bargain. Check failed replications |
+| 4 | You spilled coffee on your shirt. How many people noticed? | Viewer guesses a number | In a study of an embarrassing T-shirt, far fewer noticed than the wearer guessed |
+| 5 LONG | Remember these words. There's a trap. | List linked to sleep, without that word; story about planted memories runs in between | Was "sleep" on the list? Many people remember it. It was never there |
+| 6 | One of these is called Bouba. Which one? | Did you pick the same as everyone else? | Most people do, even across many languages |
+| 7 | This song has been in your head for three hours. | How do you get it out? | Whatever the evidence supports, such as the chewing gum study, worded carefully. Never use a real song |
+| 8 | There's a hole in your vision. I'll prove it. | Working test: cover an eye, look at the cross, move the phone | The dot vanishes, and the brain had been filling the gap all along |
+| 9 | Half your brain doesn't trust hotels. | Why the first night is bad | In a sleep study one side stayed more alert the first night, as if on guard |
+| 10 LONG | Which line matches? Easy. Now everyone says you're wrong. | Would you stick to your answer? | One person agreeing with you changes almost everything |
+| 11 | Heads, you win ten pounds. Tails, you lose ten. Playing? | Why a fair bet feels unfair | How big the win has to be before many people say yes |
+| 12 | Your phone just buzzed. Check it. | It didn't, so what did you feel? | The brain expects the buzz so much that it reads other sensations as one |
+| 13 | Why is the way home always shorter? | The obvious answer, knowing the road, is set up as true | It also happened on a different road back: expectations may explain it |
+| 14 | I'm going to describe you. Tell me if I'm right. | Reads out an eerily good description | Every single door got the same letter |
+| 15 LONG | Count the bounces. Don't lose count. | Viewer counts for real | Did you see what walked past? Rewind. Never mention it in the title or caption |
