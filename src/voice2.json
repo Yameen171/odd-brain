@@ -1,0 +1,25 @@
+{
+ "total": 16.501333333333335,
+ "lines": [
+  {
+   "text": "You walk into a room, and forget why you're there.",
+   "start": 0,
+   "dur": 2.6666666666666665
+  },
+  {
+   "text": "It might not be your memory. It might be the doorway.",
+   "start": 2.7866666666666666,
+   "dur": 3.136
+  },
+  {
+   "text": "One study found that walking through a door can make you more likely to forget.",
+   "start": 6.042666666666666,
+   "dur": 4.544
+  },
+  {
+   "text": "The idea is, your brain treats the new room as a new scene, and files the old one away.",
+   "start": 10.706666666666667,
+   "dur": 5.674666666666667
+  }
+ ]
+}
