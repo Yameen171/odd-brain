@@ -1,0 +1,126 @@
+# 100-video plan
+
+Three a day, about five weeks. Take one from a different series each time so the feed never looks repetitive. Tick each off when posted.
+**(M)** = evidence is mixed or often exaggerated: say so in the video, or skip it. Every topic still gets a fresh source check before it is made.
+
+Format: hook line | what it is | main visual idea
+
+## 1. Memory glitches
+- [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
+- [ ] You remember things that never happened | false memories | photo album redraws itself
+- [ ] Why you can't forget unfinished tasks | Zeigarnik effect (M) | sticky notes chase him down the street
+- [ ] The word is on the tip of your tongue | tip-of-the-tongue state | fishing for a word that keeps slipping the hook
+- [ ] You only remember the start and the end | serial position effect | train whose middle carriages fade
+- [ ] Googling it makes you forget it | digital amnesia (M) | brain hands boxes to a phone
+- [ ] A smell just threw you back ten years | odour and memory | scent trail pulls him through a time tunnel
+- [ ] Your brain edits a memory each time you open it | reconsolidation | video editor cutting old film
+- [ ] Why you can't remember being a baby | childhood amnesia | library with an empty first shelf
+- [ ] Cramming feels like it works | spacing effect | bucket with a hole vs slow drip
+
+## 2. Your eyes are lying
+- [ ] You have a hole in your vision right now | blind spot | viewer test with a dot that vanishes
+- [ ] You can miss a gorilla | inattentional blindness | huge odd thing strolls behind the action
+- [ ] The whole room changed and you didn't notice | change blindness | background swaps, then a reveal
+- [ ] Why you see faces in plug sockets | pareidolia | house, car and socket all pull faces
+- [ ] The first tick of a clock lasts too long | stopped-clock illusion | second hand freezes and sweats
+- [ ] These two greys are the same | brightness contrast | strip slides across to prove it
+- [ ] The moon isn't bigger, your brain is guessing | moon illusion | moon shrinks beside a ruler
+- [ ] Stare here, then look away | afterimages | viewer test with colour flip
+- [ ] What you see changes what you hear | McGurk effect | two mouths, one sound
+- [ ] A still picture that moves | motion illusions | pattern drifts as he stares, dizzy
+
+## 3. Bad decisions
+- [ ] You paid, so you stay | sunk cost | drags a growing anchor out of a cinema
+- [ ] The middle price is a trick | decoy effect | popcorn sizes hold auditions
+- [ ] The first number you hear traps you | anchoring | number nails his shoe to the floor
+- [ ] Losing £10 hurts more than finding it feels good | loss aversion | lopsided seesaw
+- [ ] You love it because you built it | IKEA effect | hugs a wobbly chair
+- [ ] It's worth more once it's yours | endowment effect | mug grows a crown when he holds it
+- [ ] Too many options, no choice | choice overload (M) | wall of jam closes in
+- [ ] You think it won't take long | planning fallacy | calendar pages bury him
+- [ ] A coin doesn't remember | gambler's fallacy | coin shrugs
+- [ ] Why you picked the easy default | default effect | conveyor belt carries him along
+
+## 4. Other people
+- [ ] Nobody noticed your stain | spotlight effect | spotlight clicks off, crowd on phones
+- [ ] More people, less help | bystander effect (M) | everyone looks at everyone else
+- [ ] Yawning is contagious | contagious yawning | yawn hops from head to head
+- [ ] You copy people without knowing | chameleon effect (M) | mirror-image café scene
+- [ ] One mistake can make you more likeable | pratfall effect (M) | perfect statue trips, crowd warms
+- [ ] You like it because you've seen it before | mere exposure effect | shy creature moves closer daily
+- [ ] Ask for a small favour first | foot-in-the-door | tiny door, then bigger doors
+- [ ] You'd give a wrong answer to fit in | Asch conformity | row of heads turn at once
+- [ ] They did you a favour, so now they like you | Ben Franklin effect (M) | borrowed book grows a heart
+- [ ] You think they're rude; you were just busy | attribution error | same scene, two captions
+
+## 5. Your body fooled you
+- [ ] You can't tickle yourself | self-prediction | brain cancels the tickle with a stamp
+- [ ] A fake hand can feel like yours | rubber hand illusion | rubber hand gets high-fived
+- [ ] Your phone didn't buzz | phantom vibrations | pocket ghost
+- [ ] The dot that is also a rabbit | cutaneous rabbit illusion | tiny rabbit hops up an arm
+- [ ] Holding your nose changes the flavour | smell and taste | apple and onion swap costumes
+- [ ] That jolt as you fall asleep | hypnic jerk | trips off a pavement in bed
+- [ ] Smiling might lift your mood, slightly | facial feedback (M) | puppet strings on his cheeks
+- [ ] Red drink tastes sweeter | colour and flavour | paint tips into a glass
+- [ ] Crunchier sound, fresher crisp | sonic chip effect | headphones on a crisp
+- [ ] You feel watched, but are you? | gaze detection (M) | paintings blink
+
+## 6. Time is weird
+- [ ] Years go faster as you age | time perception (M) | birthday cakes on a speeding belt
+- [ ] A new route home feels longer | return trip effect | road stretches, then snaps back
+- [ ] A watched kettle takes ages | attention and time | kettle naps
+- [ ] Slow motion in a scare happens afterwards | memory density | falling clip expands in the edit
+- [ ] Future you is a stranger | future self (M) | pushes chores at an older him
+- [ ] Holidays end and feel short | holiday paradox | fast week, thick album
+- [ ] You live a moment in the past | processing delay | his reflection lags
+- [ ] Fun makes hours vanish | flow | clock hands spin off
+- [ ] Deadlines wake you up | goal gradient | finish line pulls like a magnet
+- [ ] The last bit decides how you remember it | peak-end rule | roller coaster report card
+
+## 7. Sleep and dreams
+- [ ] Your brain cleans up at night | sleep and waste clearance (M) | tiny night cleaners
+- [ ] You forget most dreams by breakfast | dream forgetting | sandcastle and tide
+- [ ] The first night somewhere new is bad | first-night effect | half his brain stands guard
+- [ ] Learning continues while you sleep | memory consolidation | librarian on night shift
+- [ ] Why naps make you groggy | sleep inertia | brain boots up at 3%
+- [ ] Some people know they're dreaming | lucid dreaming | takes the director's chair
+- [ ] Your dream uses today's leftovers | day residue | dream chef raids the fridge
+- [ ] You can't sleep because you're trying to | sleep effort | sheep hold a meeting
+- [ ] Late light moves your body clock | light and circadian rhythm | phone drags the sun up
+- [ ] Teens really do run late | adolescent body clock | two clocks argue
+
+## 8. Words and numbers
+- [ ] One of these is bouba, one is kiki | bouba/kiki effect | round and spiky characters
+- [ ] Say the colour, not the word | Stroop effect | viewer test
+- [ ] A word repeated stops being a word | semantic satiation | word melts
+- [ ] You just learned a word; now it's everywhere | frequency illusion | word peeks from corners
+- [ ] It rhymes, so it feels true | rhyme as reason | two signs, one dances
+- [ ] You read it even when you try not to | automatic reading | sign shouts at him
+- [ ] £9.99 is not £9 | left-digit effect | first digit hogs the stage
+- [ ] Heard often enough, it feels true | illusory truth | parrot becomes a professor
+- [ ] Your brain skips the the mistake | proofreading blindness | viewer test
+- [ ] Your name cuts through any noise | cocktail party effect | name flies through a crowd
+
+## 9. Focus and habits
+- [ ] You aren't multitasking | task switching | juggler swaps hats
+- [ ] A song is stuck in your head | earworms | tiny band moves in
+- [ ] Don't think of a white bear | ironic process | bear refuses to leave
+- [ ] Your mind wanders a lot | mind wandering | balloon head drifts off
+- [ ] You drove home and don't remember it | automatic behaviour | autopilot in a tiny cap
+- [ ] Make a plan with "if" | implementation intentions | dominoes set in advance
+- [ ] Habits take longer than 21 days | habit formation | 21 sign crossed out, path wears in
+- [ ] Mondays make you want a fresh start | fresh start effect | sweeps last week off a cliff
+- [ ] The reward is in the wanting | anticipation | parcel better before opening
+- [ ] Just start for five minutes | task starting (M) | boulder that rolls once nudged
+
+## 10. Confidence tricks
+- [ ] You don't know how a zip works | illusion of explanatory depth | tries to draw a bike
+- [ ] Knowing it makes you bad at explaining it | curse of knowledge | taps a tune nobody hears
+- [ ] Most people think they're better than average | better-than-average effect | crowded top step
+- [ ] The least skilled can feel most sure | Dunning-Kruger (M) | tiny hill, huge flag
+- [ ] You knew it all along, didn't you? | hindsight bias | rewrites his own prediction
+- [ ] You look for proof you're right | confirmation bias | detective with one-colour glasses
+- [ ] That horoscope is about everyone | Barnum effect | same letter to every door
+- [ ] You trust one good trait too far | halo effect | halo polishes everything
+- [ ] Bad news sticks harder | negativity bias | velcro and teflon
+- [ ] You can spot everyone's bias but yours | bias blind spot | mirror goes foggy
