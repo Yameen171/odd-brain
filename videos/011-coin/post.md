@@ -8,3 +8,5 @@ Sources:
 - https://www.kitces.com/blog/loss-aversion-pain-loom-larger-than-gain-gal-rucker-journal-psychology/
 - https://undark.org/2021/11/15/among-social-scientists-a-vigorous-debate-over-loss-aversion/
 - https://pure.mpg.de/pubman/item/item_3157665_8/component/file_3162698/id10008368.pdf
+
+TikTok: https://www.tiktok.com/@a4xdxc/video/7724730835080957223

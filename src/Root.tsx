@@ -10,6 +10,7 @@ import {BlindspotComposition} from "./Blindspot";
 import {HotelComposition} from "./Hotel";
 import {LinesComposition} from "./Lines";
 import {CoinComposition} from "./Coin";
+import {BuzzComposition} from "./Buzz";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -24,6 +25,7 @@ export const RemotionRoot: React.FC = () => (
     <HotelComposition />
     <LinesComposition />
     <CoinComposition />
+    <BuzzComposition />
     <Avatars />
   </>
 );
