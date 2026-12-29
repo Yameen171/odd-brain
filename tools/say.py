@@ -5,6 +5,7 @@ out,voice,*lines=sys.argv[1:]
 k=Kokoro(D+'/kokoro-v1.0.onnx',D+'/voices-v1.0.bin')
 parts=[];t=0;meta=[]
 for l in lines:
+    if l.startswith('pause:'): g=np.zeros(int(24000*float(l[6:])),dtype=np.float32); parts.append(g); t+=len(g)/24000; continue  # 'pause:2.5' adds silence
     a,sr=k.create(l,voice=voice,speed=1.08,lang='en-us')
     meta.append(dict(text=l,start=t,dur=len(a)/sr)); g=np.zeros(int(sr*.12),dtype=a.dtype)
     parts+= [a,g]; t+=(len(a)+len(g))/sr

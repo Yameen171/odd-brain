@@ -8,3 +8,5 @@ Sources:
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC8591387
 - https://www.npr.org/2026/02/19/nx-s1-5717039/baby-chicks-link-certain-sounds-with-shapes-just-like-humans-do
 - https://www.scientificamerican.com/article/baby-chicks-pass-the-bouba-kiki-test-challenging-a-theory-of-language/
+
+TikTok: https://www.tiktok.com/@a4xdxc/video/7724652903570443559

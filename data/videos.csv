@@ -1,8 +1,8 @@
-id,topic,posted_utc,seconds,hook_type,viewer_does,ending
-001,doorway,2026-12-29T03:51,17,relatable question,nothing,explanation
-002,tickle,2026-12-29T05:20,23,dare,tries it,robot twist
-003,decoy,2026-12-29T06:25,64,secret,chooses,mixed evidence then challenge
-004,stain,2026-12-29T07:18,27,embarrassing moment,guesses a number,hidden detail reveal
-005,memory,2026-12-29T08:23,64,warning,remembers a list,trap reveal
-006,bouba,2026-12-29T09:18,30,pick one,chooses,baby chick twist
-007,earworm,2026-12-29T10:18,31,prank on viewer,listens,unfinished tune
+id,topic,posted_utc,seconds,hook_type,viewer_does,ending,style
+001,doorway,2026-12-29T03:51,17,relatable question,nothing,explanation,character
+002,tickle,2026-12-29T05:20,23,dare,tries it,robot twist,character
+003,decoy,2026-12-29T06:25,64,secret,chooses,mixed evidence then challenge,character
+004,stain,2026-12-29T07:18,27,embarrassing moment,guesses a number,hidden detail reveal,character
+005,memory,2026-12-29T08:23,64,warning,remembers a list,trap reveal,character
+006,bouba,2026-12-29T09:18,30,pick one,chooses,baby chick twist,character
+007,earworm,2026-12-29T10:18,31,prank on viewer,listens,unfinished tune,character
