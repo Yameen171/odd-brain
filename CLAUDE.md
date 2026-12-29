@@ -1,6 +1,6 @@
 # Odd Brain: how to make and post a video
 
-One vertical animated video about a surprising brain or psychology fact. Every video goes to TikTok and then to YouTube Shorts. YouTube starts once the connected channel has been confirmed as the right one.
+One vertical animated video about a surprising brain or psychology fact. These go to TikTok. YouTube gets one 10-minute story a day.
 
 ## Steps
 1. Run `tools/setup.sh`.
@@ -18,7 +18,7 @@ One vertical animated video about a surprising brain or psychology fact. Every v
 8. Save to `videos/NNN-topic/video.mp4` with a `post.md` (caption and sources). Commit and push to main. Under 100 MB.
 9. Check the raw.githubusercontent.com link returns the same file, then post once with Windsor.ai `tiktok_organic_create_video_post`, `is_ai_generated: false`: TikTok's Creator Academy does not require the label for stylised cartoons with generic text-to-speech. Set it to true if a video ever has realistic people or scenes, or a voice that sounds like a real known person.
 10. Confirm the video appears on the account, and record its link in `post.md`.
-11. YouTube: upload the same file once with Windsor.ai `youtube_upload_video`: `privacy_status: public`, `made_for_kids: false`, a hook title under 70 characters, and the caption and sources as the description. Record the link in `post.md`. Same daily total as TikTok: at most 15 in any 24 hours. If the quota or upload limit is used up, stop trying for this run and send the oldest missing video in a later run, at most two YouTube uploads per run. YouTube trouble never holds up TikTok. **Confirmed 29 December: the connected channel is the owner's. The current Windsor.ai plan allows only 1 YouTube upload a day (resets 08:00 UK time in winter).** So, unless the owner upgrades: one upload a day, in the first run after 08:00, choosing the not yet uploaded video with the best TikTok watch time. On a day with a weekly long video, that video gets the slot. Do not keep retrying after the refusal, and do not buy a plan.
+11. YouTube (changed by the owner, 29 December): YouTube allows one upload a day, and it is the **daily 10-minute story** (see below), not a copy of a TikTok. In the first run after 08:00 UK, upload that day's finished story with Windsor.ai `youtube_upload_video`: private with `publish_at` 17:00 UK that day, `made_for_kids: false`, a hook title under 70 characters, a description with the sources. Check the action history first so nothing goes up twice, and record the link in its `post.md`. If no story passed its checks, upload that day's best TikTok as a public Short instead by 17:00, and tell the owner why. YouTube trouble never holds up TikTok. The connected channel was confirmed as the owner's on 29 December.
 
 ## Choosing ideas (once a day, in the first run, before making that day's first video)
 Write the day's running order in `PLAN.md` from four sources, best evidence first:
@@ -56,13 +56,14 @@ Before recording any script, check it three ways: is every fact right, would a b
 - Never delete posts, reply to comments, spend money or change the account.
 - This repository is public: no emails, account ids, passwords or private details.
 
-## Weekly YouTube video (separate from the 15 a day)
-- One a week, about 10 minutes (9 to 10:30), 1920x1080, YouTube only, on the confirmed channel. The owner's idea (29 December): **one true, gripping story** about a landmark, a building or a piece of history, not a list of brain facts.
+## Daily YouTube story (separate from the 15 a day)
+- One a day, seven a week (the owner, 29 December), about 10 minutes (9 to 10:30), 1920x1080, YouTube only, on the confirmed channel. The owner's idea (29 December): **one true, gripping story** about a landmark, a building or a piece of history, not a list of brain facts.
 - One story running through it, not a list of old clips: new script, new scenes, the same character, voice, font and colours. Reuse components, never whole videos. Captions sit low and small enough for widescreen.
 - Hook and promise in 10 seconds, a new question before each answer, a change of scene or idea at least every 20 seconds, the strongest part last. Never pad to reach the length.
 - Same fact rules as the short videos, sources in the description. Render in parts, keep the file under 95 MB, and look at frames from every scene.
-- Save to `videos/weekly-NN-topic/`. Upload private with `publish_at` set to 17:00 UK that day, so it goes public then.
+- Make it the evening before, after the 15th TikTok, and finish before the 05:12 run. Save to `videos/story-NN-topic/`. Upload private with `publish_at` set to 17:00 UK that day, so it goes public then.
 - Story shape: open on the strangest moment, ask one question and hold the answer until near the end; a new turn at least every 60 to 90 seconds; end on a twist. Where it fits, one short "why people's brains fell for it" moment ties it to Oddbrain. Never state a legend as fact: say which parts are disputed. Check every name, date and number against at least two sources and list them in the description.
 - Story ideas: the man who sold the Eiffel Tower (Victor Lustig); how the Leaning Tower of Pisa was saved; the Winchester Mystery House, legend against record. Add more as they are found.
 - Look: cinematic style, wide 1920x1080, 30fps so it renders in time. GitHub refuses files over 100 MB, so keep the file under 95 MB and check that it still looks sharp. Render in parts and join them, only while no TikTok video is rendering.
-- YouTube allows one upload a day, so on that day this video takes the slot instead of a Short.
+- Never repeat a story. Keep at least 7 checked ideas in the list above, with a mix of places, cons, disasters, mysteries and discoveries.
+- If the owner's Claude plan runs low, TikTok comes first; tell the owner plainly that the story was missed.
