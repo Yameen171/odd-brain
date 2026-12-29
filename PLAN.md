@@ -14,7 +14,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 5. LONG: You remember things that never happened (posted)
 6. One of these is bouba, one is kiki (posted)
 7. A song is stuck in your head (posted)
-8. LONG: You have a hole in your vision right now
+8. LONG: You have a hole in your vision right now (posted)
 9. The first night somewhere new is bad
 10. LONG: You'd give a wrong answer to fit in
 11. Losing £10 hurts more than finding it feels good
@@ -36,7 +36,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 - [ ] Cramming feels like it works | spacing effect | bucket with a hole vs slow drip
 
 ## 2. Your eyes are lying
-- [ ] You have a hole in your vision right now | blind spot | viewer test with a dot that vanishes
+- [x] You have a hole in your vision right now | blind spot | viewer test with a dot that vanishes
 - [ ] You can miss a gorilla | inattentional blindness | huge odd thing strolls behind the action
 - [ ] The whole room changed and you didn't notice | change blindness | background swaps, then a reveal
 - [ ] Why you see faces in plug sockets | pareidolia | house, car and socket all pull faces
@@ -141,4 +141,4 @@ Make these in this order, whatever the series rule says. If one fails its checks
 - [ ] That horoscope is about everyone | Barnum effect | same letter to every door
 - [ ] You trust one good trait too far | halo effect | halo polishes everything
 - [ ] Bad news sticks harder | negativity bias | velcro and teflon
-- [ ] You can spot everyone's bias but yours | bias blind spot | mirror goes foggy
+- [x] You can spot everyone's bias but yours | bias blind spot | mirror goes foggy
