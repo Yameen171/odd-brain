@@ -12,7 +12,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 3. LONG: The middle price is a trick (posted)
 4. Nobody noticed your stain (posted)
 5. LONG: You remember things that never happened (posted)
-6. One of these is bouba, one is kiki
+6. One of these is bouba, one is kiki (posted)
 7. A song is stuck in your head
 8. LONG: You have a hole in your vision right now
 9. The first night somewhere new is bad
@@ -108,7 +108,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 - [ ] Teens really do run late | adolescent body clock | two clocks argue
 
 ## 8. Words and numbers
-- [ ] One of these is bouba, one is kiki | bouba/kiki effect | round and spiky characters
+- [x] One of these is bouba, one is kiki | bouba/kiki effect | round and spiky characters
 - [ ] Say the colour, not the word | Stroop effect | viewer test
 - [ ] A word repeated stops being a word | semantic satiation | word melts
 - [ ] You just learned a word; now it's everywhere | frequency illusion | word peeks from corners
