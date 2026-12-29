@@ -20,7 +20,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 11. Losing £10 hurts more than finding it feels good (posted) [character]
 12. Your phone didn't buzz (posted) [clean]
 13. A new route home feels longer (posted) [cinematic]
-14. LONG: That horoscope is about everyone [cinematic]
+14. LONG: That horoscope is about everyone (posted) [cinematic]
 15. LONG: You can miss a gorilla [character]
 
 ## 1. Memory glitches
@@ -138,7 +138,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 - [ ] The least skilled can feel most sure | Dunning-Kruger (M) | tiny hill, huge flag
 - [ ] You knew it all along, didn't you? | hindsight bias | rewrites his own prediction
 - [ ] You look for proof you're right | confirmation bias | detective with one-colour glasses
-- [ ] That horoscope is about everyone | Barnum effect | same letter to every door
+- [x] That horoscope is about everyone | Barnum effect | same letter to every door
 - [ ] You trust one good trait too far | halo effect | halo polishes everything
 - [ ] Bad news sticks harder | negativity bias | velcro and teflon
 - [ ] You can spot everyone's bias but yours | bias blind spot | mirror goes foggy
