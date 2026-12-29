@@ -13,7 +13,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 4. Nobody noticed your stain (posted)
 5. LONG: You remember things that never happened (posted)
 6. One of these is bouba, one is kiki (posted)
-7. A song is stuck in your head
+7. A song is stuck in your head (posted)
 8. LONG: You have a hole in your vision right now
 9. The first night somewhere new is bad
 10. LONG: You'd give a wrong answer to fit in
@@ -121,7 +121,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 
 ## 9. Focus and habits
 - [ ] You aren't multitasking | task switching | juggler swaps hats
-- [ ] A song is stuck in your head | earworms | tiny band moves in
+- [x] A song is stuck in your head | earworms | tiny band moves in
 - [ ] Don't think of a white bear | ironic process | bear refuses to leave
 - [ ] Your mind wanders a lot | mind wandering | balloon head drifts off
 - [ ] You drove home and don't remember it | automatic behaviour | autopilot in a tiny cap
