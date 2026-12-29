@@ -8,3 +8,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Barnum_effect
 - https://en.wikipedia.org/wiki/Bertram_Forer
 - https://psych.fullerton.edu/mbirnbaum/psych101/barnum_demo.htm
+
+TikTok: https://www.tiktok.com/@a4xdxc/video/7724779953857891623
