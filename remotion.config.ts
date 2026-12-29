@@ -8,7 +8,9 @@
 import { Config } from "@remotion/cli/config";
 
 Config.setRspack(true);
-Config.setVideoImageFormat("jpeg");
+Config.setVideoImageFormat("png"); // lossless frames: jpeg softened edges and colours
+Config.setColorSpace("bt709");
+Config.setCrf(15);
 Config.setOverwriteOutput(true);
 Config.setDefaultPremountInSeconds(2);
 Config.setBrowserExecutable("/opt/pw-browsers/chromium");

@@ -5,6 +5,7 @@ import {Easing, continueRender, delayRender, interpolate, spring, staticFile} fr
 export const FPS = 60;
 export const INK = "#1d1b3a", CREAM = "#fff3dc", CORAL = "#ff6b4a", YELLOW = "#ffc93c", TEAL = "#5cc2b5", PURPLE = "#8d7bea", NIGHT = "#2b2757", PINK = "#ff9eb5";
 export const FLOOR = 1330;
+export const LINE = 8; // ink outline on every character and prop, as in the profile picture
 export const TAU = Math.PI * 2;
 export const clamp = {extrapolateLeft: "clamp", extrapolateRight: "clamp"} as const;
 export const ease = {...clamp, easing: Easing.inOut(Easing.cubic)};
@@ -70,9 +71,9 @@ export const ik = (a: P, b: P, l1: number, l2: number, bend: 1 | -1): P => {
   const ang = Math.atan2(dy, dx) + bend * k;
   return [a[0] + Math.cos(ang) * l1, a[1] + Math.sin(ang) * l1];
 };
-export const Limb: React.FC<{pts: P[]; c: string; w: number}> = ({pts, c, w}) => (
-  <polyline points={pts.map((p) => p.join(",")).join(" ")} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />
-);
+export const Limb: React.FC<{pts: P[]; c: string; w: number; o?: number}> = ({pts, c, w, o = 0}) => { const p = pts.map((q) => q.join(",")).join(" "); return (
+  <g fill="none" strokeLinecap="round" strokeLinejoin="round">{o > 0 && <polyline points={p} stroke={INK} strokeWidth={w + o * 2} />}<polyline points={p} stroke={c} strokeWidth={w} /></g>
+); };
 export const Txt: React.FC<{x?: number; y?: number; size: number; fill?: string; children: React.ReactNode}> = ({x = 0, y = 0, size, fill = "white", children}) => (
   <text x={x} y={y} textAnchor="middle" fontSize={size} fontWeight={900} fill={fill} fontFamily="Poppins">{children}</text>
 );
@@ -107,23 +108,25 @@ export const Guy: React.FC<GuyProps> = ({t, x, y = FLOOR, s = 1, flip = false, h
     <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
       {shadow && <ellipse cx={0} cy={2} rx={104} ry={15} fill={INK} opacity={0.22} />}
       {([[footF, "#34305f", shoeF], [footN, INK, shoeN]] as [P, string, string][]).map(([ft, c, shoe], i) => (
-        <g key={i}><Limb pts={[h, ik(h, ft, 92, 96, -1), ft]} c={c} w={42} /><path d="M-20 -14H14Q42 -10 42 14H-20Z" fill={shoe} transform={`translate(${ft[0]} ${ft[1] + 6})`} /></g>
+        <g key={i}><Limb pts={[h, ik(h, ft, 92, 96, -1), ft]} c={c} w={42} o={LINE} /><path d="M-20 -14H14Q42 -10 42 14H-20Z" fill={shoe} stroke={INK} strokeWidth={LINE} strokeLinejoin="round" transform={`translate(${ft[0]} ${ft[1] + 6})`} /></g>
       ))}
       <g transform={`translate(${hip[0]} ${hip[1] + 205}) rotate(${lean} 0 -190)`}>
-        <Limb pts={[sh, ik(sh, handF, 70, 70, bendF), handF]} c="#d94f31" w={36} />
-        <g transform={`translate(${handF[0]} ${handF[1]})`}>{heldF}<circle r={20} fill="#e0a577" /></g>
-        <rect x={-62} y={-392 + breathe} width={124} height={238 - breathe} rx={58} fill={CORAL} />
-        <path d={`M-62 -330A58 58 0 0 1 -20 ${-388 + breathe}V-160Q-62 -170 -62 -215Z`} fill="#e85a3b" />
+        <Limb pts={[sh, ik(sh, handF, 70, 70, bendF), handF]} c="#d94f31" w={36} o={LINE} />
+        <g transform={`translate(${handF[0]} ${handF[1]})`}>{heldF}<circle r={20} fill="#e0a577" stroke={INK} strokeWidth={LINE} /></g>
+        <rect x={-62} y={-392 + breathe} width={124} height={238 - breathe} rx={58} fill={CORAL} stroke={INK} strokeWidth={LINE * 2} paintOrder="stroke" />
+        <path d={`M-62 -330A58 58 0 0 1 -20 ${-388 + breathe}V-160Q-62 -170 -62 -215Z`} fill="#dd4f33" />
+        <path d={`M38 ${-372 + breathe}Q50 -352 50 -318`} stroke="#ff9a7d" strokeWidth={11} fill="none" strokeLinecap="round" />
         {shirt}
-        <rect x={-22} y={-412} width={44} height={40} fill="#e0a577" />
+        <path d="M-22 -414V-380Q0 -364 22 -380V-414Z" fill="#d1935f" stroke={INK} strokeWidth={LINE} strokeLinejoin="round" />
         <g transform={`translate(0 ${breathe}) rotate(${tilt - lean * 0.5} 0 -400)`}>
-          <circle cx={0} cy={-475} r={88} fill="#f3b98b" /><circle cx={-22 + look[0] * 0.4} cy={-462} r={17} fill="#e0a577" />
+          <circle cx={0} cy={-475} r={88} fill="#f3b98b" stroke={INK} strokeWidth={LINE * 2} paintOrder="stroke" />
+          <path d="M-86 -488A88 88 0 0 0 34 -394A104 104 0 0 1 -86 -488Z" fill="#dd9f70" /><circle cx={-22 + look[0] * 0.4} cy={-462} r={18} fill="#eaae7f" stroke={INK} strokeWidth={6} /><circle cx={8 + look[0] * 0.7} cy={-434} r={13} fill="#ff8a6e" opacity={0.45} />
           <g transform="translate(50 -470)"><Face t={t} look={look} mood={mood} /></g>
-          <path d="M-90 -470A90 90 0 0 1 80 -518Q20 -502 -20 -522Q-40 -470 -90 -470Z" fill={INK} />
+          <path d="M-90 -470A90 90 0 0 1 80 -518Q20 -502 -20 -522Q-40 -470 -90 -470Z" fill={INK} stroke={INK} strokeWidth={LINE} strokeLinejoin="round" /><path d="M-52 -530Q-24 -556 14 -552" stroke="#4d4a86" strokeWidth={11} fill="none" strokeLinecap="round" />
           <path d="M-14 -556Q-34 -604 6 -612Q-6 -590 20 -558Z" fill={INK} transform={`rotate(${hair - lean * 1.5} 0 -556)`} />
         </g>
-        <Limb pts={[sh, ik(sh, handN, 70, 70, bendN), handN]} c="#ff8a6e" w={36} />
-        <g transform={`translate(${handN[0]} ${handN[1]})`}>{held}<circle r={21} fill="#f3b98b" /></g>
+        <Limb pts={[sh, ik(sh, handN, 70, 70, bendN), handN]} c="#ff8a6e" w={36} o={LINE} />
+        <g transform={`translate(${handN[0]} ${handN[1]})`}>{held}<circle r={21} fill="#f3b98b" stroke={INK} strokeWidth={LINE} /></g>
       </g>
     </g>
   );
@@ -134,15 +137,17 @@ export const Brain: React.FC<{t: number; x: number; y: number; s?: number; squas
   const b = Math.sin(t * 3) * 0.012 + squash;
   return (
     <g transform={`translate(${x} ${y}) scale(${s}) rotate(${tilt})`}>
-      <Limb pts={[[-170, 70], ik([-170, 70], handL, 110, 110, 1), handL]} c="#e87f9a" w={34} />
-      <Limb pts={[[170, 70], ik([170, 70], handR, 110, 110, -1), handR]} c="#e87f9a" w={34} />
+      <Limb pts={[[-170, 70], ik([-170, 70], handL, 110, 110, 1), handL]} c="#e87f9a" w={34} o={LINE} />
+      <Limb pts={[[170, 70], ik([170, 70], handR, 110, 110, -1), handR]} c="#e87f9a" w={34} o={LINE} />
       <g transform={`translate(0 170) scale(${1 + b} ${1 - b}) translate(0 -170)`}>
-        <g fill={PINK}><ellipse cx={0} cy={20} rx={220} ry={150} /><circle cx={-150} cy={-30} r={92} /><circle cx={-70} cy={-100} r={98} /><circle cx={50} cy={-108} r={102} /><circle cx={148} cy={-40} r={94} /><circle cx={-168} cy={60} r={78} /><circle cx={168} cy={62} r={78} /></g>
+        <g fill={INK} stroke={INK} strokeWidth={LINE * 2}><ellipse cx={0} cy={20} rx={220} ry={150} /><circle cx={-150} cy={-30} r={92} /><circle cx={-70} cy={-100} r={98} /><circle cx={50} cy={-108} r={102} /><circle cx={148} cy={-40} r={94} /><circle cx={-168} cy={60} r={78} /><circle cx={168} cy={62} r={78} /></g><g fill="#ee829d"><ellipse cx={0} cy={20} rx={220} ry={150} /><circle cx={-150} cy={-30} r={92} /><circle cx={-70} cy={-100} r={98} /><circle cx={50} cy={-108} r={102} /><circle cx={148} cy={-40} r={94} /><circle cx={-168} cy={60} r={78} /><circle cx={168} cy={62} r={78} /></g>
+        <clipPath id={`br${Math.round(x)}-${Math.round(y)}`}><ellipse cx={0} cy={20} rx={220} ry={150} /><circle cx={-150} cy={-30} r={92} /><circle cx={-70} cy={-100} r={98} /><circle cx={50} cy={-108} r={102} /><circle cx={148} cy={-40} r={94} /><circle cx={-168} cy={60} r={78} /><circle cx={168} cy={62} r={78} /></clipPath><g clipPath={`url(#br${Math.round(x)}-${Math.round(y)})`}><g fill={PINK} transform="translate(9 -20)"><ellipse cx={0} cy={20} rx={220} ry={150} /><circle cx={-150} cy={-30} r={92} /><circle cx={-70} cy={-100} r={98} /><circle cx={50} cy={-108} r={102} /><circle cx={148} cy={-40} r={94} /><circle cx={-168} cy={60} r={78} /><circle cx={168} cy={62} r={78} /></g></g>
+        <path d="M-122 -152Q-98 -178 -66 -178M8 -186Q34 -196 62 -190M-218 -62Q-212 -88 -194 -100" stroke="#ffd0db" strokeWidth={15} fill="none" strokeLinecap="round" />
         <path d="M0 -196Q-22 -130 6 -84M-150 -96Q-92 -84 -96 -34M-226 6Q-176 -6 -160 34M146 -108Q92 -92 100 -40M228 0Q182 -4 166 36M-60 -186Q-88 -150 -58 -124M92 -186Q72 -150 100 -130M-190 116Q-150 128 -140 96M190 118Q152 130 142 98" stroke="#e87f9a" strokeWidth={15} fill="none" strokeLinecap="round" />
         <g transform="translate(0 26) scale(1.75)"><Face t={t} look={look} mood={mood} blinkSeed={1.3} /></g>
       </g>
-      <g transform={`translate(${handL[0]} ${handL[1]})`}>{heldL}<circle r={23} fill={PINK} /></g>
-      <g transform={`translate(${handR[0]} ${handR[1]})`}>{heldR}<circle r={23} fill={PINK} /></g>
+      <g transform={`translate(${handL[0]} ${handL[1]})`}>{heldL}<circle r={23} fill={PINK} stroke={INK} strokeWidth={LINE} /></g>
+      <g transform={`translate(${handR[0]} ${handR[1]})`}>{heldR}<circle r={23} fill={PINK} stroke={INK} strokeWidth={LINE} /></g>
     </g>
   );
 };
@@ -169,16 +174,21 @@ export const Person: React.FC<{t: number; x: number; y?: number; s?: number; c: 
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
       <ellipse cx={0} cy={2} rx={84} ry={12} fill={INK} opacity={0.22} />
-      <path d="M-26 -120V-8M26 -120V-8" stroke="#34305f" strokeWidth={36} strokeLinecap="round" /><path d="M-54 6Q-54 -20 -26 -20H-8V6ZM54 6Q54 -20 26 -20H8V6Z" fill={INK} />
-      <path d={`M-66 -100V${-240 + b}Q-66 ${-302 + b} 0 ${-302 + b}Q66 ${-302 + b} 66 ${-240 + b}V-100Z`} fill={c} />
-      <Limb pts={[[-56, -240 + b], [-76, -190], [-62, -140]]} c={c} w={30} /><circle cx={-62} cy={-138} r={17} fill={skin} />
+      <path d="M-26 -120V-8M26 -120V-8" stroke={INK} strokeWidth={36 + LINE * 2} strokeLinecap="round" /><path d="M-26 -120V-8M26 -120V-8" stroke="#34305f" strokeWidth={36} strokeLinecap="round" /><path d="M-54 6Q-54 -20 -26 -20H-8V6ZM54 6Q54 -20 26 -20H8V6Z" fill={INK} />
+      <path d={`M-66 -100V${-240 + b}Q-66 ${-302 + b} 0 ${-302 + b}Q66 ${-302 + b} 66 ${-240 + b}V-100Z`} fill={c} stroke={INK} strokeWidth={LINE} strokeLinejoin="round" /><path d={`M-61 -105V${-240 + b}Q-60 ${-280 + b} -30 ${-292 + b}Q-42 -200 -30 -105Z`} fill={INK} opacity={0.13} />
+      <Limb pts={[[-56, -240 + b], [-76, -190], [-62, -140]]} c={c} w={30} o={LINE - 1} /><circle cx={-62} cy={-138} r={17} fill={skin} stroke={INK} strokeWidth={LINE - 1} />
       <g transform={`translate(0 ${b}) rotate(${tilt} 0 -300)`}>
-        {bun && <circle cx={0} cy={-462} r={34} fill={hair} />}
-        <circle cx={0} cy={-372} r={74} fill={skin} /><path d="M-78 -372A78 78 0 0 1 78 -372Q40 -416 0 -412Q-46 -410 -78 -372Z" fill={hair} />
+        {bun && <circle cx={0} cy={-462} r={34} fill={hair} stroke={INK} strokeWidth={LINE - 1} />}
+        <circle cx={0} cy={-372} r={74} fill={skin} stroke={INK} strokeWidth={LINE * 2 - 2} paintOrder="stroke" /><path d="M-73 -384A74 74 0 0 0 40 -310A86 86 0 0 1 -73 -384Z" fill={INK} opacity={0.12} /><path d="M-78 -372A78 78 0 0 1 78 -372Q40 -416 0 -412Q-46 -410 -78 -372Z" fill={hair} stroke={INK} strokeWidth={LINE - 1} strokeLinejoin="round" />
         <g transform="translate(0 -362)"><Face t={t} look={look} mood={mood} blinkSeed={seed} /></g>
       </g>
       {phone > 0.02 && <g transform={`translate(${hd[0]} ${hd[1] - 34}) scale(${phone}) rotate(-8)`}><rect x={-30} y={-46} width={60} height={92} rx={10} fill={INK} /><circle cx={0} cy={-26} r={7} fill="#5b52a8" /></g>}
-      <Limb pts={[[56, -240 + b], ik([56, -240 + b], hd, 62, 62, -1), hd]} c={c} w={30} /><g transform={`translate(${hd[0]} ${hd[1]})`}>{prop}<circle r={17} fill={skin} /></g>
+      <Limb pts={[[56, -240 + b], ik([56, -240 + b], hd, 62, 62, -1), hd]} c={c} w={30} o={LINE - 1} /><g transform={`translate(${hd[0]} ${hd[1]})`}>{prop}<circle r={17} fill={skin} stroke={INK} strokeWidth={LINE - 1} /></g>
     </g>
   );
 };
+
+// Sharp finishing touches. Light sits above the background and below the characters; Hit marks an impact; Dash trails fast movement.
+export const Light: React.FC<{x?: number; y?: number; dark?: number}> = ({x = 540, y = 760, dark = 0.34}) => <g><radialGradient id="kl"><stop offset="0" stopColor="white" stopOpacity={0.3} /><stop offset="0.5" stopColor="white" stopOpacity={0.05} /><stop offset="1" stopColor="white" stopOpacity={0} /></radialGradient><radialGradient id="kd" gradientUnits="userSpaceOnUse" cx={x} cy={y} r={1300}><stop offset="0.45" stopColor={INK} stopOpacity={0} /><stop offset="1" stopColor={INK} stopOpacity={dark} /></radialGradient><rect x={-400} y={-400} width={1900} height={2700} fill="url(#kd)" /><circle cx={x} cy={y} r={760} fill="url(#kl)" /></g>;
+export const Hit: React.FC<{t: number; at: number; x: number; y: number; r?: number; c?: string; n?: number}> = ({t, at, x, y, r = 150, c = "white", n = 10}) => { const u = (t - at) / 0.32; if (u < 0 || u >= 1) return null; const e = 1 - (1 - u) ** 3; return <g transform={`translate(${x} ${y})`}>{Array.from({length: n}, (_, i) => <path key={i} d={`M${r * (0.55 + e * 0.5)} ${-13 * (1 - u)}L${r * (0.8 + e * 0.95)} 0L${r * (0.55 + e * 0.5)} ${13 * (1 - u)}Z`} fill={c} stroke={INK} strokeWidth={5} transform={`rotate(${(i / n) * 360 + 12})`} />)}</g>; };
+export const Dash: React.FC<{x: number; y: number; w?: number; a?: number; k: number; c?: string}> = ({x, y, w = 220, a = 0, k, c = "white"}) => <g transform={`translate(${x} ${y}) rotate(${a})`} opacity={k}>{[-46, 0, 46].map((d, i) => <path key={d} d={`M0 ${d}H${-w * k * (i === 1 ? 1 : 0.65)}`} stroke={c} strokeWidth={13} strokeLinecap="round" />)}</g>;
