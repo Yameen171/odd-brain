@@ -11,3 +11,4 @@ id,topic,posted_utc,seconds,hook_type,viewer_does,ending,style
 010,lines,2026-12-29T13:22,64,pick one,chooses then is misled,narrator lied about the answer,clean
 011,coin,2026-12-29T14:20,29,offer,decides when to say yes,coin lands heads at the end,character
 012,buzz,2026-12-29T15:17,24,phone buzz sound,checks their phone,phone buzzes again: don't check it,clean
+013,road,2026-12-29T16:21,26,everyday puzzle question,guesses the reason,car takes off,cinematic

@@ -19,7 +19,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 10. LONG: You'd give a wrong answer to fit in (posted) [clean]
 11. Losing £10 hurts more than finding it feels good (posted) [character]
 12. Your phone didn't buzz (posted) [clean]
-13. A new route home feels longer [cinematic]
+13. A new route home feels longer (posted) [cinematic]
 14. LONG: That horoscope is about everyone [cinematic]
 15. LONG: You can miss a gorilla [character]
 
@@ -85,7 +85,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 
 ## 6. Time is weird
 - [ ] Years go faster as you age | time perception (M) | birthday cakes on a speeding belt
-- [ ] A new route home feels longer | return trip effect | road stretches, then snaps back
+- [x] A new route home feels longer | return trip effect | road stretches, then snaps back
 - [ ] A watched kettle takes ages | attention and time | kettle naps
 - [ ] Slow motion in a scare happens afterwards | memory density | falling clip expands in the edit
 - [ ] Future you is a stranger | future self (M) | pushes chores at an older him
