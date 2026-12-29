@@ -8,3 +8,5 @@ Sources:
 - https://www.eurekalert.org/news-releases/870039
 - https://www.npr.org/2011/09/05/140159009/why-the-trip-home-seems-to-go-by-faster
 - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4503449/
+
+TikTok: https://www.tiktok.com/@a4xdxc/video/7724761843729714471
