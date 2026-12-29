@@ -8,7 +8,7 @@ Format: hook line | what it is | main visual idea
 ## Running order: 29 December
 Make these in this order, whatever the series rule says. If one fails its checks, swap in another topic. LONG = 62 to 80 seconds. After these, choose from the lists below.
 1. Doorway effect (posted)
-2. You can't tickle yourself
+2. You can't tickle yourself (posted)
 3. LONG: The middle price is a trick
 4. Nobody noticed your stain
 5. LONG: You remember things that never happened
@@ -72,7 +72,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 - [ ] You think they're rude; you were just busy | attribution error | same scene, two captions
 
 ## 5. Your body fooled you
-- [ ] You can't tickle yourself | self-prediction | brain cancels the tickle with a stamp
+- [x] You can't tickle yourself | self-prediction | brain cancels the tickle with a stamp
 - [ ] A fake hand can feel like yours | rubber hand illusion | rubber hand gets high-fived
 - [ ] Your phone didn't buzz | phantom vibrations | pocket ghost
 - [ ] The dot that is also a rabbit | cutaneous rabbit illusion | tiny rabbit hops up an arm

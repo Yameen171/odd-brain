@@ -1,9 +1,9 @@
-import { MyComposition } from "./Composition";
+import {MyComposition} from "./Composition";
+import {TickleComposition} from "./Tickle";
 
-export const RemotionRoot: React.FC = () => {
-  return (
-    <>
-      <MyComposition />
-    </>
-  );
-};
+export const RemotionRoot: React.FC = () => (
+  <>
+    <MyComposition />
+    <TickleComposition />
+  </>
+);

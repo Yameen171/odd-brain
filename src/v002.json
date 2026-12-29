@@ -1,0 +1,30 @@
+{
+ "total": 22.722666666666665,
+ "lines": [
+  {
+   "text": "Try to tickle yourself. Go on. It won't work.",
+   "start": 0,
+   "dur": 2.88
+  },
+  {
+   "text": "Your brain sees it coming. But scientists found a way to cheat.",
+   "start": 3.0,
+   "dur": 3.7333333333333334
+  },
+  {
+   "text": "When you move, your brain predicts the touch, and turns the feeling down.",
+   "start": 6.8533333333333335,
+   "dur": 4.1386666666666665
+  },
+  {
+   "text": "So in one study, a robot copied people's hand movements, a split second late.",
+   "start": 11.112,
+   "dur": 5.1626666666666665
+  },
+  {
+   "text": "The longer the delay, the more it tickled. Same hand. Same touch. The brain just didn't see it coming.",
+   "start": 16.394666666666666,
+   "dur": 6.208
+  }
+ ]
+}
