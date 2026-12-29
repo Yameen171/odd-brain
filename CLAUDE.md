@@ -25,6 +25,13 @@ Write the day's running order in `PLAN.md` from four sources, best evidence firs
 Then, for each idea: check it against every `videos/*/post.md` so nothing repeats, and give it a row in `STORY.md`.
 Before recording any script, check it three ways: is every fact right, would a bored stranger keep watching, and would a 12 year old follow it?
 
+## Learning from the numbers
+- After posting, add the video to `data/videos.csv`. In the first run of each day and in the evening summary, add a row per video to `data/snapshots.csv` (all videos from the last 7 days).
+- Compare videos at the same age, 24 hours after posting, and long with long, short with short. One result is a hint; call it a pattern only after at least 3 videos show it.
+- When the owner sends a viral video or screenshot, break it down in `data/viral.md` and test its pattern in one of our next videos, with a new topic and our own script and scenes.
+- Each day: about 10 videos use what has worked, about 5 test one new thing each. Change one thing per test. If a video gets more than 3 times our usual views at 24 hours, make 2 new videos in that format over the next 2 days, on different topics.
+- Weekly, on Monday: tell the owner in plain English what is working, what is not and what changes. Update `STORY.md` to match.
+
 ## Limits
 - The owner wants exactly 15 posts each UK calendar day: no fewer, no more. Never more than 15 in any 24 hours, at least 45 minutes apart. Check the account and the action history first; if the limit is reached, stop. If a post's result is unclear, check before any retry so nothing is posted twice.
 - If a topic or video fails a check, fix it or make a different one so the day still reaches 15. Never repost, clone or lightly reskin a video to get there.
