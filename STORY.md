@@ -15,22 +15,23 @@ Before rendering, read the script as a bored stranger: at each line, is there a 
 | # | First line | Kept open until the end | Twist |
 |---|---|---|---|
 | 2 | Try to tickle yourself. Go on. It won't work. | What your brain is blocking, and whether anything gets round it | Researchers got round it with a robot that added a tiny delay |
-| 3 | The medium popcorn isn't really there for you to buy. | So why is it on the menu? | Take it away and the large stops looking like a bargain. Check failed replications |
+| 3 LONG | The medium popcorn isn't really there for you to buy. | So why is it on the menu? | Take it away and the large stops looking like a bargain. Check failed replications |
 | 4 | You spilled coffee on your shirt. How many people noticed? | Viewer guesses a number | In a study of an embarrassing T-shirt, far fewer noticed than the wearer guessed |
 | 5 LONG | Remember these words. There's a trap. | List linked to sleep, without that word; story about planted memories runs in between | Was "sleep" on the list? Many people remember it. It was never there |
 | 6 | One of these is called Bouba. Which one? | Did you pick the same as everyone else? | Most people do, even across many languages |
 | 7 | This song has been in your head for three hours. | How do you get it out? | Whatever the evidence supports, such as the chewing gum study, worded carefully. Never use a real song |
-| 8 | There's a hole in your vision. I'll prove it. | Working test: cover an eye, look at the cross, move the phone | The dot vanishes, and the brain had been filling the gap all along |
+| 8 LONG | There's a hole in your vision. I'll prove it. | Working test: cover an eye, look at the cross, move the phone | The dot vanishes, and the brain had been filling the gap all along |
 | 9 | Half your brain doesn't trust hotels. | Why the first night is bad | In a sleep study one side stayed more alert the first night, as if on guard |
 | 10 LONG | Which line matches? Easy. Now everyone says you're wrong. | Would you stick to your answer? | One person agreeing with you changes almost everything |
 | 11 | Heads, you win ten pounds. Tails, you lose ten. Playing? | Why a fair bet feels unfair | How big the win has to be before many people say yes |
 | 12 | Your phone just buzzed. Check it. | It didn't, so what did you feel? | The brain expects the buzz so much that it reads other sensations as one |
 | 13 | Why is the way home always shorter? | The obvious answer, knowing the road, is set up as true | It also happened on a different road back: expectations may explain it |
-| 14 | I'm going to describe you. Tell me if I'm right. | Reads out an eerily good description | Every single door got the same letter |
+| 14 LONG | I'm going to describe you. Tell me if I'm right. | Reads out an eerily good description | Every single door got the same letter |
 | 15 LONG | Count the bounces. Don't lose count. | Viewer counts for real | Did you see what walked past? Rewind. Never mention it in the title or caption |
 
 ## Long videos (over a minute): the money plan
-- **Now, until TikTok accepts the account into Creator Rewards:** 3 of the 15 each day are long (62 to 80 seconds). Target: 100,000 views in 30 days, about 220 a video at 15 a day.
-- **Once accepted:** raise to 6 a day if long videos hold viewers about as well as the short ones, then 8. Drop back if watch time falls. Only the owner applies or accepts terms.
+- The owner is already in TikTok Creator Rewards, so original videos over a minute can earn now.
+- **6 of the 15 each day are long** (62 to 80 seconds). Go to 8, then 10, while long videos hold viewers well; drop back if watch time falls or they feel stretched.
+- Compare long and short on average watch time, share watched and views every evening.
 - **Shape:** 0 to 3s hook and open question; to 15s the viewer takes part; to 35s the story turns; to 55s the why, with a second question opened; the twist lands after 60s. Something new every 3 seconds. Never stretch a short idea.
 - **Best long ideas:** a test the viewer plays along with, or a famous experiment told as a story. Turn short videos with the best watch time into new, deeper long ones, with new scenes and script.
