@@ -23,3 +23,10 @@ One vertical animated video about a surprising brain or psychology fact. Every v
 - If facts or quality fall short, do not post. Say why.
 - Never delete posts, reply to comments, spend money or change the account.
 - This repository is public: no emails, account ids, passwords or private details.
+
+## Weekly YouTube video (separate from the 15 a day)
+- One a week, 6 to 8 minutes, 1920x1080, YouTube only, on the confirmed channel. Pick the theme from the week's best-watched topics.
+- One story running through it, not a list of old clips: new script, new scenes, the same character, voice, font and colours. Reuse components, never whole videos. Captions sit low and small enough for widescreen.
+- Hook and promise in 10 seconds, a new question before each answer, a change of scene or idea at least every 20 seconds, the strongest part last. Never pad to reach the length.
+- Same fact rules as the short videos, sources in the description. Render in parts, keep the file under 95 MB, and look at frames from every scene.
+- Save to `videos/weekly-NN-topic/`. Upload private with `publish_at` set to 17:00 UK that day, so it goes public then.
