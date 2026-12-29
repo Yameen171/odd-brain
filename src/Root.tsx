@@ -7,6 +7,7 @@ import {WordsComposition} from "./Words";
 import {BoubaComposition} from "./Bouba";
 import {EarwormComposition} from "./Earworm";
 import {BlindspotComposition} from "./Blindspot";
+import {CinemaTestComposition} from "./Cinema";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -18,6 +19,7 @@ export const RemotionRoot: React.FC = () => (
     <BoubaComposition />
     <EarwormComposition />
     <BlindspotComposition />
+    <CinemaTestComposition />
     <Avatars />
   </>
 );
