@@ -43,6 +43,11 @@ Before recording any script, check it three ways: is every fact right, would a b
 - Each day: about 10 videos use what has worked, about 5 test one new thing each. Change one thing per test. If a video gets more than 3 times our usual views at 24 hours, make 2 new videos in that format over the next 2 days, on different topics.
 - Weekly, on Monday: tell the owner in plain English what is working, what is not and what changes. Update `STORY.md` to match.
 
+## Use less of the owner's plan (never at the cost of a check)
+- Count today's posts and read the numbers with one `get_data` call. Read the long action history once per run, right before posting, not several times.
+- One full preview sheet, then a small second one with only the moments that changed. Read only the parts of files that are needed; `src/kit.tsx` and `src/Cinema.tsx` are the shared parts to build from.
+- Keep command output short, and reuse scenes, characters and helpers instead of writing them again.
+
 ## Limits
 - The owner wants exactly 15 posts each UK calendar day: no fewer, no more. Never more than 15 in any 24 hours, at least 45 minutes apart. Check the account and the action history first; if the limit is reached, stop. If a post's result is unclear, check before any retry so nothing is posted twice.
 - If a topic or video fails a check, fix it or make a different one so the day still reaches 15. Never repost, clone or lightly reskin a video to get there.
