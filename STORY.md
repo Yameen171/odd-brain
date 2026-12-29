@@ -38,3 +38,4 @@ Before rendering, read the script as a bored stranger: at each line, is there a 
 
 ## What the numbers say
 - 001 doorway, first 90 minutes: 382 views, 30 likes, 5.7s average watch of 17s, 10% watched to the end. People leave early, so the first 6 seconds need a surprise and a reason to stay, not an explanation.
+- 002 tickle, first 50 minutes: 185 views, 4 likes, 8.5s average watch of 23s, 14% watched to the end. Asking people to try something held them longer than 001, but it is an early, small sample.

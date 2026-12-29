@@ -9,7 +9,7 @@ Format: hook line | what it is | main visual idea
 Make these in this order, whatever the series rule says. If one fails its checks, swap in another topic. LONG = 62 to 80 seconds. After these, choose from the lists below.
 1. Doorway effect (posted)
 2. You can't tickle yourself (posted)
-3. LONG: The middle price is a trick
+3. LONG: The middle price is a trick (posted)
 4. Nobody noticed your stain
 5. LONG: You remember things that never happened
 6. One of these is bouba, one is kiki
@@ -49,7 +49,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 
 ## 3. Bad decisions
 - [ ] You paid, so you stay | sunk cost | drags a growing anchor out of a cinema
-- [ ] The middle price is a trick | decoy effect | popcorn sizes hold auditions
+- [x] The middle price is a trick | decoy effect | popcorn sizes hold auditions
 - [ ] The first number you hear traps you | anchoring | number nails his shoe to the floor
 - [ ] Losing £10 hurts more than finding it feels good | loss aversion | lopsided seesaw
 - [ ] You love it because you built it | IKEA effect | hugs a wobbly chair
