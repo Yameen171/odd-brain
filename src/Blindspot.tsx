@@ -5,12 +5,12 @@ import {Brain, CORAL, CREAM, Captions, FPS, INK, NIGHT, PURPLE, TEAL, Txt, YELLO
 // Clean style: flat calm backgrounds, one hero shape at a time (the coral dot), long smooth moves that settle, no clutter.
 const S = v.lines.map((l) => l.start), END = v.total + 0.35;
 const PAPER = "#fff6e8", SOFT = "#f3e4cb", CX = 150, DX = 930, Y = 640;
-const go = (t: number, a: number, d = 0.5, from = 0, to = 1) => interpolate(t, [a, a + d], [from, to], {...clamp, easing: Easing.bezier(0.16, 1, 0.3, 1)});
-const out = (t: number, a: number, d = 0.28) => interpolate(t, [a, a + d], [1, 0], {...clamp, easing: Easing.bezier(0.7, 0, 0.84, 0)});
-const flow = (t: number, a: number, b: number, from = 0, to = 1) => interpolate(t, [a, b], [from, to], {...clamp, easing: Easing.bezier(0.65, 0, 0.35, 1)});
+export const go = (t: number, a: number, d = 0.5, from = 0, to = 1) => interpolate(t, [a, a + d], [from, to], {...clamp, easing: Easing.bezier(0.16, 1, 0.3, 1)});
+export const out = (t: number, a: number, d = 0.28) => interpolate(t, [a, a + d], [1, 0], {...clamp, easing: Easing.bezier(0.7, 0, 0.84, 0)});
+export const flow = (t: number, a: number, b: number, from = 0, to = 1) => interpolate(t, [a, b], [from, to], {...clamp, easing: Easing.bezier(0.65, 0, 0.35, 1)});
 
 // a new flat colour growing out of a point
-const Wash: React.FC<{t: number; at: number; x: number; y: number; c: string}> = ({t, at, x, y, c}) => t < at ? null : <circle cx={x} cy={y} r={flow(t, at, at + 0.6) * 2100} fill={c} />;
+export const Wash: React.FC<{t: number; at: number; x: number; y: number; c: string}> = ({t, at, x, y, c}) => t < at ? null : <circle cx={x} cy={y} r={flow(t, at, at + 0.6) * 2100} fill={c} />;
 const Cross: React.FC<{k?: number; r?: number}> = ({k = 1, r = 0}) => <g transform={`translate(${CX} ${Y}) scale(${k}) rotate(${r})`}><path d="M-46 0H46M0 -46V46" stroke={INK} strokeWidth={24} strokeLinecap="round" /></g>;
 
 // big front-on eye. hole 0..1 opens a gap in it, lid 0..1 closes it
