@@ -9,3 +9,4 @@ Sources:
 - https://www.simplypsychology.org/asch-conformity.html
 - https://www.bps.org.uk/psychologist/line-between-conformity-and-resistance
 
+TikTok: https://www.tiktok.com/@a4xdxc/video/7724715597480693025

@@ -9,6 +9,7 @@ import {EarwormComposition} from "./Earworm";
 import {BlindspotComposition} from "./Blindspot";
 import {HotelComposition} from "./Hotel";
 import {LinesComposition} from "./Lines";
+import {CoinComposition} from "./Coin";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -22,6 +23,7 @@ export const RemotionRoot: React.FC = () => (
     <BlindspotComposition />
     <HotelComposition />
     <LinesComposition />
+    <CoinComposition />
     <Avatars />
   </>
 );
