@@ -5,6 +5,7 @@ import {DecoyComposition} from "./Decoy";
 import {StainComposition} from "./Stain";
 import {WordsComposition} from "./Words";
 import {BoubaComposition} from "./Bouba";
+import {EarwormComposition} from "./Earworm";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -14,6 +15,7 @@ export const RemotionRoot: React.FC = () => (
     <StainComposition />
     <WordsComposition />
     <BoubaComposition />
+    <EarwormComposition />
     <Avatars />
   </>
 );
