@@ -16,6 +16,15 @@ One vertical animated video about a surprising brain or psychology fact. Every v
 10. Confirm the video appears on the account, and record its link in `post.md`.
 11. YouTube: upload the same file once with Windsor.ai `youtube_upload_video`: `privacy_status: public`, `made_for_kids: false`, a hook title under 70 characters, and the caption and sources as the description. Record the link in `post.md`. Same daily total as TikTok: at most 15 in any 24 hours. If the quota or upload limit is used up, stop trying for this run and send the oldest missing video in a later run, at most two YouTube uploads per run. YouTube trouble never holds up TikTok. **Confirmed 29 December: the connected channel is the owner's. The current Windsor.ai plan allows only 1 YouTube upload a day (resets 08:00 UK time in winter).** So, unless the owner upgrades: one upload a day, in the first run after 08:00, choosing the not yet uploaded video with the best TikTok watch time. On a day with a weekly long video, that video gets the slot. Do not keep retrying after the refusal, and do not buy a plan.
 
+## Choosing ideas (once a day, in the first run, before making that day's first video)
+Write the day's running order in `PLAN.md` from four sources, best evidence first:
+1. **Our own numbers.** Read every video's views, average watch and share watched to the end. Compare videos of a similar age and length. Make more of the formats that hold people, with new topics; drop formats that lose them twice.
+2. **What the owner sends.** Videos, screenshots or topics they saw doing well. Take the idea or format, never the script, footage or look.
+3. **What people are watching now.** Web search for psychology and brain topics getting attention this week, including new studies. TikTok's own search and topic pages do not show reliable results from this environment (tested 29 December), so never claim to have seen TikTok trends or view counts there.
+4. **The list in `PLAN.md`.**
+Then, for each idea: check it against every `videos/*/post.md` so nothing repeats, and give it a row in `STORY.md`.
+Before recording any script, check it three ways: is every fact right, would a bored stranger keep watching, and would a 12 year old follow it?
+
 ## Limits
 - The owner wants exactly 15 posts each UK calendar day: no fewer, no more. Never more than 15 in any 24 hours, at least 45 minutes apart. Check the account and the action history first; if the limit is reached, stop. If a post's result is unclear, check before any retry so nothing is posted twice.
 - If a topic or video fails a check, fix it or make a different one so the day still reaches 15. Never repost, clone or lightly reskin a video to get there.
