@@ -16,7 +16,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 7. A song is stuck in your head (posted)
 8. LONG: You have a hole in your vision right now (posted) [clean]
 9. The first night somewhere new is bad (posted) [cinematic]
-10. LONG: You'd give a wrong answer to fit in [clean]
+10. LONG: You'd give a wrong answer to fit in (posted) [clean]
 11. Losing £10 hurts more than finding it feels good [character]
 12. Your phone didn't buzz [clean]
 13. A new route home feels longer [cinematic]
@@ -67,7 +67,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 - [ ] One mistake can make you more likeable | pratfall effect (M) | perfect statue trips, crowd warms
 - [ ] You like it because you've seen it before | mere exposure effect | shy creature moves closer daily
 - [ ] Ask for a small favour first | foot-in-the-door | tiny door, then bigger doors
-- [ ] You'd give a wrong answer to fit in | Asch conformity | row of heads turn at once
+- [x] You'd give a wrong answer to fit in | Asch conformity | row of heads turn at once
 - [ ] They did you a favour, so now they like you | Ben Franklin effect (M) | borrowed book grows a heart
 - [ ] You think they're rude; you were just busy | attribution error | same scene, two captions
 
