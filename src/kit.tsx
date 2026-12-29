@@ -98,16 +98,16 @@ export const Face: React.FC<{t: number; look?: P; mood?: Mood; blinkSeed?: numbe
 };
 
 // The Odd Brain guy, posed by where his hands and feet are. Origin is the floor between his feet; faces right.
-export type GuyProps = {t: number; x: number; y?: number; s?: number; flip?: boolean; hip?: P; footN?: P; footF?: P; handN?: P; handF?: P; bendN?: 1 | -1; bendF?: 1 | -1; lean?: number; tilt?: number; look?: P; mood?: Mood; hair?: number; shadow?: boolean; held?: React.ReactNode; heldF?: React.ReactNode; shirt?: React.ReactNode};
-export const Guy: React.FC<GuyProps> = ({t, x, y = FLOOR, s = 1, flip = false, hip = [0, -205], footN = [22, -20], footF = [-22, -20], handN = [34, -214], handF = [-20, -214], bendN = 1, bendF = 1, lean = 0, tilt = 0, look = [0, 0], mood, hair = 0, shadow = true, held, heldF, shirt}) => {
+export type GuyProps = {t: number; x: number; y?: number; s?: number; flip?: boolean; hip?: P; footN?: P; footF?: P; handN?: P; handF?: P; bendN?: 1 | -1; bendF?: 1 | -1; lean?: number; tilt?: number; look?: P; mood?: Mood; hair?: number; shadow?: boolean; held?: React.ReactNode; heldF?: React.ReactNode; shirt?: React.ReactNode; shoeN?: string; shoeF?: string};
+export const Guy: React.FC<GuyProps> = ({t, x, y = FLOOR, s = 1, flip = false, hip = [0, -205], footN = [22, -20], footF = [-22, -20], handN = [34, -214], handF = [-20, -214], bendN = 1, bendF = 1, lean = 0, tilt = 0, look = [0, 0], mood, hair = 0, shadow = true, held, heldF, shirt, shoeN = CREAM, shoeF = CREAM}) => {
   const breathe = Math.sin(t * 2.6) * 2;
   const h: P = [hip[0], hip[1] + breathe * 0.6];
   const sh: P = [0, -345 + breathe];
   return (
     <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
       {shadow && <ellipse cx={0} cy={2} rx={104} ry={15} fill={INK} opacity={0.22} />}
-      {([[footF, "#34305f"], [footN, INK]] as [P, string][]).map(([ft, c], i) => (
-        <g key={i}><Limb pts={[h, ik(h, ft, 92, 96, -1), ft]} c={c} w={42} /><path d="M-20 -14H14Q42 -10 42 14H-20Z" fill={CREAM} transform={`translate(${ft[0]} ${ft[1] + 6})`} /></g>
+      {([[footF, "#34305f", shoeF], [footN, INK, shoeN]] as [P, string, string][]).map(([ft, c, shoe], i) => (
+        <g key={i}><Limb pts={[h, ik(h, ft, 92, 96, -1), ft]} c={c} w={42} /><path d="M-20 -14H14Q42 -10 42 14H-20Z" fill={shoe} transform={`translate(${ft[0]} ${ft[1] + 6})`} /></g>
       ))}
       <g transform={`translate(${hip[0]} ${hip[1] + 205}) rotate(${lean} 0 -190)`}>
         <Limb pts={[sh, ik(sh, handF, 70, 70, bendF), handF]} c="#d94f31" w={36} />
@@ -162,3 +162,23 @@ export const Shot: React.FC<{t: number; a: number; b: number; enter?: "cut" | "s
 };
 // Camera: look at (x, y) with zoom z
 export const Cam: React.FC<{x?: number; y?: number; z?: number; r?: number; children: React.ReactNode}> = ({x = 540, y = 960, z = 1, r = 0, children}) => <g transform={`translate(540 960) scale(${z}) rotate(${r}) translate(${-x} ${-y})`}>{children}</g>;
+
+// A bystander facing the viewer. Origin is the floor between the feet, about 470 tall at s = 1.
+export const Person: React.FC<{t: number; x: number; y?: number; s?: number; c: string; skin?: string; hair?: string; bun?: boolean; look?: P; mood?: Mood; tilt?: number; seed?: number; phone?: number; hand?: P; prop?: React.ReactNode}> = ({t, x, y = FLOOR, s = 1, c, skin = "#e0a577", hair = INK, bun = false, look, mood, tilt = 0, seed = 0, phone = 0, hand, prop}) => {
+  const b = Math.sin(t * 2.4 + seed * 2) * 3, hd: P = hand ?? [58 - phone * 34, -170 - phone * 50];
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <ellipse cx={0} cy={2} rx={84} ry={12} fill={INK} opacity={0.22} />
+      <path d="M-26 -120V-8M26 -120V-8" stroke="#34305f" strokeWidth={36} strokeLinecap="round" /><path d="M-54 6Q-54 -20 -26 -20H-8V6ZM54 6Q54 -20 26 -20H8V6Z" fill={INK} />
+      <path d={`M-66 -100V${-240 + b}Q-66 ${-302 + b} 0 ${-302 + b}Q66 ${-302 + b} 66 ${-240 + b}V-100Z`} fill={c} />
+      <Limb pts={[[-56, -240 + b], [-76, -190], [-62, -140]]} c={c} w={30} /><circle cx={-62} cy={-138} r={17} fill={skin} />
+      <g transform={`translate(0 ${b}) rotate(${tilt} 0 -300)`}>
+        {bun && <circle cx={0} cy={-462} r={34} fill={hair} />}
+        <circle cx={0} cy={-372} r={74} fill={skin} /><path d="M-78 -372A78 78 0 0 1 78 -372Q40 -416 0 -412Q-46 -410 -78 -372Z" fill={hair} />
+        <g transform="translate(0 -362)"><Face t={t} look={look} mood={mood} blinkSeed={seed} /></g>
+      </g>
+      {phone > 0.02 && <g transform={`translate(${hd[0]} ${hd[1] - 34}) scale(${phone}) rotate(-8)`}><rect x={-30} y={-46} width={60} height={92} rx={10} fill={INK} /><circle cx={0} cy={-26} r={7} fill="#5b52a8" /></g>}
+      <Limb pts={[[56, -240 + b], ik([56, -240 + b], hd, 62, 62, -1), hd]} c={c} w={30} /><g transform={`translate(${hd[0]} ${hd[1]})`}>{prop}<circle r={17} fill={skin} /></g>
+    </g>
+  );
+};
