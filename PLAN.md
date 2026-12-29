@@ -1,6 +1,6 @@
 # 100-video plan
 
-Three a day, about five weeks. Take one from a different series each time so the feed never looks repetitive. Tick each off when posted.
+Up to 15 a day, so about a week. When fewer than 20 topics are left, research and add 50 more, favouring the series with the best watch time. Take one from a different series each time so the feed never looks repetitive. Tick each off when posted.
 **(M)** = evidence is mixed or often exaggerated: say so in the video, or skip it. Every topic still gets a fresh source check before it is made.
 
 Format: hook line | what it is | main visual idea
