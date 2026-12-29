@@ -29,6 +29,13 @@ Write the day's running order in `PLAN.md` from four sources, best evidence firs
 Then, for each idea: check it against every `videos/*/post.md` so nothing repeats, and give it a row in `STORY.md`.
 Before recording any script, check it three ways: is every fact right, would a bored stranger keep watching, and would a 12 year old follow it?
 
+## Style test: 29 December to 4 January (the owner's plan; overrides other style shares below and above)
+- Three styles: `character` (our normal one, with the sharper look), `cinematic` (cinematic opening and twist) and `clean`. From 30 December: 5 of each a day, 2 long and 3 short per style.
+- Keep it fair: rotate the order daily so each style gets morning, afternoon and evening slots, never two of the same in a row, and spread the strong hook types ("pick one", dares, stories) across all three. Same voice, captions, caption style and effort. Do not change a style's look during the week except to fix a fault.
+- Write the style next to each video in the running order before making it, and in `data/videos.csv` after posting. Videos 001 to 007 had the old look, so leave them out of the result.
+- Judge each video at 24 hours: share watched to the end and average watch time as a share of its length first, then views, then likes per view. Use the middle value for each style, long and short separately, so one lucky video does not decide it.
+- Tuesday 5 January, evening: give the owner the result in plain English with the numbers. If it is close, say there is no clear winner. Do not switch styles until the owner has seen it.
+
 ## Learning from the numbers
 - After posting, add the video to `data/videos.csv`. In the first run of each day and in the evening summary, add a row per video to `data/snapshots.csv` (all videos from the last 7 days).
 - Compare videos at the same age, 24 hours after posting, and long with long, short with short. One result is a hint; call it a pattern only after at least 3 videos show it.

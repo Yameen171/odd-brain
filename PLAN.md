@@ -14,14 +14,14 @@ Make these in this order, whatever the series rule says. If one fails its checks
 5. LONG: You remember things that never happened (posted)
 6. One of these is bouba, one is kiki (posted)
 7. A song is stuck in your head (posted)
-8. LONG: You have a hole in your vision right now (posted)
-9. The first night somewhere new is bad
-10. LONG: You'd give a wrong answer to fit in
-11. Losing £10 hurts more than finding it feels good
-12. Your phone didn't buzz
-13. A new route home feels longer
-14. LONG: That horoscope is about everyone
-15. LONG: You can miss a gorilla
+8. LONG: You have a hole in your vision right now (posted) [clean]
+9. The first night somewhere new is bad [cinematic]
+10. LONG: You'd give a wrong answer to fit in [clean]
+11. Losing £10 hurts more than finding it feels good [character]
+12. Your phone didn't buzz [clean]
+13. A new route home feels longer [cinematic]
+14. LONG: That horoscope is about everyone [cinematic]
+15. LONG: You can miss a gorilla [character]
 
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
