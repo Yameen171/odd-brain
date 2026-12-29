@@ -1,6 +1,6 @@
 # Odd Brain: how to make and post a video
 
-One vertical animated video about a surprising brain or psychology fact. TikTok only for now; YouTube is on hold until the owner says so.
+One vertical animated video about a surprising brain or psychology fact. Every video goes to TikTok and then to YouTube Shorts. YouTube starts once the connected channel has been confirmed as the right one.
 
 ## Steps
 1. Run `tools/setup.sh`.
@@ -14,6 +14,7 @@ One vertical animated video about a surprising brain or psychology fact. TikTok 
 8. Save to `videos/NNN-topic/video.mp4` with a `post.md` (caption and sources). Commit and push to main. Under 100 MB.
 9. Check the raw.githubusercontent.com link returns the same file, then post once with Windsor.ai `tiktok_organic_create_video_post`, `is_ai_generated: false`: TikTok's Creator Academy does not require the label for stylised cartoons with generic text-to-speech. Set it to true if a video ever has realistic people or scenes, or a voice that sounds like a real known person.
 10. Confirm the video appears on the account, and record its link in `post.md`.
+11. YouTube: upload the same file once with Windsor.ai `youtube_upload_video`: `privacy_status: public`, `made_for_kids: false`, a hook title under 70 characters, and the caption and sources as the description. Record the link in `post.md`. Same daily total as TikTok: at most 15 in any 24 hours. If the quota or upload limit is used up, stop trying for this run and send the oldest missing video in a later run, at most two YouTube uploads per run. YouTube trouble never holds up TikTok.
 
 ## Limits
 - The owner wants exactly 15 posts each UK calendar day: no fewer, no more. Never more than 15 in any 24 hours, at least 45 minutes apart. Check the account and the action history first; if the limit is reached, stop. If a post's result is unclear, check before any retry so nothing is posted twice.
