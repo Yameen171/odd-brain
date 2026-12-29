@@ -8,3 +8,5 @@ Sources:
 - https://pubsonline.informs.org/doi/10.1287/mksc.2020.1231
 - https://ecommons.cornell.edu/entities/publication/0c5b506a-f8d3-4a4c-8825-b2c715e9f956
 - https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/The-Limits-of-Attraction.pdf
+
+TikTok: https://www.tiktok.com/@a4xdxc/video/7724608210589584679

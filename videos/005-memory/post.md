@@ -8,3 +8,5 @@ Sources:
 - https://psychology.hanover.edu/classes/Cognition/Papers/RoedigerMcDermott%201996%20DRM%20False.pdf
 - https://pubmed.ncbi.nlm.nih.gov/37017540/
 - https://scientificamerican.com/article/people-likely-arent-as-susceptible-to-false-memories-as-researchers-thought
+
+TikTok: https://www.tiktok.com/@a4xdxc/video/7724638604839914791

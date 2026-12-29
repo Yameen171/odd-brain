@@ -39,3 +39,4 @@ Before rendering, read the script as a bored stranger: at each line, is there a 
 ## What the numbers say
 - 001 doorway, first 90 minutes: 382 views, 30 likes, 5.7s average watch of 17s, 10% watched to the end. People leave early, so the first 6 seconds need a surprise and a reason to stay, not an explanation.
 - 002 tickle, first 50 minutes: 185 views, 4 likes, 8.5s average watch of 23s, 14% watched to the end. Asking people to try something held them longer than 001, but it is an early, small sample.
+- 09:12 on 29 December (views / average watch / watched to the end): 001 561 / 6.3s of 17s / 12%; 002 640 / 8.8s of 23s / 18%; 003 LONG 425 / 13.5s of 64s / 7%; 004 341 / 7.9s of 27s / 14%; 005 LONG 223 / 9.8s of 64s / 5%. Newer videos have had less time, so views are not comparable yet. So far a choice about money (003) holds longest, and a request to try something (002) is finished most.

@@ -7,3 +7,5 @@ Notes: T-shirt studies by Gilovich, Medvec and Savitsky, 2000. Wearers guessed a
 Sources:
 - https://pubmed.ncbi.nlm.nih.gov/10707330/
 - https://en.wikipedia.org/wiki/Spotlight_effect
+
+TikTok: https://www.tiktok.com/@a4xdxc/video/7724621819814153505
