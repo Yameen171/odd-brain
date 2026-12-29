@@ -11,7 +11,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 2. You can't tickle yourself (posted)
 3. LONG: The middle price is a trick (posted)
 4. Nobody noticed your stain (posted)
-5. LONG: You remember things that never happened
+5. LONG: You remember things that never happened (posted)
 6. One of these is bouba, one is kiki
 7. A song is stuck in your head
 8. LONG: You have a hole in your vision right now
@@ -25,7 +25,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
-- [ ] You remember things that never happened | false memories | photo album redraws itself
+- [x] You remember things that never happened | false memories | photo album redraws itself
 - [ ] Why you can't forget unfinished tasks | Zeigarnik effect (M) | sticky notes chase him down the street
 - [ ] The word is on the tip of your tongue | tip-of-the-tongue state | fishing for a word that keeps slipping the hook
 - [ ] You only remember the start and the end | serial position effect | train whose middle carriages fade
