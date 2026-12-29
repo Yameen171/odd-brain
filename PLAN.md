@@ -17,7 +17,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 8. LONG: You have a hole in your vision right now (posted) [clean]
 9. The first night somewhere new is bad (posted) [cinematic]
 10. LONG: You'd give a wrong answer to fit in (posted) [clean]
-11. Losing £10 hurts more than finding it feels good [character]
+11. Losing £10 hurts more than finding it feels good (posted) [character]
 12. Your phone didn't buzz [clean]
 13. A new route home feels longer [cinematic]
 14. LONG: That horoscope is about everyone [cinematic]
@@ -51,7 +51,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 - [ ] You paid, so you stay | sunk cost | drags a growing anchor out of a cinema
 - [x] The middle price is a trick | decoy effect | popcorn sizes hold auditions
 - [ ] The first number you hear traps you | anchoring | number nails his shoe to the floor
-- [ ] Losing £10 hurts more than finding it feels good | loss aversion | lopsided seesaw
+- [x] Losing £10 hurts more than finding it feels good | loss aversion | lopsided seesaw
 - [ ] You love it because you built it | IKEA effect | hugs a wobbly chair
 - [ ] It's worth more once it's yours | endowment effect | mug grows a crown when he holds it
 - [ ] Too many options, no choice | choice overload (M) | wall of jam closes in
