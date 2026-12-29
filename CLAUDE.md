@@ -57,8 +57,12 @@ Before recording any script, check it three ways: is every fact right, would a b
 - This repository is public: no emails, account ids, passwords or private details.
 
 ## Weekly YouTube video (separate from the 15 a day)
-- One a week, 6 to 8 minutes, 1920x1080, YouTube only, on the confirmed channel. Pick the theme from the week's best-watched topics.
+- One a week, about 10 minutes (9 to 10:30), 1920x1080, YouTube only, on the confirmed channel. The owner's idea (29 December): **one true, gripping story** about a landmark, a building or a piece of history, not a list of brain facts.
 - One story running through it, not a list of old clips: new script, new scenes, the same character, voice, font and colours. Reuse components, never whole videos. Captions sit low and small enough for widescreen.
 - Hook and promise in 10 seconds, a new question before each answer, a change of scene or idea at least every 20 seconds, the strongest part last. Never pad to reach the length.
 - Same fact rules as the short videos, sources in the description. Render in parts, keep the file under 95 MB, and look at frames from every scene.
 - Save to `videos/weekly-NN-topic/`. Upload private with `publish_at` set to 17:00 UK that day, so it goes public then.
+- Story shape: open on the strangest moment, ask one question and hold the answer until near the end; a new turn at least every 60 to 90 seconds; end on a twist. Where it fits, one short "why people's brains fell for it" moment ties it to Oddbrain. Never state a legend as fact: say which parts are disputed. Check every name, date and number against at least two sources and list them in the description.
+- Story ideas: the man who sold the Eiffel Tower (Victor Lustig); how the Leaning Tower of Pisa was saved; the Winchester Mystery House, legend against record. Add more as they are found.
+- Look: cinematic style, wide 1920x1080, 30fps so it renders in time. GitHub refuses files over 100 MB, so keep the file under 95 MB and check that it still looks sharp. Render in parts and join them, only while no TikTok video is rendering.
+- YouTube allows one upload a day, so on that day this video takes the slot instead of a Short.
