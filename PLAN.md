@@ -5,6 +5,24 @@ Up to 15 a day, so about a week. When fewer than 20 topics are left, research an
 
 Format: hook line | what it is | main visual idea
 
+## Running order: 29 December
+Make these in this order, whatever the series rule says. If one fails its checks, swap in another topic. LONG = 62 to 80 seconds. After these, choose from the lists below.
+1. Doorway effect (posted)
+2. You can't tickle yourself
+3. The middle price is a trick
+4. Nobody noticed your stain
+5. LONG: You remember things that never happened
+6. One of these is bouba, one is kiki
+7. A song is stuck in your head
+8. You have a hole in your vision right now
+9. The first night somewhere new is bad
+10. LONG: You'd give a wrong answer to fit in
+11. Losing £10 hurts more than finding it feels good
+12. Your phone didn't buzz
+13. A new route home feels longer
+14. That horoscope is about everyone
+15. LONG: You can miss a gorilla
+
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
 - [ ] You remember things that never happened | false memories | photo album redraws itself
