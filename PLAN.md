@@ -10,7 +10,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 1. Doorway effect (posted)
 2. You can't tickle yourself (posted)
 3. LONG: The middle price is a trick (posted)
-4. Nobody noticed your stain
+4. Nobody noticed your stain (posted)
 5. LONG: You remember things that never happened
 6. One of these is bouba, one is kiki
 7. A song is stuck in your head
@@ -60,7 +60,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 - [ ] Why you picked the easy default | default effect | conveyor belt carries him along
 
 ## 4. Other people
-- [ ] Nobody noticed your stain | spotlight effect | spotlight clicks off, crowd on phones
+- [x] Nobody noticed your stain | spotlight effect | spotlight clicks off, crowd on phones
 - [ ] More people, less help | bystander effect (M) | everyone looks at everyone else
 - [ ] Yawning is contagious | contagious yawning | yawn hops from head to head
 - [ ] You copy people without knowing | chameleon effect (M) | mirror-image café scene
