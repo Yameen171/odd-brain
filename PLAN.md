@@ -21,7 +21,25 @@ Make these in this order, whatever the series rule says. If one fails its checks
 12. Your phone didn't buzz (posted) [clean]
 13. A new route home feels longer (posted) [cinematic]
 14. LONG: That horoscope is about everyone (posted) [cinematic]
-15. LONG: You can miss a gorilla [character]
+15. LONG: You can miss a gorilla (posted) [character]
+
+## Running order: 30 December
+5 of each style, 2 long and 3 short each. In the first run, check this week's topics and swap in up to 2 timely ones, keeping the style and length of the slot. Each first line below is a draft: finish it, then fact-check.
+1. Say the colour, not the word [clean] | "Say the colour. Not the word. Go."
+2. That jolt as you fall asleep [cinematic] | "You're nearly asleep. Then you fall."
+3. The first number you hear traps you [character] | "Higher or lower than 65? Pick one."
+4. LONG: Stare here, then look away [clean] | "Stare at the dot. Don't blink. Something's going to appear."
+5. LONG: Slow motion in a scare happens afterwards [cinematic] | "They dropped people off a tower to test one thing."
+6. £9.99 is not £9 [character] | "Which one's cheaper? Quick."
+7. Why you see faces in plug sockets [clean] | "Which one of these is angry?"
+8. Your name cuts through any noise [cinematic] | "Somebody in this crowd just said your name."
+9. LONG: You don't know how a zip works [character] | "Draw a bike. You've got ten seconds."
+10. LONG: These two greys are the same [clean] | "Which square is darker, A or B?"
+11. LONG: The moon isn't bigger, your brain is guessing [cinematic] | "Which moon is bigger?"
+12. Don't think of a white bear [character] | "Whatever you do, don't picture a white bear."
+13. A word repeated stops being a word [clean] | "Say 'spoon' ten times. Out loud."
+14. LONG: You paid, so you stay [character] | "The film's terrible. Stay or leave?"
+15. A smell just threw you back ten years [cinematic] | "One smell, and you're six years old again."
 
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
@@ -37,7 +55,7 @@ Make these in this order, whatever the series rule says. If one fails its checks
 
 ## 2. Your eyes are lying
 - [x] You have a hole in your vision right now | blind spot | viewer test with a dot that vanishes
-- [ ] You can miss a gorilla | inattentional blindness | huge odd thing strolls behind the action
+- [x] You can miss a gorilla | inattentional blindness | huge odd thing strolls behind the action
 - [ ] The whole room changed and you didn't notice | change blindness | background swaps, then a reveal
 - [ ] Why you see faces in plug sockets | pareidolia | house, car and socket all pull faces
 - [ ] The first tick of a clock lasts too long | stopped-clock illusion | second hand freezes and sweats
