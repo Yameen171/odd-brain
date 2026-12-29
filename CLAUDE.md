@@ -16,8 +16,8 @@ One vertical animated video about a surprising brain or psychology fact. TikTok 
 10. Confirm the video appears on the account, and record its link in `post.md`.
 
 ## Limits
-- At most 15 posts in any 24 hours, at least 45 minutes apart. Check the account and the action history first; if the limit is reached, stop. If a post's result is unclear, check before any retry so nothing is posted twice.
-- 15 is a ceiling, not a target to force: never repost, clone or lightly reskin a video to reach it.
+- The owner wants exactly 15 posts each UK calendar day: no fewer, no more. Never more than 15 in any 24 hours, at least 45 minutes apart. Check the account and the action history first; if the limit is reached, stop. If a post's result is unclear, check before any retry so nothing is posted twice.
+- If a topic or video fails a check, fix it or make a different one so the day still reaches 15. Never repost, clone or lightly reskin a video to get there.
 - Move shared parts (character, captions, camera, props) into reusable components so each video costs less to make and more effort goes into the new scene.
 - If facts or quality fall short, do not post. Say why.
 - Never delete posts, reply to comments, spend money or change the account.
