@@ -141,4 +141,4 @@ Make these in this order, whatever the series rule says. If one fails its checks
 - [ ] That horoscope is about everyone | Barnum effect | same letter to every door
 - [ ] You trust one good trait too far | halo effect | halo polishes everything
 - [ ] Bad news sticks harder | negativity bias | velcro and teflon
-- [x] You can spot everyone's bias but yours | bias blind spot | mirror goes foggy
+- [ ] You can spot everyone's bias but yours | bias blind spot | mirror goes foggy
