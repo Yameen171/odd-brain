@@ -8,3 +8,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Phantom_vibration_syndrome
 - https://www.bmj.com/content/341/bmj.c6914.long
 - https://pubmed.ncbi.nlm.nih.gov/21159761/
+
+TikTok: https://www.tiktok.com/@a4xdxc/video/7724745386195176743

@@ -11,6 +11,7 @@ import {HotelComposition} from "./Hotel";
 import {LinesComposition} from "./Lines";
 import {CoinComposition} from "./Coin";
 import {BuzzComposition} from "./Buzz";
+import {RoadComposition} from "./Road";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -26,6 +27,7 @@ export const RemotionRoot: React.FC = () => (
     <LinesComposition />
     <CoinComposition />
     <BuzzComposition />
+    <RoadComposition />
     <Avatars />
   </>
 );
