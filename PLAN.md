@@ -141,6 +141,24 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 14. LONG: There's something in this box [cinematic]
 15. The button that does nothing [character]
 
+## Running order: 5 January
+10 LONG, 5 short, 5 of each style. All checked against every earlier title (30 December): 056, 043, 038, 104 and 055 had already used five first ideas, so those were swapped.
+1. LONG: The horse that could do maths [character] 106-hans
+2. LONG: These strawberries aren't red [clean] 107-berries
+3. LONG: The iron bar through his head [cinematic] 108-gage
+4. How many animals did Moses take? [character] 109-moses
+5. LONG: Four cards, one rule [clean] 110-cards
+6. LONG: Three men walked, and felt a fourth [cinematic] 111-fourth
+7. LONG: The brain that grew [character] 112-cab
+8. LONG: Where does a million go? [clean] 113-million
+9. The goldfish remembers [cinematic] 114-goldfish
+10. LONG: They stopped throwing you the ball [character] 115-ball
+11. The dot that vanishes [clean] 116-vanish
+12. LONG: The night the Martians didn't land [cinematic] 117-martians
+13. A bat and a ball [character] 118-bat
+14. LONG: Does shouting work? [clean] 119-shout
+15. Why's the moon following you? [cinematic] 120-follow
+
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
 - [x] You remember things that never happened | false memories | photo album redraws itself
