@@ -7,3 +7,5 @@ Notes: simultaneous contrast, and Edward Adelson's checker shadow (1995). Every 
 Sources:
 - https://persci.mit.edu/gaz/publications/gazzan.dir/gazzan.htm
 - https://illusionsindex.org/ir/20-checkershadow
+
+Sound effects added 30 December (made in our own code).
