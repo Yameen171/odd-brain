@@ -162,9 +162,9 @@ export const Brain: React.FC<{t: number; x: number; y: number; s?: number; squas
   );
 };
 
-// A shot that lives from `a` to `b` and arrives with a transition. Keep the previous shot alive for `over` seconds.
+// A shot that lives from `a` to `b` and arrives with a transition. The old one stays underneath for 0.6s while the next arrives.
 export const Shot: React.FC<{t: number; a: number; b: number; enter?: "cut" | "slide" | "slideL" | "iris" | "drop"; over?: number; cx?: number; cy?: number; children: React.ReactNode}> = ({t, a, b, enter = "cut", over = 0.4, cx = 540, cy = 860, children}) => {
-  if (t < a || t >= b) return null;
+  if (t < a || t >= b + 0.6) return null; // stays underneath until the next shot has covered it: no empty flash
   const id = `s${Math.round(a * 1000)}`;
   const u = enter === "cut" ? 1 : interpolate(t, [a, a + over], [0, 1], ease);
   const move = enter === "slide" ? `translate(${(1 - u) * 1080} 0)` : enter === "slideL" ? `translate(${(u - 1) * 1080} 0)` : enter === "drop" ? `translate(0 ${(pop(t, a, 15, 120) - 1) * 1920})` : undefined;
