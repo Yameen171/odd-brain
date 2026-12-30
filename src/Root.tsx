@@ -1,5 +1,6 @@
 import {CitiCompositions} from "./citicorp/Story";
 import {MonaCompositions} from "./monalisa/Story";
+import {LbridgeCompositions} from "./londonbridge/Story";
 import {MyComposition} from "./Composition";
 import {TickleComposition} from "./Tickle";
 import {Avatars} from "./Avatar";
@@ -68,7 +69,7 @@ export const RemotionRoot: React.FC = () => (
     <LetterComposition />
     <BounceComposition /><StroopComposition /><JoltComposition /><AnchorComposition /><GhostComposition /><SlowmoComposition /><PennyComposition /><FacesComposition /><NameComposition /><BikeComposition /><GreysComposition /><MoonComposition /><BearComposition /><SpoonComposition /><SunkComposition /><SmellComposition /><YearComposition /><TheComposition /><YawnComposition /><FrogComposition /><ChangeComposition /><ClockComposition /><BabyComposition /><FlipComposition /><DreamComposition /><TapComposition /><HandComposition /><CrispComposition /><ColdComposition /><PastComposition /><MondayComposition />
     <EiffelComposition />
-    <StoryCompositions /><CitiCompositions /><MonaCompositions />
+    <StoryCompositions /><CitiCompositions /><MonaCompositions /><LbridgeCompositions />
     <Avatars />
     <Brand />
   </>
