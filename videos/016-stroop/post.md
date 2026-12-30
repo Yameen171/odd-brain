@@ -8,3 +8,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Stroop_effect
 - https://www.apa.org/research-practice/conduct-research/stroop-effect
 - https://www.simplypsychology.org/stroop-effect.html
+
+TikTok: https://www.tiktok.com/@a4xdxc/video/7724993218521173287

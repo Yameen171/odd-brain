@@ -172,7 +172,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. New Year topics first and last. Eve
 
 ## 8. Words and numbers
 - [x] One of these is bouba, one is kiki | bouba/kiki effect | round and spiky characters
-- [ ] Say the colour, not the word | Stroop effect | viewer test
+- [x] Say the colour, not the word | Stroop effect | viewer test
 - [ ] A word repeated stops being a word | semantic satiation | word melts
 - [ ] You just learned a word; now it's everywhere | frequency illusion | word peeks from corners
 - [ ] It rhymes, so it feels true | rhyme as reason | two signs, one dances

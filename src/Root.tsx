@@ -33,6 +33,11 @@ import {BabyComposition} from "./Baby";
 import {FlipComposition} from "./Flip";
 import {DreamComposition} from "./Dream";
 import {TapComposition} from "./Tap";
+import {SwapComposition} from "./Swap";
+import {LaterComposition} from "./Later";
+import {IfComposition} from "./If";
+import {TenthComposition} from "./Tenth";
+import {NoseComposition} from "./Nose";
 import {LucidComposition} from "./Lucid";
 import {CrowdComposition} from "./Crowd";
 import {PetrichorComposition} from "./Petrichor";
@@ -78,7 +83,7 @@ export const RemotionRoot: React.FC = () => (
     <BuzzComposition />
     <RoadComposition />
     <LetterComposition />
-    <BounceComposition /><StroopComposition /><JoltComposition /><AnchorComposition /><GhostComposition /><SlowmoComposition /><PennyComposition /><FacesComposition /><NameComposition /><BikeComposition /><GreysComposition /><MoonComposition /><BearComposition /><SpoonComposition /><SunkComposition /><SmellComposition /><YearComposition /><TheComposition /><YawnComposition /><FrogComposition /><ChangeComposition /><ClockComposition /><BabyComposition /><FlipComposition /><DreamComposition /><TapComposition /><HandComposition /><CrispComposition /><ColdComposition /><PastComposition /><MondayComposition /><HabitComposition /><DriftComposition /><TipComposition /><RuleComposition /><DriverComposition /><PetrichorComposition /><MugComposition /><PenComposition /><LucidComposition /><CrowdComposition />
+    <BounceComposition /><StroopComposition /><JoltComposition /><AnchorComposition /><GhostComposition /><SlowmoComposition /><PennyComposition /><FacesComposition /><NameComposition /><BikeComposition /><GreysComposition /><MoonComposition /><BearComposition /><SpoonComposition /><SunkComposition /><SmellComposition /><YearComposition /><TheComposition /><YawnComposition /><FrogComposition /><ChangeComposition /><ClockComposition /><BabyComposition /><FlipComposition /><DreamComposition /><TapComposition /><HandComposition /><CrispComposition /><ColdComposition /><PastComposition /><MondayComposition /><HabitComposition /><DriftComposition /><TipComposition /><RuleComposition /><DriverComposition /><PetrichorComposition /><MugComposition /><PenComposition /><LucidComposition /><CrowdComposition /><TenthComposition /><NoseComposition /><SwapComposition /><LaterComposition /><IfComposition />
     <EiffelComposition />
     <StoryCompositions /><CitiCompositions /><MonaCompositions /><LbridgeCompositions /><PisaCompositions />
     <Avatars />
