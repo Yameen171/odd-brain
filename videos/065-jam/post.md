@@ -8,3 +8,5 @@ Sources:
 - https://www.bps.org.uk/research-digest/less-always-more-testing-limits-choice-paradox
 - https://abcwest.cogs.indiana.edu/pmwiki/pdf/scheibehenne.options.2010.pdf
 - https://insight.kellogg.northwestern.edu/article/what-predicts-consumer-choice-overload
+
+Sound effects: yes. Checked 30 December: frames, words, sound.
