@@ -11,4 +11,4 @@ Sources:
 
 TikTok: https://www.tiktok.com/@a4xdxc/video/7724715597480693025
 
-YouTube Short: in the Buffer queue for 30 December 2026.
+YouTube Short: scheduled with Buffer, 30 December 2026, 15:30 UK.

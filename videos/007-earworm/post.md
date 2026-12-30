@@ -10,5 +10,3 @@ Sources:
 - https://www.scientificamerican.com/article/how-do-you-solve-a-problem-like-an-earworm/
 
 TikTok: https://www.tiktok.com/@a4xdxc/video/7724668518356028711
-
-YouTube Short: in the Buffer queue for 30 December 2026.

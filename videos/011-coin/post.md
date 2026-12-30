@@ -10,5 +10,3 @@ Sources:
 - https://pure.mpg.de/pubman/item/item_3157665_8/component/file_3162698/id10008368.pdf
 
 TikTok: https://www.tiktok.com/@a4xdxc/video/7724730835080957223
-
-YouTube Short: in the Buffer queue for 30 December 2026.

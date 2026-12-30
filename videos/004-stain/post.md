@@ -9,5 +9,3 @@ Sources:
 - https://en.wikipedia.org/wiki/Spotlight_effect
 
 TikTok: https://www.tiktok.com/@a4xdxc/video/7724621819814153505
-
-YouTube Short: in the Buffer queue for 30 December 2026.
