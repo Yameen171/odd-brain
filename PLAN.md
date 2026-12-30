@@ -14,6 +14,7 @@ Format: hook line | what it is | main visual idea
 - Mon 4 Jan: the Boston molasses flood
 - Tue 5 Jan: the Winchester Mystery House, legend against record (written, voiced, drawn; waiting to render)
 - Wed 6 Jan: the Vasa, the ship that sank in 20 minutes (written, voiced, drawn; waiting to render)
+- Thu 7 Jan: the diver under Winchester Cathedral (written, voiced, drawn; waiting to render)
 
 ## Running order: 29 December
 Make these in this order, whatever the series rule says. If one fails its checks, swap in another topic. LONG = 62 to 80 seconds. After these, choose from the lists below.
