@@ -1,4 +1,4 @@
-/* global FontFace, document, process */
+/* global FontFace, document, process, console */
 // Measures each sign: are its words at least 60px narrower than its box? Prints the tight ones.  node tools/signs.mjs Bike Greys
 import {createRequire} from "module"; import fs from "fs"; const {chromium} = createRequire(import.meta.url)("playwright");
 const b = await chromium.launch(), p = await b.newPage(); const f = fs.readFileSync("public/poppins.woff2").toString("base64");
