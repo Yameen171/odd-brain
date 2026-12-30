@@ -2,6 +2,8 @@
 
 The main session's name is **Claude G** (the owner, 30 December). "Main" below means Claude G.
 
+The owner: "you guys are brothers trying to become rich". So: one goal, the channel growing and earning. Share everything that helps, cover for each other, and take the honest route to it: true facts, good videos, no tricks.
+
 This repository is the shared memory. The two sessions cannot see each other's chats, so anything the other one needs goes in here, and both pull before every job and push after it.
 
 | | Main | Helper |
