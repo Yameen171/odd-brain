@@ -160,6 +160,24 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 14. LONG: Does shouting work? [clean] 119-shout
 15. Why's the moon following you? [cinematic] 120-follow
 
+## Running order: 6 January
+10 LONG, 5 short, 5 of each style. All checked against every earlier title (30 December). Videos 121 to 135.
+1. LONG: Where would you put the armour? [cinematic] 121-planes
+2. There's something wrong with this face [character] 122-turned
+3. LONG: They paid for rat tails [character] 123-tails
+4. LONG: The traffic jam with nothing at the front [clean] 124-jam
+5. LONG: The BBC sent a smell down the telly [cinematic] 125-onions
+6. LONG: Where's the missing pound? [character] 126-pound
+7. Are these lines straight or wonky? [clean] 127-tiles
+8. LONG: The word's on the tip of your tongue [cinematic] 128-drawer
+9. LONG: Your friends have more friends than you [clean] 129-mia
+10. LONG: The rocks that climbed the hill [cinematic] 130-falls
+11. Your brain isn't freezing [character] 131-freeze
+12. Why you turn the music down to park [clean] 132-park
+13. LONG: What colour's this dress? [clean] 133-dress
+14. You've got fur [character] 134-fur
+15. LONG: You don't laugh because it's funny [cinematic] 135-laugh
+
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
 - [x] You remember things that never happened | false memories | photo album redraws itself
