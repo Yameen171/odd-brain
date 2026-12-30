@@ -4,7 +4,7 @@ One vertical animated video about a surprising brain or psychology fact. These g
 
 ## Steps
 1. Run `tools/setup.sh`.
-2. Read `videos/*/post.md`. Never repeat a topic or reuse the last video's scene, camera moves or structure. Same look, new story.
+2. Read `videos/*/post.md`. Never repeat a topic or reuse the last video's scene, camera moves or structure. Same look, new story. The owner (30 December): never reuse old videos, always new ideas. That means no remakes, longer versions or part twos of a video that did well: learn why it worked and use that on a new topic. The only repost is the daily best 5 as YouTube Shorts, which the owner asked for.
 3. Take the next topic from `PLAN.md` (a different series from the last video), tick it off once posted, and find at least two reliable sources. Check for failed replications. Word claims as strongly as the evidence allows and no further. No medical or mental-health advice, no diagnosing viewers, no invented numbers or stories.
 4. Write 4 to 6 short lines, 15 to 30 seconds. At least 6 of each day's 15 run 62 to 80 seconds instead, with a full story (hook, demonstration, why, twist, takeaway): TikTok Creator Rewards only pays on videos over a minute. Never pad. The first line must hook on its own. Follow `STORY.md`: it has the rules for keeping people watching and the story for each planned video. Write a row there for any video that has none before scripting it. After each day, use watch time to improve those rules.
 5. Voice: `tools/say.py`, voice `am_michael`. Do not change the voice, font, colours or caption style; the owner likes them. **The narration must flow (owner's request, 29 December):** write it as one person telling a story, with sentences that lead into each other (and, but, so, because), mixed lengths, no string of tiny statements. Lines between `pause:` marks are spoken in one take, so use `pause:` only for a real beat, never between ordinary sentences. The json holds the exact time of every word.
@@ -41,6 +41,8 @@ Write the day's running order in `PLAN.md` from four sources, best evidence firs
 4. **The list in `PLAN.md`.**
 Then, for each idea: check it against every `videos/*/post.md` so nothing repeats, and give it a row in `STORY.md`.
 Before recording any script, check it three ways: is every fact right, would a bored stranger keep watching, and would a 12 year old follow it?
+
+**Length (agreed 30 December):** 6 of 15 over a minute until Tuesday 5 January, then report long against short to the owner. If long videos hold people better by then, suggest 9, then 12, then 15.
 
 ## Style test: 29 December to 4 January (the owner's plan; overrides other style shares below and above)
 - Three styles: `character` (our normal one, with the sharper look), `cinematic` (cinematic opening and twist) and `clean`. From 30 December: 5 of each a day, 2 long and 3 short per style.
