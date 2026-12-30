@@ -40,3 +40,5 @@ New true story every day.
 #history #eiffeltower #truestory
 
 Settings: YouTube only, private with publish_at 17:00 UK on 30 December, not made for kids.
+
+YouTube: https://www.youtube.com/watch?v=1FNqKa4CBak (public 30 December, 17:00 UK; thumbnail set 11:39)
