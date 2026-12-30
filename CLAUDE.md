@@ -2,6 +2,8 @@
 
 One vertical animated video about a surprising brain or psychology fact. These go to TikTok, 15 a day. YouTube gets the best 5 from the day before as Shorts, and one 10-minute story a day.
 
+If the owner says you are the helper, follow `HELPER.md` instead: helpers never post.
+
 ## Steps
 1. Run `tools/setup.sh`.
 2. Read `videos/*/post.md`. Never repeat a topic or reuse the last video's scene, camera moves or structure. Same look, new story. The owner (30 December): never reuse old videos, always new ideas. That means no remakes, longer versions or part twos of a video that did well: learn why it worked and use that on a new topic. The only repost is the daily best 5 as YouTube Shorts, which the owner asked for.
