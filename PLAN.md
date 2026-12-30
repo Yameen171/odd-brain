@@ -50,6 +50,24 @@ Make these in this order, whatever the series rule says. If one fails its checks
 14. LONG: You paid, so you stay [character] | "The film's terrible. Stay or leave?"
 15. A smell just threw you back ten years [cinematic] | "One smell, and you're six years old again."
 
+## Running order: 31 December
+Same mix: 10 LONG, 5 short, 5 of each style. New Year topics first and last. In the first run, check this week's topics and the retention figures, then finish each first line and fact-check it.
+1. LONG: Years go faster as you age [cinematic] | "Did this year go faster than last year? Yes or no."
+2. Your brain skips the the mistake [clean] | "One of these signs is wrong. A or B?"
+3. Yawning is contagious [character] | "Don't yawn. Bet you can't."
+4. LONG: The first tick of a clock lasts too long [clean] | "Look at the clock. Did it just stop?"
+5. LONG: Why you can't remember being a baby [cinematic] | "What's your first ever memory?"
+6. You love it because you built it [character] | "Which frog's worth more?"
+7. LONG: The whole room changed and you didn't notice [clean] | "Something's about to change. Spot it."
+8. LONG: A coin doesn't remember [character] | "Five heads in a row. What's next?"
+9. You forget most dreams by breakfast [cinematic] | "Quick. What did you dream last night?"
+10. LONG: Knowing it makes you bad at explaining it [clean] | "I'm tapping a song. Name it."
+11. LONG: A fake hand can feel like yours [cinematic] | "Which hand is yours, A or B?"
+12. Crunchier sound, fresher crisp [clean] | "Which crisp is fresher, A or B?"
+13. LONG: The last bit decides how you remember it [character] | "Ice bath. One minute, or a minute and a half?"
+14. LONG: You live a moment in the past [cinematic] | "Clap. That already happened."
+15. LONG: Mondays make you want a fresh start [character] | "You're starting on the first, aren't you?"
+
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
 - [x] You remember things that never happened | false memories | photo album redraws itself
