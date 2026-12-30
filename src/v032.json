@@ -1,0 +1,151 @@
+{
+ "total": 30.615,
+ "lines": [
+  {
+   "text": "One of these signs is wrong. A, or B?",
+   "start": 0.0622,
+   "dur": 2.4128,
+   "words": [
+    0.062,
+    0.2,
+    0.28,
+    0.523,
+    0.905,
+    1.074,
+    1.736,
+    2.04,
+    2.253
+   ]
+  },
+  {
+   "text": "It's A. Read it again, slowly. Paris, in the, the, spring.",
+   "start": 4.1824,
+   "dur": 3.0426,
+   "words": [
+    4.182,
+    4.372,
+    4.586,
+    4.769,
+    4.851,
+    5.229,
+    5.976,
+    6.418,
+    6.546,
+    6.704,
+    6.914
+   ]
+  },
+  {
+   "text": "Your eyes don't slide along a line. They hop. And they often hop straight over little words.",
+   "start": 7.5979,
+   "dur": 5.4134,
+   "words": [
+    7.598,
+    7.829,
+    8.227,
+    8.483,
+    8.889,
+    9.185,
+    9.276,
+    9.73,
+    9.929,
+    10.58,
+    10.677,
+    10.851,
+    11.211,
+    11.513,
+    11.875,
+    12.102,
+    12.367
+   ]
+  },
+  {
+   "text": "Your brain just fills them in, and never tells you.",
+   "start": 13.1739,
+   "dur": 2.7689,
+   "words": [
+    13.174,
+    13.378,
+    13.781,
+    14.093,
+    14.417,
+    14.602,
+    14.842,
+    14.964,
+    15.252,
+    15.624
+   ]
+  },
+  {
+   "text": "It's why you can't find your own mistakes. You already know what it's meant to say, so that's what you see.",
+   "start": 16.0798,
+   "dur": 5.3852,
+   "words": [
+    16.08,
+    16.254,
+    16.477,
+    16.629,
+    16.954,
+    17.223,
+    17.362,
+    17.586,
+    18.541,
+    18.708,
+    19.071,
+    19.293,
+    19.41,
+    19.584,
+    19.749,
+    19.905,
+    20.242,
+    20.385,
+    20.634,
+    20.809,
+    20.994
+   ]
+  },
+  {
+   "text": "The fix? Read it out loud. Your mouth can't hop.",
+   "start": 21.5812,
+   "dur": 3.4188,
+   "words": [
+    21.581,
+    21.758,
+    22.528,
+    22.718,
+    22.806,
+    23.057,
+    23.771,
+    23.966,
+    24.349,
+    24.657
+   ]
+  },
+  {
+   "text": "Oh, and the big sign that's been at the top this whole time? Go on. Read that one slowly.",
+   "start": 25.5071,
+   "dur": 5.0929,
+   "words": [
+    25.507,
+    25.836,
+    25.934,
+    26.047,
+    26.304,
+    26.655,
+    26.827,
+    26.992,
+    27.071,
+    27.194,
+    27.515,
+    27.688,
+    27.98,
+    28.625,
+    28.851,
+    29.437,
+    29.682,
+    29.864,
+    30.137
+   ]
+  }
+ ]
+}
