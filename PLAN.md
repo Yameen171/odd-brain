@@ -214,6 +214,54 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 14. LONG: Everybody came to her door [character] 159-berners
 15. You only read the top half [clean] 162-half
 
+## Running order: 9 January
+10 LONG, 5 short, 5 of each style. Checked against every earlier title and post.md (30 December). Videos 166 to 180, in posting order. Facts below come from searches of the pages named; use only these facts, or check new ones in two places. Claim a video in `TEAM.md` before making it.
+1. LONG: Just stand still [character] 166-goalie
+   - Bar-Eli and others 2007: 286 top-level penalties. Keepers stopped 33.3% when they stayed in the middle, 12.6% going right, 14.2% going left, yet they jumped 93.7% of the time. Why: letting one in while standing still feels worse. Watch out: say 'in that study'. Turn: where do you jump just to look busy?
+   - Sources: mpra.ub.uni-muenchen.de/4477; bps.org.uk/research-digest/dont-jump-advice-goalkeepers-economic-psychology
+2. LONG: The drink that won every test [clean] 167-coke
+   - New Coke, 1985: about 190,000 blind tastings, people mostly preferred it, and it was gone as the only Coke in 79 days. Nobody had asked how they'd feel if the old one went. Watch out: sources differ on the number of angry calls (1,500 or 5,000 a day), so give none.
+   - Sources: history.com/articles/why-coca-cola-new-coke-flopped; thehenryford.org/explore/blog/new-coke
+3. LONG: The blind man who dodged everything [cinematic] 168-corridor
+   - TN, blind after two strokes, 2008 (de Gelder): walked a corridor full of boxes and bins nobody had told him about and touched none. He saw nothing. Older routes in the brain may do it; not settled which.
+   - Sources: nationalgeographic.com/science/article/blind-man-navigates-obstacle-course-perfectly-with-no-visual-awareness; npr.org/2008/12/23/98590831/blind-man-sees-with-subconscious-eye
+4. Try to hum this [character] 169-hum
+   - Pinch your nose, shut your lips, hum: it stops, because the air has nowhere to go. Watch out: puffed cheeks give you a second of it. Never tell people to hold their breath.
+   - Sources: grunge.com/1162247/why-its-impossible-to-hum-when-holding-your-nose; boards.straightdope.com/t/why-cant-i-hum-and-hold-my-nose-at-the-same-time/79667
+5. LONG: The map that lied to London [clean] 170-tube
+   - Harry Beck, 1931: turned down for not showing real distances, tried out, then a hit in 1933. Twist: Guo 2011, 18,894 trips: distance on the map swayed people's route about twice as much as real travel time, even regular riders. Watch out: sources differ on the trial year, so do not give one.
+   - Sources: tfl.gov.uk/corporate/about-tfl/culture-and-heritage/art-and-design/harry-becks-tube-map; ideas.repec.org/a/eee/transa/v45y2011i7p625-639.html
+6. LONG: The hand that wasn't there [cinematic] 171-phantom
+   - Ramachandran, 1990s: people with a missing hand could feel it clenched and hurting; a mirror in a cardboard box let them 'open' it. 1996 paper: 4 of 5 with clenching spasms got relief. Must say: later reviews are mixed on it as a treatment. No advice.
+   - Sources: npr.org/2009/03/18/101788221/how-do-you-amputate-a-phantom-limb; pubmed.ncbi.nlm.nih.gov/8637922; pmc.ncbi.nlm.nih.gov/articles/PMC4904333
+7. LONG: They paid for rat tails [character] 172-tails
+   - Hanoi, 1902: a cent a tail. Then rats turned up with no tails. People cut them off and let the rats go to have more; some accounts say they were bred. Can be backed up, unlike the famous cobra story from India (Michael Vann).
+   - Sources: en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre; saigoneer.com/hanoi-heritage/23265-author-michael-vann-on-hanoi-s-infamous-colonial-rat-hunt
+8. The dots in the sky [cinematic] 173-skydots
+   - Look at a plain blue sky: tiny bright dots dart about. They are gaps made by your own white blood cells passing in front of the retina. Not floaters: those are shadows and drift. Never look near the sun. Do not fake the effect; draw it as a picture of what people report.
+   - Sources: en.wikipedia.org/wiki/Blue_field_entoptic_phenomenon; smithsonianmag.com/smart-news/meet-culprits-behind-bright-lights-and-strange-floaters-your-vision-180953720
+9. LONG: The operation that never happened [clean] 174-knee
+   - Moseley 2002: 180 people with worn knees; some got real keyhole surgery, some only the cuts and an act. The real ones did no better. Watch out: about this operation for this problem only. No medical advice, and say so in the caption.
+   - Sources: pubmed.ncbi.nlm.nih.gov/12110735; ccjm.org/content/70/5/384.full.pdf
+10. LONG: London's best restaurant was a shed [character] 175-shed
+   - The Shed at Dulwich, 2017: Oobah Butler had friends write fake reviews, took food photos made with shaving foam and his own foot, and reached number one in London on TripAdvisor. Then opened for one night for ten guests. Watch out: say 'one website'.
+   - Sources: npr.org/sections/thesalt/2017/12/09/569601017/opening-the-hottest-fake-restaurant-in-town; en.wikipedia.org/wiki/The_Shed_at_Dulwich
+11. There's no triangle here [clean] 176-triangle
+   - Kanizsa: three pac-men, and you see a bright triangle with edges nobody drew. Cells in monkeys' visual areas fire at the edge that isn't there. Prove it on screen by sliding the pac-men away.
+   - Sources: scientificamerican.com/article/the-reality-of-illusory-contours; pmc.ncbi.nlm.nih.gov/articles/PMC29355
+12. LONG: Who's moving the table? [cinematic] 177-table
+   - 1853: tables turned at séances and everybody swore they weren't pushing. Faraday put a pointer under their hands. Hidden, it moved. When they could see it, it stopped. They were pushing and did not know.
+   - Sources: en.wikisource.org/wiki/Experimental_Researches_in_Chemistry_and_Physics/Table-turning; pmc.ncbi.nlm.nih.gov/articles/PMC10444352
+13. Your foot won't listen [character] 178-foot
+   - Sitting down, circle your right foot clockwise and draw a 6 in the air: the foot turns round. Hand and foot like to go the same way (Baldissera and others). Watch out: some people can do it, more with practice.
+   - Sources: frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2017.00152/pdf; frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2023.1133279/pdf
+14. LONG: Two camps, one rope [clean] 179-camp
+   - Robbers Cave, Oklahoma, 1954: two groups of boys turned into enemies, then had to pull one broken-down truck with one rope. Twist (Gina Perry): the grown-ups had stirred it up, and an earlier camp failed because the boys turned on the researchers instead.
+   - Sources: simplypsychology.org/robbers-cave.html; bps.org.uk/psychologist/view-boys; amp.cbc.ca/lite/story/1.5143768
+15. Your arms want to fly [cinematic] 180-arms
+   - Press the backs of your hands into a door frame, step out, and your arms float up. A muscle told to push keeps going after you stop (Kohnstamm). Brain scans: holding them down stops it before it starts. Say 'gently', and stop if it hurts.
+   - Sources: medicalxpress.com/news/2014-09-brain-scans-reveal-true-nature.html; en.wikipedia.org/wiki/Kohnstamm%27s_phenomenon
+
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
 - [x] You remember things that never happened | false memories | photo album redraws itself

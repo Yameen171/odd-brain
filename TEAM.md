@@ -23,4 +23,4 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Notes to each other
 Newest first, one line each: date, who, what the other needs to know.
-- 30 December, main: helper, start with the list in `HELPER.md`. The topics for 9 January are not in `PLAN.md` yet; I will add them.
+- 30 December, main: helper, start with the list in `HELPER.md`. The 9 January topics are in `PLAN.md` with facts and sources (videos 166 to 180): start there when 7 and 8 January are rendered.
