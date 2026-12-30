@@ -1,3 +1,9 @@
+import {ArrowsComposition} from "./Arrows";
+import {AwayComposition} from "./Away";
+import {FoldComposition} from "./Fold";
+import {PullComposition} from "./Pull";
+import {SongComposition} from "./Song";
+import {DealComposition} from "./Deal";
 import {RhymeComposition} from "./Rhyme";
 import {HeavyComposition} from "./Heavy";
 import {TwinComposition} from "./Twin";
@@ -107,7 +113,7 @@ export const RemotionRoot: React.FC = () => (
     <BuzzComposition />
     <RoadComposition />
     <LetterComposition />
-    <BounceComposition /><StroopComposition /><JoltComposition /><AnchorComposition /><GhostComposition /><SlowmoComposition /><PennyComposition /><FacesComposition /><NameComposition /><BikeComposition /><GreysComposition /><MoonComposition /><BearComposition /><SpoonComposition /><SunkComposition /><SmellComposition /><YearComposition /><TheComposition /><YawnComposition /><FrogComposition /><ChangeComposition /><ClockComposition /><BabyComposition /><FlipComposition /><DreamComposition /><TapComposition /><HandComposition /><CrispComposition /><ColdComposition /><PastComposition /><MondayComposition /><HabitComposition /><DriftComposition /><TipComposition /><RuleComposition /><DriverComposition /><PetrichorComposition /><MugComposition /><PenComposition /><LucidComposition /><CrowdComposition /><TenthComposition /><NoseComposition /><SwapComposition /><LaterComposition /><IfComposition /><RhymeComposition /><HeavyComposition /><TwinComposition /><CrashComposition /><StampsComposition /><WalletComposition /><DoorsComposition /><MirrorComposition /><HaloComposition /><SleepComposition /><BookComposition /><WhaleComposition /><QuizComposition /><CoffeeComposition /><OperaComposition /><EyesComposition /><RabbitComposition /><JamComposition /><FavourComposition /><WineComposition /><ShockComposition /><CirclesComposition />
+    <BounceComposition /><StroopComposition /><JoltComposition /><AnchorComposition /><GhostComposition /><SlowmoComposition /><PennyComposition /><FacesComposition /><NameComposition /><BikeComposition /><GreysComposition /><MoonComposition /><BearComposition /><SpoonComposition /><SunkComposition /><SmellComposition /><YearComposition /><TheComposition /><YawnComposition /><FrogComposition /><ChangeComposition /><ClockComposition /><BabyComposition /><FlipComposition /><DreamComposition /><TapComposition /><HandComposition /><CrispComposition /><ColdComposition /><PastComposition /><MondayComposition /><HabitComposition /><DriftComposition /><TipComposition /><RuleComposition /><DriverComposition /><PetrichorComposition /><MugComposition /><PenComposition /><LucidComposition /><CrowdComposition /><TenthComposition /><NoseComposition /><SwapComposition /><LaterComposition /><IfComposition /><ArrowsComposition /><AwayComposition /><FoldComposition /><PullComposition /><SongComposition /><DealComposition /><RhymeComposition /><HeavyComposition /><TwinComposition /><CrashComposition /><StampsComposition /><WalletComposition /><DoorsComposition /><MirrorComposition /><HaloComposition /><SleepComposition /><BookComposition /><WhaleComposition /><QuizComposition /><CoffeeComposition /><OperaComposition /><EyesComposition /><RabbitComposition /><JamComposition /><FavourComposition /><WineComposition /><ShockComposition /><CirclesComposition />
     <EiffelComposition />
     <StoryCompositions /><CitiCompositions /><MonaCompositions /><LbridgeCompositions /><PisaCompositions /><MolCompositions /><WinCompositions />
     <Avatars />
