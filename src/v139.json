@@ -1,0 +1,136 @@
+{
+ "total": 30.053458333333328,
+ "lines": [
+  {
+   "text": "How many Fs are in this sentence? You've got five seconds.",
+   "start": 0.0673,
+   "dur": 3.5847,
+   "words": [
+    0.067,
+    0.213,
+    0.504,
+    1.039,
+    1.157,
+    1.252,
+    1.432,
+    2.381,
+    2.563,
+    2.83,
+    3.19
+   ]
+  },
+  {
+   "text": "Did you get three? A lot of people do.",
+   "start": 8.3211,
+   "dur": 2.4739,
+   "words": [
+    8.321,
+    8.476,
+    8.603,
+    8.852,
+    9.714,
+    9.826,
+    10.039,
+    10.146,
+    10.535
+   ]
+  },
+  {
+   "text": "There are six.",
+   "start": 11.166,
+   "dur": 0.734,
+   "words": [
+    11.166,
+    11.314,
+    11.524
+   ]
+  },
+  {
+   "text": "Go back, and look at the word, of.",
+   "start": 12.3322,
+   "dur": 1.9037,
+   "words": [
+    12.332,
+    12.572,
+    12.901,
+    13.027,
+    13.187,
+    13.277,
+    13.424,
+    14.024
+   ]
+  },
+  {
+   "text": "There. And there. And there.",
+   "start": 14.8796,
+   "dur": 1.9969,
+   "words": [
+    14.88,
+    15.536,
+    15.691,
+    16.386,
+    16.541
+   ]
+  },
+  {
+   "text": "Because you don't read every letter. The little words are so easy that your brain hops over them. And of sounds like it's got a V in it, so you don't even think to look.",
+   "start": 17.1874,
+   "dur": 9.147,
+   "words": [
+    17.187,
+    17.487,
+    17.586,
+    17.826,
+    18.255,
+    18.554,
+    19.163,
+    19.268,
+    19.521,
+    19.848,
+    20.058,
+    20.429,
+    21.113,
+    21.285,
+    21.497,
+    21.899,
+    22.216,
+    22.496,
+    22.871,
+    22.976,
+    23.131,
+    23.555,
+    23.722,
+    23.89,
+    24.067,
+    24.186,
+    24.439,
+    24.566,
+    25.022,
+    25.173,
+    25.268,
+    25.433,
+    25.726,
+    25.96,
+    26.082
+   ]
+  },
+  {
+   "text": "So send it to somebody clever. And give them five seconds.",
+   "start": 26.6102,
+   "dur": 3.4333,
+   "words": [
+    26.61,
+    26.88,
+    27.154,
+    27.302,
+    27.466,
+    27.997,
+    28.638,
+    28.773,
+    28.963,
+    29.198,
+    29.57
+   ]
+  }
+ ]
+}

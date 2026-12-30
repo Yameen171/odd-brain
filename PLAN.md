@@ -178,6 +178,24 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 14. You've got fur [character] 134-fur
 15. LONG: You don't laugh because it's funny [cinematic] 135-laugh
 
+## Running order: 7 January
+10 LONG, 5 short, 5 of each style. All checked against every earlier title (30 December). Videos 136 to 150.
+1. LONG: He told him he was going to steal [character] 136-golden
+2. LONG: How long is the coast of Britain? [clean] 137-coastline
+3. LONG: The paper that found people on the moon [cinematic] 138-moonmen
+4. How many Fs can you see? [clean] 139-fcount
+5. LONG: £21 for a £20 note [character] 140-twenty
+6. LONG: What's this man feeling? [clean] 141-blank
+7. The sound that never stops going up [cinematic] 142-climb
+8. LONG: Why you want to squeeze a puppy [character] 143-squeeze
+9. LONG: He got better and never knew [cinematic] 144-henry
+10. Your legs didn't get the message [character] 145-escalator
+11. LONG: Mirrors don't swap left and right [clean] 146-mirrors
+12. Why a song gives you goosebumps [cinematic] 147-shiver
+13. LONG: The £90 wine and the £10 wine [character] 148-wine
+14. The potatoes that lost 50 kilos [clean] 149-spuds
+15. LONG: Can you feel someone looking at you? [cinematic] 150-stare
+
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
 - [x] You remember things that never happened | false memories | photo album redraws itself
