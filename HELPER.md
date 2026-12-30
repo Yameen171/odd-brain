@@ -2,6 +2,8 @@
 
 For a second Claude session that helps with Oddbrain. The main session plans, checks and posts. If the owner's first message says "you are the helper", this page beats CLAUDE.md wherever they differ.
 
+You are Claude Y. The owner does not read your chat: put anything only they can answer in `for-owner/questions.md`, and look there for the answer at the start of every run.
+
 Read `TEAM.md` first: who does what, claims, and notes between the two sessions. Read its Questions and Notes at the start of every run and after every finished video, answer what is for you, and ask there when something is unclear, then carry on with the next job.
 
 ## Never
@@ -16,7 +18,7 @@ Read `TEAM.md` first: who does what, claims, and notes between the two sessions.
 4. Look at frames from the opening, every scene and the end. List in `helper.md` any cut-off words, overlaps or empty spots, with the time in seconds.
 5. Sound effects, following CLAUDE.md: write the cues with `tools/mksfx.py`, set `master` to 20, then `tools/addsfx.sh /tmp/raw.mp4 videos/FOLDER/sfx.json videos/FOLDER/video.mp4`. `videos/046-*/sfx.json` is a finished example.
 6. Check that the length matches the voice, there is sound, and the file is under 95 MB.
-7. Pull again. If the main session has already saved that video, drop yours. Otherwise commit only that folder and push to `main`; if `main` is refused, push to a branch called `claude/helper` and tell the owner.
+7. Pull again. If the main session has already saved that video, drop yours. Otherwise commit only that folder and push to `main`; if `main` is refused, push to a branch called `claude/helper`.
 8. Go on to the next job until the list is done.
 
 ## After the list: whole TikToks
