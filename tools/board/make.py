@@ -23,6 +23,13 @@ for m in re.finditer(r'^## Running order: (\d+) (December|January)\n(.*?)(?=^## 
         if d > datetime.date.fromisoformat(now['today']) and story[1] == 'posted': story[1] = 'ready' if os.path.exists(s[0] + '/video.mp4') else 'drawn' if th else 'drawing'
     days.append({'d': d.isoformat(), 'v': rows, 's': story})
 data = {'at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'), 'days': days, **{k: now[k] for k in ('today', 'g', 'y', 'needs', 'steps')}}
+app = sys.argv[3] if len(sys.argv) > 3 else ''  # folder for the app's data: data.json and small thumbnails
+if app:
+    os.makedirs(app, exist_ok=True); d2 = json.loads(json.dumps(data))
+    for x in d2['days']:
+        if x['s'] and x['s'][2]:
+            f = 't' + x['d'] + '.jpg'; open(f'{app}/{f}', 'wb').write(base64.b64decode(x['s'][2].split(',')[1])); x['s'][2] = f
+    json.dump(d2, open(app + '/data.json', 'w'), ensure_ascii=False)
 html = open('tools/board/page.html').read().replace('/*DATA*/null', json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
 open(sys.argv[2], 'w').write(html)
 for x in days: print(x['d'], len(x['v']), {s: sum(r[4] == s for r in x['v']) for s in ('posted', 'ready', 'drawn', 'planned')}, x['s'] and x['s'][:2])

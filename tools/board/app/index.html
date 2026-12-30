@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Oddbrain</title>
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Oddbrain"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#2c2160">
+<style>
+@font-face{font-family:Poppins;font-weight:500 600;src:url(poppins-500.woff2)}@font-face{font-family:Poppins;font-weight:700;src:url(poppins-700.woff2)}@font-face{font-family:Poppins;font-weight:800;src:url(poppins-800.woff2)}
+:root{color-scheme:light dark;--bg:light-dark(#fff8ea,#171130);--card:light-dark(#ffffff,#241b49);--ink:light-dark(#1d1238,#fbf3e4);--soft:light-dark(#645a80,#b9afd6);--line:light-dark(#e9dcc6,#3b2f6b);--top:#2c2160;--yel:#ffd23f;--cor:light-dark(#e0484f,#ff7a7f);--tea:light-dark(#127c76,#4fd1c5);--drawn:light-dark(#8f7fe0,#7f6fd8);--none:light-dark(#d9cfe0,#4a3f78)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 Poppins,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--top);color:#fff8ea;padding:calc(20px + env(safe-area-inset-top)) max(5vw,16px) 26px}
+.w{max-width:860px;margin:auto}
+h1{font-size:34px;line-height:1.05;font-weight:800;margin:0 0 6px}
+h2{font-size:22px;line-height:1.15;font-weight:800;margin:34px 0 12px}
+#at{margin:0;color:#cfc4f0;font-size:14px}
+#big{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:20px 0 14px}
+#big i{display:grid;place-items:center;height:clamp(44px,11vw,64px);border-radius:14px;background:#463887;color:#cfc4f0;font-style:normal;font-weight:700;font-size:15px}
+#big .posted{background:var(--yel);color:#1d1238}#big .ready{background:#4fd1c5;color:#0e2a30}
+#say{font-size:18px;font-weight:700;margin:0}
+main{padding:0 max(5vw,16px) calc(100px + env(safe-area-inset-bottom))}
+.need{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px 16px;margin-top:20px}.need.on{border-color:var(--cor)}
+.need b{display:block;font-weight:800;font-size:18px}.need p{margin:4px 0 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.two div{background:var(--card);border-radius:18px;padding:14px 16px;border:2px solid var(--line)}.two b{font-weight:800}.two p{margin:4px 0 0;color:var(--soft);font-size:15px}
+#days{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin:0 -2px}
+#days button{flex:none;width:86px;min-height:76px;border:2px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);font:700 15px/1.2 Poppins,system-ui,sans-serif;padding:9px 9px 8px;text-align:left;cursor:pointer}
+#days button[aria-pressed=true]{background:var(--top);color:#fff8ea;border-color:var(--top)}
+#days small{display:block;font-size:13px;font-weight:500;margin-top:2px}
+button:focus-visible{outline:3px solid var(--cor);outline-offset:2px}
+.bar{display:flex;height:7px;border-radius:4px;overflow:hidden;background:var(--none);margin-top:7px}.bar u{display:block}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--soft);margin:2px 0 14px}.key span::before,.st::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;background:var(--c)}
+.story{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:12px}
+.story img{display:block;width:100%;height:100%;object-fit:cover}.story div{padding:12px 14px 12px 0}.story div:only-child{padding:14px 16px;grid-column:1/-1}.story b{display:block;font-weight:800;font-size:18px;line-height:1.2;margin:2px 0 6px}
+ol,ul{list-style:none;margin:0;padding:0}
+.list li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);align-items:start}
+.list time{font-weight:700;font-variant-numeric:tabular-nums}.list em{display:block;font-style:normal;color:var(--soft);font-size:14px}
+.st{font-size:14px;white-space:nowrap;color:var(--soft)}
+.posted{--c:#e8b100}.ready{--c:var(--tea)}.drawn,.drawing{--c:var(--drawn)}.planned{--c:var(--none)}
+.steps li{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}.steps svg{width:22px;height:22px;margin-top:1px}.steps span{color:var(--soft);font-size:14px;white-space:nowrap}
+.brand{display:flex;align-items:center;gap:12px}.brand img{width:46px;height:46px;border-radius:14px}
+[hidden]{display:none!important}
+nav{position:fixed;inset:auto 0 0;background:var(--card);border-top:2px solid var(--line);padding:0 0 env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(3,1fr);z-index:5}
+nav button{border:0;background:none;color:var(--soft);font:700 14px/1.2 Poppins,system-ui,sans-serif;min-height:62px;display:grid;place-items:center;align-content:center;gap:3px;cursor:pointer}nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+nav button[aria-current=page]{color:var(--ink)}nav button[aria-current=page] svg{fill:var(--yel);stroke:#1d1238}
+#get{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px 16px;margin-top:20px}#get b{font-weight:800;font-size:18px}#get p{margin:4px 0 0}#get button{margin-top:10px;min-height:46px;padding:0 20px;border:0;border-radius:14px;background:var(--yel);color:#1d1238;font:700 16px Poppins,system-ui,sans-serif;cursor:pointer}
+header.sm #big,header.sm #say{display:none}header.sm{padding-bottom:18px}
+#off{margin:12px 0 0;font-size:14px;color:#ffd23f}
+@media(max-width:520px){.story{grid-template-columns:minmax(0,1fr);gap:0}.story div{padding:12px 16px 14px}}
+</style></head><body>
+<header><div class="w"><div class="brand"><img src="icon-192.png" alt=""><div><h1>Oddbrain</h1><p id="at">Loading...</p></div></div><div id="big" aria-hidden="true"></div><p id="say"></p><p id="off" hidden>No connection. Showing the last update.</p></div></header>
+<main><div class="w">
+<section id="p-today"><div id="need" class="need"></div>
+<div id="get" hidden><b>Put Oddbrain on your home screen</b><p id="how"></p><button type="button" id="inst" hidden>Install</button></div>
+<h2>Working on now</h2><div class="two" id="who"></div>
+<h2>Next up</h2><ol class="list" id="next"></ol></section>
+<section id="p-plan" hidden><h2>Day by day</h2><div id="days"></div>
+<div class="key"><span class="posted">Posted</span><span class="ready">Finished, waiting its turn</span><span class="drawn">Drawn, not turned into video yet</span><span class="planned">Idea chosen</span></div>
+<div id="day"></div></section>
+<section id="p-jobs" hidden><h2>Still to do</h2><ul class="steps" id="todo"></ul><h2>Done</h2><ul class="steps" id="done"></ul></section>
+</div></main>
+<nav aria-label="Pages"><button type="button" data-p="today" aria-current="page"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></svg>Today</button><button type="button" data-p="plan"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 2v5M16 2v5"/></svg>Plan</button><button type="button" data-p="jobs"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-7"/></svg>Jobs</button></nav>
+<script>{
+const SRC='https://raw.githubusercontent.com/Yameen171/odd-brain/appdata/';let D=null,cur=null;
+const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const W={posted:'Posted',ready:'Finished',drawn:'Drawn',drawing:'Being drawn',planned:'Idea'},O=['posted','ready','drawn','planned'];
+const dt=(d,o)=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{timeZone:'UTC',...o});
+const n=(x,s)=>x.v.filter(r=>r[4]===s).length;
+const ago=()=>{if(!D)return;const m=Math.max(0,Math.round((Date.now()-new Date(D.at))/6e4)),t=new Date(D.at).toLocaleTimeString('en-GB',{timeZone:'Europe/London',hour:'2-digit',minute:'2-digit'});$('at').textContent='Updated '+(m<1?'just now':m<60?m+' min ago':m<1440?Math.floor(m/60)+' hr ago':Math.floor(m/1440)+' days ago')+', at '+t};
+const row=(r,d)=>`<li><time>${d||''}${e(r[0])}</time><span>${e(r[1])}<em>${r[3]?'Over a minute':'Short'}, ${e(r[2])}</em></span><span class="st ${r[4]}">${W[r[4]]}</span></li>`;
+const show=()=>{const x=$('days').scrollLeft;$('days').innerHTML=D.days.map((x,i)=>`<button type="button" id="d${i}" aria-pressed="${x===cur}">${dt(x.d,{weekday:'short'})} ${dt(x.d,{day:'numeric'})}<small>${n(x,'posted')===x.v.length?'All posted':(n(x,'posted')+n(x,'ready'))+' of '+x.v.length}</small><span class="bar">${O.slice(0,3).map(s=>`<u class="${s}" style="width:${n(x,s)/x.v.length*100}%;background:var(--c)"></u>`).join('')}</span></button>`).join('');$('days').scrollLeft=x;
+const s=cur.s;$('day').innerHTML=`<h2 style="margin-top:6px">${dt(cur.d,{weekday:'long',day:'numeric',month:'long'})}</h2>`+(s?`<div class="story">${s[2]?`<img src="${SRC+e(s[2])}" alt="" onerror="this.remove()">`:''}<div><span class="st ${s[1]}">${W[s[1]]}</span><b>${e(s[0])}</b><span style="font-size:14px;color:var(--soft)">10-minute YouTube story, 5pm</span></div></div>`:'')+`<ol class="list">${cur.v.map(r=>row(r)).join('')}</ol>`};
+const draw=()=>{ago();const T=D.days.find(x=>x.d===D.today)||D.days[0];
+$('big').innerHTML=T.v.map(r=>`<i class="${r[4]}">${e(r[0])}</i>`).join('');
+$('say').textContent=`${n(T,'posted')} of ${T.v.length} TikToks posted on ${dt(T.d,{weekday:'long',day:'numeric',month:'long'})}`;
+$('need').className='need'+(D.needs.length?' on':'');
+$('need').innerHTML=D.needs.length?`<b>Waiting for you</b>${D.needs.map(x=>`<p>${e(x)}</p>`).join('')}<p>Answer in the Claude G chat.</p>`:'<b>Nothing needs you</b><p>If either Claude has a question, it shows here and in the Claude G chat.</p>';
+$('who').innerHTML=[['Claude G',D.g],['Claude Y',D.y]].map(x=>`<div><b>${x[0]}</b><p>${e(x[1])}</p></div>`).join('');
+$('next').innerHTML=D.days.filter(x=>x.d>=D.today).flatMap(x=>x.v.filter(r=>r[4]!=='posted').map(r=>row(r,x.d===D.today?'':`<em>${dt(x.d,{weekday:'short'})}</em>`))).slice(0,5).join('');
+cur=D.days.find(x=>cur&&x.d===cur.d)||D.days.find(x=>x.v.some(r=>r[4]!=='posted'))||T;show();
+const st=(x)=>`<li><svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="9.5" fill="${x[2]?'var(--tea)':'none'}" stroke="var(--tea)" stroke-width="2"/>${x[2]?'<path d="M6.5 11.5l3 3 6-7" fill="none" stroke="var(--card)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>':''}</svg><div>${e(x[1])}</div><span>${x[2]?'':e(x[0])}</span></li>`;
+$('todo').innerHTML=D.steps.filter(x=>!x[2]).map(st).join('');$('done').innerHTML=D.steps.filter(x=>x[2]).map(st).join('')};
+const load=async()=>{try{const r=await fetch(SRC+'data.json',{cache:'no-cache'});if(!r.ok)throw 0;const d=await r.json();$('off').hidden=true;if(!D||d.at>D.at){D=d;try{localStorage.setItem('ob',JSON.stringify(d))}catch{}draw()}}catch{$('off').hidden=false;if(!D)$('at').textContent='Could not load yet'}};
+try{const o=localStorage.getItem('ob');if(o){D=JSON.parse(o);draw()}}catch{D=null}
+load();setInterval(ago,3e4);setInterval(()=>document.hidden||load(),6e4);document.addEventListener('visibilitychange',()=>{if(!document.hidden){ago();load()}});
+$('days').addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;cur=D.days[+b.id.slice(1)];show();$(b.id).focus({preventScroll:true})});
+document.querySelector('nav').addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;for(const x of document.querySelectorAll('nav button')){const on=x===b;on?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current');$('p-'+x.dataset.p).hidden=!on}document.querySelector('header').classList.toggle('sm',b.dataset.p!=='today');scrollTo(0,0)});
+const app=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+if(!app){const ios=/iPhone|iPad/.test(navigator.userAgent);$('how').textContent=ios?'Tap the Share button, then "Add to Home Screen".':'Open your browser menu, then tap "Add to Home screen" or "Install app".';$('get').hidden=false;
+addEventListener('beforeinstallprompt',v=>{v.preventDefault();$('inst').hidden=false;$('how').textContent='It opens full screen, like any other app.';$('inst').onclick=async()=>{await v.prompt();$('inst').hidden=true}});addEventListener('appinstalled',()=>{$('get').hidden=true})}
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
+}</script></body></html>
