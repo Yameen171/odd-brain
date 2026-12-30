@@ -2,9 +2,11 @@
 
 For a second Claude session that helps with Oddbrain. The main session plans, checks and posts. If the owner's first message says "you are the helper", this page beats CLAUDE.md wherever they differ.
 
+Read `TEAM.md` first: who does what, claims, and notes between the two sessions.
+
 ## Never
-- Never post, upload, schedule or delete anything on TikTok or YouTube, and never connect or use Windsor or Buffer. Never make scheduled tasks. The main session is the only one that posts, so nothing goes up twice.
-- Never change a file outside the `videos/` folder of the job you are on. If a drawing looks wrong, write it in that folder's `helper.md` and leave the fix to the main session.
+- Never post, upload, schedule or delete anything on TikTok or YouTube, and never connect or use Windsor or Buffer. Make no scheduled task except one: an hourly "pull, then carry on as the helper". The main session is the only one that posts, so nothing goes up twice.
+- In the render list below, change nothing outside the `videos/` folder of the job you are on. If a drawing looks wrong, write it in that folder's `helper.md` and leave the fix to the main session.
 - Never force-push, and never touch videos below 136 or any `story-` folder.
 
 ## Each job
@@ -15,7 +17,10 @@ For a second Claude session that helps with Oddbrain. The main session plans, ch
 5. Sound effects, following CLAUDE.md: write the cues with `tools/mksfx.py`, set `master` to 20, then `tools/addsfx.sh /tmp/raw.mp4 videos/FOLDER/sfx.json videos/FOLDER/video.mp4`. `videos/046-*/sfx.json` is a finished example.
 6. Check that the length matches the voice, there is sound, and the file is under 95 MB.
 7. Pull again. If the main session has already saved that video, drop yours. Otherwise commit only that folder and push to `main`; if `main` is refused, push to a branch called `claude/helper` and tell the owner.
-8. Go on to the next job until the list is done, then stop and tell the owner in one line.
+8. Go on to the next job until the list is done.
+
+## After the list: whole TikToks
+Take the next unclaimed video in `PLAN.md` from 9 January on, claim it in `TEAM.md`, and make it from start to finish by CLAUDE.md steps 2 to 8: facts, script, voice, drawing, render, sound, checks. Add only your own component, voice files, video folder and its line in `src/Root.tsx`; put new shared parts in your own file. Run `npx tsc --noEmit` before every push. If no topics are waiting, leave a note in `TEAM.md` and stop: do not choose your own.
 
 This repository is public: no emails, account ids, passwords or private details.
 
