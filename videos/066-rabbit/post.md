@@ -7,3 +7,5 @@ Notes: Geldard and Sherrick 1972 (Science): quick taps at the wrist, middle and 
 Sources:
 - https://en.wikipedia.org/wiki/Cutaneous_rabbit_illusion
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC3153812
+
+Sound effects: yes. Checked 30 December: frames, words, sound.
