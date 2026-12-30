@@ -7,6 +7,8 @@ In 1925, the story goes, a con man called Victor Lustig sold the Eiffel Tower fo
 
 How sure are we? His box that "copied" money, his counterfeiting, his arrest in 1935 and his escape from jail are well supported. The Eiffel Tower sale, the price and the Al Capone story rest mostly on later retellings, above all a 1961 book by James F. Johnson and Floyd Miller, and some details are disputed. The window-cleaner act comes from one account.
 
+One more thing: the same black cat is hiding in all 13 chapters. Did you spot every one?
+
 0:00 The man who sold the Eiffel Tower
 0:29 Count Victor Lustig
 1:15 The money box
