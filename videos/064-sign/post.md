@@ -7,3 +7,5 @@ Notes: Freedman and Fraser 1966: 17 percent agreed to the big sign when asked co
 Sources:
 - https://pubmed.ncbi.nlm.nih.gov/5969145/
 - https://en.wikipedia.org/wiki/Foot-in-the-door_technique
+
+Sound effects: yes. Checked 30 December: frames, words, sound.
