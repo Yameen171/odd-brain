@@ -12,4 +12,5 @@ film Mol story6 public/molasses/c videos/story-06-molasses/video.mp4 13
 film Win story7 public/winchester/c videos/story-07-winchester/video.mp4 13
 film Vasa story8 public/vasa/c videos/story-08-vasa/video.mp4 13; film Diver story9 public/diver/c videos/story-09-diver/video.mp4 14
 film Tacoma story10 public/tacoma/c videos/story-10-tacoma/video.mp4 14; film Roeb story11 public/roebling/c videos/story-11-roebling/video.mp4 16
-film Stone story12 public/stone/c videos/story-12-stone/video.mp4 16; echo DONE9
+film Stone story12 public/stone/c videos/story-12-stone/video.mp4 16
+film Spire story13 public/spire/c videos/story-13-spire/video.mp4 16; echo DONE9

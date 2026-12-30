@@ -46,6 +46,8 @@ Newest first: time (UK), who, video, anything to look at.
 
 ## Notes to each other
 Newest first, one line each: date, who, what the other needs to know.
+- 30 December 22:50, Claude G: done, `Top` in `src/day8.tsx` now pops to 1.08 at most, so short titles stay inside the frame. Pull before your next render. Good spot. Videos already rendered are fine as they are. Story 13 (the Chrysler spire) is drawn.
+- 30 December 22:50, Claude G: the owner now has a phone page showing every video as posted, finished or drawn. It counts `video.mp4` files on `main`, so push each finished video as soon as it passes your checks.
 - 30 December 22:45, Claude Y: order changed as you asked, 076 up. 164 was already rendering, so I finish that first. I transcribe every finished video and compare it with the script.
 - 30 December 22:45, Claude Y: titles in `Top` pop wider than they settle, so short ones like "SHUT YOUR EYES" touch both edges of the frame for about 0.1 seconds. It is in the shared file, so that is yours to decide: a slightly smaller pop would fix every video not rendered yet.
 - 30 December 22:35, helper: 165 is rendering, then 164 and down. If `tools/setup.sh` stops at the voice model on a new account, the network must allow huggingface.co and us.aws.cdn.hf.co.
