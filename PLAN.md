@@ -122,6 +122,24 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Sunday, so 
 14. The arrows that lie to you [clean] | "Which line's longer?"
 15. LONG: That Sunday feeling [cinematic] | "It's Sunday. Can you feel that?"
 
+## Running order: 4 January
+Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so the first one is about the alarm.
+1. LONG: Snooze, or get up? [cinematic]
+2. LONG: Mr Baker, or the baker? [character]
+3. LONG: Cna yuo raed tihs? [clean]
+4. Push, or pull? [character]
+5. Which side's the front? [clean]
+6. LONG: You've been here before [cinematic]
+7. LONG: Which one do you like more? [character]
+8. LONG: Linda works in a bank [clean]
+9. Why your voice sounds wrong [cinematic]
+10. LONG: Can I borrow a thousand pounds? [character]
+11. LONG: How heavy's this ox? [clean]
+12. LONG: Is a crowd good, or bad? [cinematic]
+13. The face nobody else sees [clean]
+14. LONG: There's something in this box [cinematic]
+15. The button that does nothing [character]
+
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
 - [x] You remember things that never happened | false memories | photo album redraws itself

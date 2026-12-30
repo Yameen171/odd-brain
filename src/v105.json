@@ -1,0 +1,172 @@
+{
+ "total": 35.33,
+ "lines": [
+  {
+   "text": "You're in a lift. Do you press this one?",
+   "start": 0.0845,
+   "dur": 2.0119,
+   "words": [
+    0.085,
+    0.249,
+    0.347,
+    0.475,
+    1.131,
+    1.254,
+    1.378,
+    1.667,
+    1.875
+   ]
+  },
+  {
+   "text": "Course you do. It's close door. Press it ten times, and it goes faster. Doesn't it?",
+   "start": 2.1982,
+   "dur": 4.7868,
+   "words": [
+    2.198,
+    2.58,
+    2.742,
+    3.066,
+    3.261,
+    3.619,
+    4.231,
+    4.495,
+    4.638,
+    4.906,
+    5.399,
+    5.497,
+    5.594,
+    5.879,
+    6.624,
+    6.923
+   ]
+  },
+  {
+   "text": "In a lot of lifts, it does nothing.",
+   "start": 7.384,
+   "dur": 1.9463,
+   "words": [
+    7.384,
+    7.496,
+    7.582,
+    7.796,
+    7.953,
+    8.474,
+    8.592,
+    8.834
+   ]
+  },
+  {
+   "text": "In America, there's a rule that says the door's got to stay open long enough for everybody to get in. So a lot of the time, that button can't hurry it up.",
+   "start": 9.507,
+   "dur": 8.893,
+   "words": [
+    9.507,
+    9.627,
+    10.457,
+    10.689,
+    10.837,
+    11.235,
+    11.452,
+    11.737,
+    11.889,
+    12.317,
+    12.504,
+    12.608,
+    12.914,
+    13.31,
+    13.558,
+    13.867,
+    14.071,
+    14.671,
+    14.793,
+    14.988,
+    15.509,
+    15.671,
+    15.768,
+    15.995,
+    16.074,
+    16.228,
+    16.856,
+    17.093,
+    17.445,
+    17.756,
+    18.093,
+    18.2
+   ]
+  },
+  {
+   "text": "But the door always shuts in the end. And you've just pressed it. So your brain goes, that was me. I did that.",
+   "start": 18.668,
+   "dur": 6.6579,
+   "words": [
+    18.668,
+    18.805,
+    18.949,
+    19.297,
+    19.792,
+    20.102,
+    20.22,
+    20.376,
+    21.045,
+    21.164,
+    21.339,
+    21.627,
+    22.008,
+    22.374,
+    22.521,
+    22.702,
+    23.108,
+    23.567,
+    23.79,
+    23.98,
+    24.54,
+    24.693,
+    24.91
+   ]
+  },
+  {
+   "text": "And it feels good. Because waiting with a button's much nicer than waiting without one.",
+   "start": 25.4407,
+   "dur": 4.7409,
+   "words": [
+    25.441,
+    25.539,
+    25.673,
+    26.009,
+    26.601,
+    26.96,
+    27.363,
+    27.492,
+    27.625,
+    28.077,
+    28.378,
+    28.847,
+    29.028,
+    29.394,
+    29.785
+   ]
+  },
+  {
+   "text": "So what do you press that does nothing? I'll go first. The crossing. Eleven times.",
+   "start": 30.3337,
+   "dur": 4.9862,
+   "words": [
+    30.334,
+    30.508,
+    30.608,
+    30.732,
+    30.877,
+    31.182,
+    31.348,
+    31.568,
+    32.142,
+    32.325,
+    32.602,
+    33.328,
+    33.463,
+    34.306,
+    34.727
+   ]
+  }
+ ]
+}
