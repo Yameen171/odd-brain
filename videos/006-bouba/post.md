@@ -10,3 +10,5 @@ Sources:
 - https://www.scientificamerican.com/article/baby-chicks-pass-the-bouba-kiki-test-challenging-a-theory-of-language/
 
 TikTok: https://www.tiktok.com/@a4xdxc/video/7724652903570443559
+
+YouTube Short: posted 30 December 2026 with Buffer (first test).
