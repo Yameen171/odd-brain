@@ -3,6 +3,7 @@ import v from "./eiffel-open.json";
 import {CORAL, CREAM, Captions, FPS, Guy, INK, P, TEAL, YELLOW, clamp, cue, ramp, useFont, wobble} from "./kit";
 import {CineDefs, Cloud, Deep} from "./Cinema";
 import {act, track, walk} from "./Flow";
+import {Balloon, Cat, Gulls, Pigeons, Smoke, Sparkle} from "./eiffel/rich";
 
 // The man who sold the Eiffel Tower: opening, one unbroken shot, widescreen.
 const END = v.total, FL = 930, w = (l: number, x: string) => cue(v, l, x);
@@ -78,8 +79,9 @@ export const Shot: React.FC<{t: number; more?: {step: number; two: number; you: 
     <Deep {...L} d={0.24}>{[[-60, 470, 0.9], [420, 300, 0.7], [760, 560, 0.85], [1840, 480, 1], [2240, 260, 0.75], [2620, 530, 0.95], [240, 60, 0.8], [1700, 90, 0.7], [960, -240, 1.2], [1900, -300, 1.1], [1380, 690, 0.8]].map((c, i) => <Cloud key={i} seed={`e${i}`} x={c[0] + t * 10} y={c[1]} s={c[2]} n={13} body="#a8608c" mid="#e08a82" lit="#ffe0ae" />)}</Deep>
     <Deep {...L} d={0.32}><Roofs seed="f" y={800} n={34} hMin={30} hMax={110} wall="#b56a86" roof="#9a587f" rim="#ffbf92" win="#ffd79c" /><rect x={-900} y={560} width={5200} height={420} fill="url(#haze)" /></Deep>
     <Deep {...L} d={0.42}><Roofs seed="m" y={850} n={24} hMin={40} hMax={130} wall="#8a4e7c" roof="#6f4174" rim="#ffab84" win="#ffd08a" /><rect x={-900} y={620} width={5200} height={420} fill="url(#haze)" opacity={0.7} /></Deep>
+    <Deep {...L} d={0.45}><Balloon t={t} x={420} y={330} s={0.8} /><Balloon t={t + 3} x={2350} y={250} s={0.6} c="#6fd0c3" /><Smoke t={t} x={700} y={690} s={0.7} c="#ffe0c4" /><Smoke t={t + 2} x={1980} y={700} s={0.7} c="#ffe0c4" /><Gulls t={t} x={-200} y={420} c="#fff0dc" s={0.6} /></Deep>
     <Deep {...L} d={D}>{pk === 0 && <g transform={`translate(${base[0]} ${base[1]}) rotate(${wobble(t, T.reach + 0.5, 0.5, 40, 2)}) scale(1.22)`}><Tower /></g>}
-      {back > 0.001 && <g transform={`translate(1500 ${880 + (1 - back) * 1500}) scale(1.5)`}><Tower lit="#7c79c9" dark="#3b3578" /></g>}
+      {back > 0.001 && <g transform={`translate(1500 ${880 + (1 - back) * 1500}) scale(1.5)`}><Tower lit="#7c79c9" dark="#3b3578" /><Sparkle t={t} o={night} /></g>}
       {pk > 0 && back < 0.5 && <g>{[-1, 1].map((m) => <path key={m} d={`M${1330 + m * 144} 868V842H${1330 + m * 284}V868Z`} fill="#c98f6b" />)}</g>}</Deep>
     <Deep {...L} d={0.62}>{[[200, -260, 1.3], [1500, -420, 1.5], [2300, -200, 1.2]].map((c, i) => <Cloud key={i} seed={`g${i}`} x={c[0] + t * 16} y={c[1] - 330} s={c[2]} n={13} body="#c97a8c" mid="#f2a58c" lit="#fff0cf" />)}<Roofs seed="n" y={1010} n={15} hMin={70} hMax={190} wall="#5c3768" roof="#462c5e" rim="#ff9d7c" win="#ffc978" /></Deep>
     <rect x={0} y={0} width={1920} height={1080} fill="#2c2a78" opacity={night * 0.42} style={{mixBlendMode: "multiply"}} />
@@ -88,8 +90,9 @@ export const Shot: React.FC<{t: number; more?: {step: number; two: number; you: 
       {Array.from({length: 58}, (_, i) => <path key={i} d={`M${-880 + i * 90} 793q-14 20 -4 44q-22 30 2 58h36q24 -28 2 -58q10 -24 -4 -44Z`} fill="#c98679" stroke={INK} strokeWidth={6} />)}
       <rect x={-900} y={893} width={5200} height={900} fill="#8c5578" /><rect x={-900} y={890} width={5200} height={14} fill="#ffc79c" />{Array.from({length: 27}, (_, i) => <path key={i} d={`M${-820 + i * 200} 904L${-1160 + i * 214} 1700`} stroke="#754468" strokeWidth={6} />)}<path d="M-900 985H4300M-900 1130H4300" stroke="#754468" strokeWidth={6} />
       <rect x={-900} y={740} width={5200} height={1000} fill="#2c2a78" opacity={night * 0.36} style={{mixBlendMode: "multiply"}} />
+      <Pigeons t={t} go={T.pluck + 0.1} x={1180} y={760} n={5} /><Cat t={t} x={1880} y={758} s={0.8} up={1} />
       <Guy t={t} x={DX} y={FL} s={S} flip {...B} suit={WORK} hat={<g>{Cap}<g transform="translate(6 545)">{Stache}</g></g>} held={pass === 1 ? toy() : undefined} heldF={!paid && t > T.cash - 0.9 ? Notes : undefined} />
-      <Guy t={t} x={lx} y={FL} s={S} {...A} hip={lHip} footN={wk.footN} footF={wk.footF} handF={[A.handF![0] + wk.arm, A.handF![1] - Math.abs(wk.arm) * 0.12]} suit={SUIT} hat={t < m.hat ? TopHat : undefined} shirt={<path d="M4 -384L26 -350L48 -384L34 -300L26 -286L18 -300Z" fill={CREAM} stroke={INK} strokeWidth={5} strokeLinejoin="round" />} held={held && !gave ? toy() : pay === 1 ? Notes : undefined} />
+      <Guy t={t} x={lx} y={FL} s={S} {...A} hip={lHip} footN={wk.footN} footF={wk.footF} handF={[A.handF![0] + wk.arm, A.handF![1] - Math.abs(wk.arm) * 0.12]} suit={SUIT} jacket={CREAM} tails={56} hat={t < m.hat ? TopHat : undefined} shirt={<path d="M4 -384L26 -350L48 -384L34 -300L26 -286L18 -300Z" fill={CREAM} stroke={INK} strokeWidth={5} strokeLinejoin="round" />} held={held && !gave ? toy() : pay === 1 ? Notes : undefined} />
       {gave && pass < 1 && <g transform={`translate(${tw[0]} ${tw[1] - Math.sin(pass * Math.PI) * 14}) scale(${S * (1 - 2 * pass < 0 ? -1 : 1)} ${S})`}>{toy()}</g>}
       {paid && pay < 1 && <g transform={`translate(${mo[0]} ${mo[1] - Math.sin(pay * Math.PI) * 14}) scale(${S})`}>{Notes}</g>}
       {pk > 0 && !held && <g transform={`translate(${arc[0]} ${arc[1] - Math.sin(pk * Math.PI) * 120}) rotate(${Math.sin(pk * Math.PI) * 16}) scale(${ts})`}><Tower lit={pk > 0.5 ? "#ffb25e" : "#a8613f"} dark={pk > 0.5 ? "#8a4a3c" : "#5b2f49"} /></g>}
