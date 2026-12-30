@@ -5,6 +5,15 @@ Up to 15 a day, so about a week. When fewer than 20 topics are left, research an
 
 Format: hook line | what it is | main visual idea
 
+## YouTube stories, public 17:00 UK (order can change if a story fails its checks)
+- Wed 30 Dec: the man who sold the Eiffel Tower
+- Thu 31 Dec: the skyscraper fixed in secret at night (Citicorp Center)
+- Fri 1 Jan: the man who took the Mona Lisa home
+- Sat 2 Jan: London Bridge moves to Arizona
+- Sun 3 Jan: the night the Leaning Tower of Pisa nearly fell
+- Mon 4 Jan: the Boston molasses flood
+- Tue 5 Jan: the Winchester Mystery House, legend against record
+
 ## Running order: 29 December
 Make these in this order, whatever the series rule says. If one fails its checks, swap in another topic. LONG = 62 to 80 seconds. After these, choose from the lists below.
 1. Doorway effect (posted)
