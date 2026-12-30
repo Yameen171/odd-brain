@@ -1,0 +1,10 @@
+{"durasi": 32.32, "master": 10, "cue": [
+ {"t":0.10,"suara":"plop","db":-17,"pan":-0.4},{"t":0.30,"suara":"plop","db":-17,"pan":0.4,"nada":3},{"t":1.14,"suara":"ding","db":-24},
+ {"t":3.62,"suara":"ding","db":-17,"nada":7},{"t":5.21,"suara":"karet","db":-22},{"t":5.80,"suara":"pop","db":-15,"nada":-3},
+ {"t":6.84,"suara":"whoosh","db":-15,"arah":1},{"t":6.95,"suara":"tik","db":-24,"ulang":5,"jarak":0.07,"acak_nada":2},
+ {"t":7.6,"suara":"langkah","db":-22,"ulang":5,"jarak":0.24},{"t":10.6,"suara":"pop","db":-20},{"t":12.1,"suara":"pegas","db":-19},
+ {"t":13.25,"suara":"whoosh-pendek","db":-17},{"t":13.62,"suara":"hantam","db":-9},{"t":14.5,"suara":"siul","db":-25,"naik":-1,"dur":0.7},
+ {"t":15.6,"suara":"pop","db":-18},{"t":18.2,"suara":"tik","db":-20},{"t":19.75,"suara":"whoosh-pendek","db":-17},{"t":19.95,"suara":"ding","db":-18},
+ {"t":20.42,"suara":"whoosh","db":-15,"arah":1},{"t":22.2,"suara":"pop","db":-19,"ulang":3,"jarak":0.12,"acak_nada":3},
+ {"t":24.8,"suara":"ketuk","db":-22,"ulang":7,"jarak":0.15,"acak_nada":2},{"t":26.8,"suara":"ding","db":-19},{"t":27.1,"suara":"ding","db":-19,"nada":2},{"t":27.4,"suara":"ding","db":-18,"nada":4},
+ {"t":28.48,"suara":"whoosh","db":-15,"arah":1},{"t":28.7,"suara":"plop","db":-19},{"t":31.36,"suara":"hantam","db":-13},{"t":31.5,"suara":"tik","db":-21,"ulang":8,"jarak":0.06,"acak_nada":3}]}

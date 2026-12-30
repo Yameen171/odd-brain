@@ -22,6 +22,9 @@ get() { # repo commit
 get lemomo-ai/lemo-opuscar 439b98af08b04400f8fd8a8dd19cd773c0c96532 &
 get JohnHeibel/ClaudeAnimationBase 0ac8bf2b31942376cb6b8c4074715595d512acd2 &
 get iart-ai/motion-skills eaa73411fc299ef205c89ada88f0d74f018378d1 &
+get bangtutorial/bang-motion 2383b228dca8497b6d046f7c215ceeb969b79c8a &
+get alchaincyf/huashu-art-motion c55891be984aed48fa687809f2e3859382e2cf8d &
+get alchaincyf/huashu-motion eae3d7ff7195b03eba2c386e9c5f163696abc28e &
 get DietrichGebert/ponytail c01848810e995f356b91dfcf5d1d24fa8c5dda67 &
 wait
 cp -r "$R/ponytail/skills/ponytail" "$HOME/.claude/skills/"
