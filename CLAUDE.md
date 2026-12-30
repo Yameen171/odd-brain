@@ -71,6 +71,7 @@ Before recording any script, check it three ways: is every fact right, would a b
 - The owner wants exactly 15 posts each UK calendar day: no fewer, no more. They go out hourly from about 07:20 to 21:20 UK (since 30 December: studies favour afternoons and evenings, and followers are most active 13:00 to 17:00). Compare views by posting hour after a week and adjust. Never more than 15 in any 24 hours, at least 45 minutes apart. Check the account and the action history first; if the limit is reached, stop. If a post's result is unclear, check before any retry so nothing is posted twice.
 - If a topic or video fails a check, fix it or make a different one so the day still reaches 15. Never repost, clone or lightly reskin a video to get there.
 - Move shared parts (character, captions, camera, props) into reusable components so each video costs less to make and more effort goes into the new scene.
+- **Never strobe:** no large area may flash or invert more than 3 times a second (it can harm people with photosensitive epilepsy). Draw a flicker as a soft, steady glow instead.
 - If facts or quality fall short, do not post. Say why.
 - Never delete posts, reply to comments, spend money or change the account.
 - **Telling the owner about problems (30 December):** if something goes wrong that they need to know, start the message with 🔴 and the problem in bold on the first line. No 🔴 when nothing needs them.
