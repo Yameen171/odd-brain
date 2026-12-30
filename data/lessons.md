@@ -2,6 +2,12 @@
 
 A hint is not a rule: call it a pattern only after 3 or more videos show it.
 
+## 30 December (15 videos, first read 20:21 the same evening, so evening ones are very young)
+- About 7,000 views so far. The six posted before 14:00 sit at 611 to 684 each, close to the day before. Finished: 12.4% for the £9.99 one (32 s), 10.5% for spoon (32 s), 9.9% for ink colours (33 s), 9.8% for the slow second (68 s, average watch 19.7 s), 9.6% for the cocktail party name (38 s).
+- Lowest finishes: angry faces 1.6%, moon 1.6%, greys 2.1%, sunset dot 2.2%, white bear 2.3%, all over a minute. Likely: a test that is over in 10 seconds gives no reason to stay for 60.
+- Most likes by far: the falling jolt (30). It names something everybody has felt and never explained.
+- For the next batch: a test topic should be short, or open a second bigger question before the first answer lands. Long ones should be stories. Read again at 24 hours with the second-by-second numbers.
+
 ## 29 December (15 videos, read about 02:00 on 30 December)
 Share still watching, average of all 15: 71% at 1 second, 44% at 3 seconds. **More than half leave in the first 3 seconds, so the opening is the biggest thing to fix.**
 
