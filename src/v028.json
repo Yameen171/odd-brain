@@ -1,0 +1,157 @@
+{
+ "total": 31.904999999999998,
+ "lines": [
+  {
+   "text": "Say this out loud with me. Spoon.",
+   "start": 0.1008,
+   "dur": 2.044,
+   "words": [
+    0.101,
+    0.294,
+    0.49,
+    0.74,
+    1.069,
+    1.238,
+    1.721
+   ]
+  },
+  {
+   "text": "Spoon. Spoon. Spoon. Spoon. Spoon. Spoon. Spoon. Spoon.",
+   "start": 2.2802,
+   "dur": 4.145,
+   "words": [
+    2.28,
+    2.815,
+    3.34,
+    3.863,
+    4.387,
+    4.922,
+    5.465,
+    6.006
+   ]
+  },
+  {
+   "text": "There. It's gone funny, hasn't it? It's not a word any more. It's just a noise.",
+   "start": 6.5097,
+   "dur": 4.4953,
+   "words": [
+    6.51,
+    7.055,
+    7.245,
+    7.578,
+    7.931,
+    8.284,
+    8.664,
+    8.851,
+    9.012,
+    9.179,
+    9.411,
+    9.607,
+    9.961,
+    10.105,
+    10.359,
+    10.478
+   ]
+  },
+  {
+   "text": "That's got a name. Semantic satiation.",
+   "start": 11.2804,
+   "dur": 2.6338,
+   "words": [
+    11.28,
+    11.542,
+    11.712,
+    11.791,
+    12.449,
+    13.019
+   ]
+  },
+  {
+   "text": "In your head, the sound of a word and the thing it means are joined by a little bridge. And you've just stamped across it nine times in a row.",
+   "start": 14.0788,
+   "dur": 7.4646,
+   "words": [
+    14.079,
+    14.2,
+    14.391,
+    14.674,
+    14.828,
+    15.067,
+    15.175,
+    15.409,
+    15.839,
+    15.937,
+    16.064,
+    16.266,
+    16.393,
+    16.704,
+    16.867,
+    17.342,
+    17.53,
+    17.606,
+    17.873,
+    18.682,
+    18.795,
+    18.951,
+    19.182,
+    19.526,
+    19.946,
+    20.121,
+    20.5,
+    20.888,
+    20.964,
+    21.111
+   ]
+  },
+  {
+   "text": "One idea is that the bridge gets tired. So the sound turns up, and the spoon doesn't.",
+   "start": 21.7313,
+   "dur": 5.2396,
+   "words": [
+    21.731,
+    22.022,
+    22.579,
+    22.72,
+    22.862,
+    23.008,
+    23.384,
+    23.678,
+    24.565,
+    24.699,
+    24.857,
+    25.27,
+    25.635,
+    25.876,
+    25.973,
+    26.099,
+    26.533
+   ]
+  },
+  {
+   "text": "Give it a minute, and it comes back. But first, try it with your own name. That one's creepy.",
+   "start": 27.1396,
+   "dur": 4.7554,
+   "words": [
+    27.14,
+    27.291,
+    27.37,
+    27.464,
+    27.822,
+    27.92,
+    28.023,
+    28.337,
+    28.938,
+    29.155,
+    29.648,
+    29.938,
+    30.028,
+    30.167,
+    30.314,
+    30.557,
+    31.097,
+    31.273,
+    31.546
+   ]
+  }
+ ]
+}
