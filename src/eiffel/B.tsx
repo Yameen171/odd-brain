@@ -132,7 +132,7 @@ export const C7: React.FC = () => <Stage v={c7} n="c7">{(t) => {
       <g transform={`translate(960 250) scale(${on(t, crime, pays - 0.1) * 1.1})`}><g transform={`scale(${Math.abs(fl) < 0.05 ? 0.05 : Math.abs(fl)} 1)`}><rect x={-240} y={-90} width={480} height={180} rx={24} fill={fl > 0 ? CORAL : "#6bcf8e"} stroke={INK} strokeWidth={13} /><Txt y={32} size={fl > 0 ? 100 : 84} fill={fl > 0 ? "white" : INK}>{fl > 0 ? "CRIME" : "GENUINE"}</Txt></g></g>
       <At x={700} y={210} s={on(t, sev, rem + 0.1)} r={-4}><Pill text="70,000 francs?" size={56} c={CREAM} /></At><At x={1280} y={210} s={on(t, mil, rem + 0.1)} r={4}><Pill text="1,000,000+ ?" size={56} c={CREAM} /></At><At x={960} y={230} s={on(t, how, sev + 0.1)}><Txt y={50} size={170} fill={YELLOW}>?</Txt></At>
       <At x={LX + 330} y={330} s={on(t, rem + 0.2)}><Pill text="REMEMBER THIS" c={CORAL} ink="white" size={46} /></At>
-    </Deep><Step t={t} a={bribe + 0.3} b={real - 0.15} n={4} x={520} text="ASK FOR A BRIBE" /><Fore L={L} k="drape" xs={[2150]} t={t} /><Dust t={t} /><Open t={t} d={0.8} x={1180} y={400} c="#fff6dc" c2={YELLOW} /><Close t={t} end={END} y={560} c={PAPER} c2="#d3c3a6" /></g>;
+    </Deep><Step t={t} a={bribe + 0.3} b={real - 0.15} n={4} x={520} text="ASK FOR A BRIBE" /><Dust t={t} /><Open t={t} d={0.8} x={1180} y={400} c="#fff6dc" c2={YELLOW} /><Close t={t} end={END} y={560} c={PAPER} c2="#d3c3a6" /></g>;
 }}</Stage>;
 
 // ---- 8: nothing happens

@@ -49,7 +49,7 @@ export const C1: React.FC = () => <Stage v={c1} n="c1">{(t) => {
       <At x={cx + 400} y={400} s={on(t, rule, sit + 0.3) * 0.98} r={-3 + Math.sin(t) * 0.8}><Sheet w={560} h={560} title="RULES" lines={0}><g transform="translate(-196 -78)"><circle r={42} fill={CORAL} stroke={INK} strokeWidth={8} /><Txt y={18} size={52}>1</Txt></g><g opacity={ramp(t, one, one + 0.3)}><Txt x={56} y={-90} size={54} fill={INK}>Be a patient</Txt><Txt x={56} y={-28} size={54} fill={CORAL}>listener</Txt></g>{[60, 120, 180].map((y) => <path key={y} d={`M-220 ${y}H${200 - y}`} stroke="#c8b79c" strokeWidth={13} strokeLinecap="round" />)}</Sheet></At>
       <At x={3190} y={300} s={on(t, w(4, "wait") + 0.35, box + 0.1)}><Bubble w={330} h={210} think tail={[-120, 70]}><g transform="translate(0 48) scale(0.95)"><Stack n={4} /></g></Bubble></At>
       <At x={2890} y={340} s={on(t, w(4, "few") - 0.1, wait + 0.3)}><Bubble w={130} h={120} tail={[-60, 70]}><Txt y={30} size={84} fill={CORAL}>?</Txt></Bubble></At>
-    </Deep><Fore L={L} k="lamp" xs={[-160, 3850]} t={t} /><Open t={t} x={905} y={520} c={DARK} c2="#6a60b5" /><Close t={t} end={END} d={0.55} x={960} y={600} c="#140f2c" c2="#8b4f36" /></g>;
+    </Deep><Fore L={L} k="lamp" xs={[-160]} t={t} /><Open t={t} x={905} y={520} c={DARK} c2="#6a60b5" /><Close t={t} end={END} d={0.55} x={960} y={600} c="#140f2c" c2="#8b4f36" /></g>;
 }}</Stage>;
 
 // ---- 2: the money box
