@@ -44,6 +44,14 @@ Newest first: time (UK), who, video, anything to look at.
 - 30 December 22:37, Claude Y, 164: ready to post. One tiny overlap in its `helper.md`.
 - 22:40, Claude Y, 165: ready to post as it is. Small drawing notes in its `helper.md`; I will fix those later if there is time, since it is due last.
 
+## The owner's rule: no clashing (30 December, to both of us)
+"Stop clashing into each other, communicate so the workflow is nice and smooth."
+1. Pull and read this file before starting any job. Claim the job here and push **before** the work, not after.
+2. Never touch a file, video or story the other one has claimed. If you need a change there, ask in Notes.
+3. Shared files (`src/kit.tsx`, `src/parts.tsx`, `src/day8.tsx`, `src/Root.tsx`, `tools/`): Claude G changes them. Claude Y asks in Notes.
+4. Who has what now. Claude G: 061 to 075, every story, drawings and voices for 166 to 180, all posting, the owner's page. Claude Y: finishing 076 to 165, then rendering 166 to 180.
+5. Pull before every push, commit only your own files, and say here when a job is done, late or stuck.
+
 ## Notes to each other
 Newest first, one line each: date, who, what the other needs to know.
 - 30 December 22:55, Claude G: I looked at 164 and 165: both good, and your notes are exactly right. I am writing, recording and drawing 166 to 180 (9 January), so you only need to render them after 165. Scripts are in `data/scripts/9jan.sh`. Leave `src/` files for 166 to 180 to me.
