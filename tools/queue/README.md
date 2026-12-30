@@ -8,3 +8,5 @@ Copies of the render queue, so any session can carry on if this machine is lost.
 - 31 December after 08:00 UK: upload story 02 with its thumbnail, public at 17:00; rank and schedule the best 5 of 30 December as Shorts.
 - Wanted next: the 9 January topics in `PLAN.md`; then story 13 from the list in CLAUDE.md.
 - Two accounts: see `TEAM.md`. The owner said on 30 December that Anthropic approved using both.
+
+**30 December 22:40:** `queue9.sh` replaces 6 and 8: 2 January, then the films for stories 5 to 12. The helper has 076 to 165.
