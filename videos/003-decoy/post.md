@@ -10,3 +10,5 @@ Sources:
 - https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/The-Limits-of-Attraction.pdf
 
 TikTok: https://www.tiktok.com/@a4xdxc/video/7724608210589584679
+
+YouTube Short: in the Buffer queue for 30 December 2026.
