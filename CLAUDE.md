@@ -50,6 +50,8 @@ If the owner says you are the helper, follow `HELPER.md` instead: helpers never 
    - Check yesterday's Shorts show `sent`, not `error`, and write their links in each `post.md`. Never retry an unclear result before checking `list_posts`. If Buffer refuses one, tell the owner.
    - The daily story stays on Windsor (it sets the time and the thumbnail); if Windsor fails, Buffer takes a `regularVideo` of up to 15 minutes. Look ids up with the tools; do not write them here.
 
+13. **The owner's phone page (30 December: they want to see tasks and finished tasks on their phone).** Main only, at the end of every hourly run and whenever something they would care about changes: update `tools/board/now.json` (today's date, one plain sentence each for what Claude G and Claude Y are doing, anything waiting for the owner, bigger jobs), run `python3 tools/board/make.py tools/board/now.json <scratchpad>/index.html`, and publish it over their private artifact called "Oddbrain plan" (find it with `list_artifacts`; same artifact every time, never a new one). Add each day's `data/videos.csv` rows first, since the page counts posted videos from there.
+
 ## Choosing ideas (once a day, in the first run, before making that day's first video)
 Write the day's running order in `PLAN.md` from four sources, best evidence first:
 1. **Our own numbers.** Read every video's views, average watch and share watched to the end. Compare videos of a similar age and length. Make more of the formats that hold people, with new topics; drop formats that lose them twice.
