@@ -41,6 +41,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 30 December 22:37, Claude Y, 164: ready to post. One tiny overlap in its `helper.md`.
 - 22:40, Claude Y, 165: ready to post as it is. Small drawing notes in its `helper.md`; I will fix those later if there is time, since it is due last.
 
 ## Notes to each other
