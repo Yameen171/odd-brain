@@ -4,7 +4,7 @@ import {CORAL, CREAM, INK, TEAL, Txt, YELLOW, wobble} from "../kit";
 import {Deep} from "../Cinema";
 import {Balloon, Bookcase, Candle, Cat, Crowd, Fore, Gulls, Pigeons, Rain, Searchlight} from "../eiffel/rich";
 import {Actor, At, Bubble, Clock, Close, Dust, Ground, Lamp, Open, Pill, Sheet, Sky, Stage, Table, Wall, Window, cam, cues, mix, on, ramp, track} from "../eiffel/set";
-import {Arc, ArcDefs, Cabinet, Church, Citi, Coffee, Damper, Desk, DeskLamp, Handset, OldChurch, Phone, Plant, Skyline, Sparks, Street, Typewriter, Welder, Wind, lin, soft} from "./set";
+import {Arc, ArcDefs, Cabinet, Church, Citi, Coffee, Damper, Desk, DeskLamp, Handset, OldChurch, Phone, Plan, Plant, Skyline, Sparks, Street, Typewriter, Welder, Wind, lin, soft} from "./set";
 import type {View} from "../eiffel/set";
 
 // ---- 0: and then the welders go in
@@ -92,8 +92,7 @@ export const C3: React.FC = () => <Stage v={c3} n="c3" dir="citicorp">{(t) => {
   const split = Math.min(1, on(t, 0.3, liked - 0.2, 1.2, 1)), L = cam(t, [[0, {x: 0, y: 0, z: 1.12}], [stu, {z: 1.04}], [wrong, {x: 160, z: 1.16}], [calm, {x: -160, z: 1.16}], [liked, {x: 0, z: 1.04}, 0.5]]);
   const N = cam(t, [[liked, {x: 0, y: 0, z: 1.02}], [cls, {x: 60, z: 1.1}], [rules - 0.2, {x: 2300, y: 0, z: 1.02}, 0.5], [sat, {x: 4760, y: 0, z: 1.12}, 0.45], [turned, {x: 4800, z: 1.22}], [stop, {x: 4640, y: -20, z: 1.7}, 0.7]]);
   const ang = track(t, [[0, 0], [turned, 45]], 1.4, 0.7);
-  // plan view of the tower: a square, legs in the middle of each side
-  const Plan: React.FC<{r?: number; hit: number; hot?: number}> = ({hit, hot = 0}) => <g><rect x={-130} y={-130} width={260} height={260} fill="#2f3a7c" stroke={INK} strokeWidth={11} /><path d="M-130 0H130M0 -130V130M-65 -130V130M65 -130V130M-130 -65H130M-130 65H130" stroke="#5966b0" strokeWidth={4} />{[[0, -130], [130, 0], [0, 130], [-130, 0]].map(([x, y], i) => <rect key={i} x={x - 24} y={y - 24} width={48} height={48} rx={6} fill={hot > 0 && i !== 1 && i !== 2 ? CORAL : YELLOW} stroke={INK} strokeWidth={8} />)}{hit > 0.02 && <path d="M-130 -130V130" stroke={CORAL} strokeWidth={16 * hit} strokeLinecap="round" />}</g>;
+
   return <g>{t < liked + 0.6 && <g>
       {/* two rooms, one wire */}<clipPath id="lft"><path d={`M0 0H${mix(1920, 1010, split)}L${mix(1920, 910, split)} 1080H0Z`} /></clipPath><clipPath id="rgt"><path d={`M${mix(1920, 1010, split)} 0H1920V1080H${mix(1920, 910, split)}Z`} /></clipPath>
       <g clipPath="url(#lft)"><Deep {...L} d={1}><Wall x={-900} w={4200} c="#5a6f9a" d="#46587d" l="#93abd4" /><Ground c="#6b4a5c" rim="#c79a94" line="#573b4c" /><Window x={90} y={170} w={330} h={360} id="w3a" curtain="#d9785a"><rect width={1200} height={1080} fill="url(#k-day)" /><g transform="translate(-300 0) scale(0.7)"><Skyline t={t} L={{x: 0, y: 0, z: 1, fx: 960, fy: 640} as View} k="day" /></g></Window><g transform="translate(650 894)"><Desk w={680} /><g transform="translate(-220 -18) scale(0.8)"><DeskLamp t={t} /></g><g transform="translate(-60 -34)"><Phone t={t} off /></g><g transform="translate(250 -18)"><Coffee t={t} /></g></g>
