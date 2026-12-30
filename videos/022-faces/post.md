@@ -7,3 +7,5 @@ Notes: Hadjikhani and others, 2009 (MEG): objects seen as faces switched on the 
 Sources:
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC2713437/
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC7481186
+
+Sound: soft effects made in code, under the voice.

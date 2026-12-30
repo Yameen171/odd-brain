@@ -8,3 +8,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Cocktail_party_effect
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC8908911
 - https://www.jneurosci.org/content/42/23/4711
+
+Sound: soft effects made in code, under the voice.

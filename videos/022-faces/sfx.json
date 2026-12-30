@@ -1,0 +1,9 @@
+{"durasi": 68.35, "master": 10, "cue": [
+ {"t":0.05,"suara":"plop","db":-19},{"t":1.9,"suara":"hirup","db":-21},{"t":3.7,"suara":"pop","db":-19},{"t":5.4,"suara":"whoosh-pendek","db":-19},{"t":6.9,"suara":"pop","db":-20,"ulang":4,"jarak":0.18,"acak_nada":3},
+ {"t":10.1,"suara":"whoosh","db":-21,"arah":1},{"t":11.4,"suara":"ding","db":-21},{"t":15.4,"suara":"pop","db":-19},{"t":17.0,"suara":"tik","db":-22,"ulang":3,"jarak":0.15},{"t":20.5,"suara":"naik","db":-25,"dur":0.8},{"t":21.0,"suara":"ding","db":-21},{"t":22.4,"suara":"pop","db":-20},{"t":25.4,"suara":"ding","db":-21,"nada":3},
+ {"t":26.2,"suara":"whoosh","db":-19,"arah":-1},{"t":27.2,"suara":"tetes","db":-21,"ulang":3,"jarak":0.7},{"t":30.0,"suara":"pop","db":-20,"nada":-3},{"t":33.5,"suara":"pop","db":-20},
+ {"t":34.0,"suara":"whoosh","db":-22,"arah":1},{"t":36.5,"suara":"jangkrik","db":-31,"dur":5},{"t":40.2,"suara":"desir","db":-20,"ulang":2,"jarak":0.4},
+ {"t":41.6,"suara":"whoosh","db":-20,"arah":-1},{"t":43.3,"suara":"plop","db":-19},{"t":45.2,"suara":"whoosh-pendek","db":-20},{"t":47.45,"suara":"hantam","db":-19},{"t":47.8,"suara":"pop","db":-21},
+ {"t":48.5,"suara":"whoosh","db":-20,"arah":1},{"t":50.0,"suara":"pop","db":-21,"ulang":7,"jarak":0.2,"acak_nada":4},{"t":52.35,"suara":"ding","db":-19},
+ {"t":53.1,"suara":"whoosh","db":-24,"arah":-1},{"t":55.1,"suara":"plop","db":-20},{"t":57.3,"suara":"whoosh","db":-20,"arah":1},{"t":59.7,"suara":"pop","db":-20},{"t":60.6,"suara":"pop","db":-20,"nada":3},{"t":61.4,"suara":"air","db":-29,"dur":1.9},
+ {"t":63.4,"suara":"whoosh","db":-20,"arah":-1},{"t":65.8,"suara":"pop","db":-20},{"t":67.2,"suara":"pop","db":-20,"nada":4}]}
