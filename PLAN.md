@@ -131,7 +131,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. Every one opens with a choice or so
 ## 3. Bad decisions
 - [ ] You paid, so you stay | sunk cost | drags a growing anchor out of a cinema
 - [x] The middle price is a trick | decoy effect | popcorn sizes hold auditions
-- [ ] The first number you hear traps you | anchoring | number nails his shoe to the floor
+- [x] The first number you hear traps you | anchoring | number nails his shoe to the floor
 - [x] Losing £10 hurts more than finding it feels good | loss aversion | lopsided seesaw
 - [ ] You love it because you built it | IKEA effect | hugs a wobbly chair
 - [ ] It's worth more once it's yours | endowment effect | mug grows a crown when he holds it

@@ -9,3 +9,5 @@ Sources:
 - https://socialsci.libretexts.org/Bookshelves/Psychology/Cognitive_Psychology/Cognitive_Psychology_(Andrade_and_Walker)/09%3A_Decision_Making/9.03%3A_Anchoring
 - https://ideas.repec.org/a/eee/jobhdp/v39y1987i1p84-97.html
 - https://www.simplypsychology.org/what-is-the-anchoring-bias.html
+
+TikTok: https://www.tiktok.com/@a4xdxc/video/7725049957325131047
