@@ -1,0 +1,183 @@
+{
+ "total": 42.56483333333332,
+ "lines": [
+  {
+   "text": "Look at the green dot. And don't look away.",
+   "start": 0.0922,
+   "dur": 2.4326,
+   "words": [
+    0.092,
+    0.288,
+    0.38,
+    0.52,
+    0.876,
+    1.498,
+    1.658,
+    1.962,
+    2.148
+   ]
+  },
+  {
+   "text": "Now, there are three yellow dots around it. Can you still see all of them?",
+   "start": 2.871,
+   "dur": 3.9108,
+   "words": [
+    2.871,
+    3.247,
+    3.36,
+    3.561,
+    3.885,
+    4.23,
+    4.59,
+    4.978,
+    5.331,
+    5.475,
+    5.602,
+    5.92,
+    6.217,
+    6.476,
+    6.61
+   ]
+  },
+  {
+   "text": "One of them's gone, hasn't it?",
+   "start": 9.3611,
+   "dur": 1.3207,
+   "words": [
+    9.361,
+    9.49,
+    9.574,
+    9.862,
+    10.312,
+    10.673
+   ]
+  },
+  {
+   "text": "Or two. And now they're back.",
+   "start": 11.0405,
+   "dur": 1.9073,
+   "words": [
+    11.041,
+    11.258,
+    11.945,
+    12.09,
+    12.389,
+    12.595
+   ]
+  },
+  {
+   "text": "But they never went anywhere. I promise. They've been there the whole time. The only thing that's moving is the blue.",
+   "start": 13.166,
+   "dur": 6.81,
+   "words": [
+    13.166,
+    13.299,
+    13.495,
+    13.834,
+    14.124,
+    14.964,
+    15.143,
+    16.054,
+    16.268,
+    16.492,
+    16.724,
+    16.859,
+    17.192,
+    17.853,
+    18.007,
+    18.382,
+    18.619,
+    18.888,
+    19.412,
+    19.549,
+    19.689
+   ]
+  },
+  {
+   "text": "It's called motion induced blindness. Your brain gets busy with the moving bit, and it just drops something that isn't changing. Something bright yellow. Right in front of you.",
+   "start": 20.3453,
+   "dur": 10.1537,
+   "words": [
+    20.345,
+    20.54,
+    20.866,
+    21.392,
+    21.878,
+    22.825,
+    23.037,
+    23.426,
+    23.72,
+    24.119,
+    24.239,
+    24.393,
+    24.787,
+    25.478,
+    25.574,
+    25.652,
+    25.939,
+    26.345,
+    26.758,
+    26.866,
+    27.113,
+    27.997,
+    28.416,
+    28.775,
+    29.541,
+    29.802,
+    29.981,
+    30.2,
+    30.334
+   ]
+  },
+  {
+   "text": "Nobody's completely sure why. But it's one more thing that you'd have sworn was gone.",
+   "start": 30.91,
+   "dur": 4.5602,
+   "words": [
+    30.91,
+    31.467,
+    32.09,
+    32.362,
+    32.877,
+    33.006,
+    33.21,
+    33.447,
+    33.745,
+    34.032,
+    34.194,
+    34.333,
+    34.532,
+    34.999,
+    35.21
+   ]
+  },
+  {
+   "text": "So have one more go. Look at the green.",
+   "start": 35.7459,
+   "dur": 2.5039,
+   "words": [
+    35.746,
+    35.919,
+    36.178,
+    36.407,
+    36.654,
+    37.315,
+    37.52,
+    37.625,
+    37.772
+   ]
+  },
+  {
+   "text": "How many did you lose?",
+   "start": 41.3428,
+   "dur": 1.207,
+   "words": [
+    41.343,
+    41.521,
+    41.741,
+    41.905,
+    42.08
+   ]
+  }
+ ]
+}

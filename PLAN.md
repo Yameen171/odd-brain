@@ -136,7 +136,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 9. Why your voice sounds wrong [cinematic]
 10. LONG: Can I borrow a thousand pounds? [character]
 11. LONG: How heavy's this ox? [clean]
-12. LONG: Is a crowd good, or bad? [cinematic]
+12. LONG: The summer they couldn't stop dancing [cinematic]
 13. The face nobody else sees [clean]
 14. LONG: There's something in this box [cinematic]
 15. The button that does nothing [character]
