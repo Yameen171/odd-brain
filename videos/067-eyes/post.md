@@ -9,3 +9,5 @@ Sources:
 - https://www.bps.org.uk/research-digest/two-meta-analyses-find-no-evidence-big-brother-eyes-boost-generosity
 - https://doaj.org/article/8bc3ce4d92eb4c039e59fabacde79713
 - https://pubmed.ncbi.nlm.nih.gov/12082186/
+
+Sound effects: yes. Checked 30 December: frames, words, sound.
