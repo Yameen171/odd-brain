@@ -86,6 +86,24 @@ Same mix: 10 LONG, 5 short, 5 of each style. New Year topics first and last. Eve
 14. LONG: Future you is a stranger [cinematic] | "Fifty pounds now, or a hundred in a year?"
 15. LONG: Make a plan with "if" [character] | "Your New Year plan's missing one word."
 
+## Running order: 2 January
+Same mix: 10 LONG, 5 short, 5 of each style. Every one opens with a choice or something to try.
+1. LONG: Lost people really walk in circles [cinematic] | "Can you walk in a straight line?"
+2. LONG: 15 minutes alone, or an electric shock [character] | "Pick one."
+3. Your eyes tell your nose what to smell [clean] | "Red or white?"
+4. LONG: Ask for a small favour first [character] | "Would you put this in your front garden?"
+5. LONG: Too many options, no choice [clean] | "Six jams, or twenty four?"
+6. The dot that is also a rabbit [character] | "Hold your arm out. There's an invisible rabbit."
+7. LONG: You feel watched, but are you? [cinematic] | "Nobody's watching. Do you pay?"
+8. LONG: You think it won't take long [clean] | "How many days will it take?"
+9. One mistake can make you more likeable [character] | "Him, or him?"
+10. LONG: You think they're clever; they just had the questions [clean] | "Who's cleverer?"
+11. LONG: Your mind wanders a lot [cinematic] | "You're about to stop listening."
+12. They did you a favour, so now they like you [cinematic] | "A present, or a favour?"
+13. LONG: You can't sleep because you're trying to [character] | "Fall asleep. Right now. Go."
+14. You trust one good trait too far [clean] | "Which one's got the nicer voice?"
+15. LONG: You can't see your own eyes move [cinematic] | "Look in a mirror."
+
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
 - [x] You remember things that never happened | false memories | photo album redraws itself

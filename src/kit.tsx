@@ -76,7 +76,7 @@ export const Limb: React.FC<{pts: P[]; c: string; w: number; o?: number}> = ({pt
   <g fill="none" strokeLinecap="round" strokeLinejoin="round">{o > 0 && <polyline points={p} stroke={INK} strokeWidth={w + o * 2} />}<polyline points={p} stroke={c} strokeWidth={w} /></g>
 ); };
 export const Txt: React.FC<{x?: number; y?: number; size: number; fill?: string; children: React.ReactNode}> = ({x = 0, y = 0, size, fill = "white", children}) => (
-  <text x={x} y={y} textAnchor="middle" fontSize={size} fontWeight={900} fill={fill} fontFamily="Poppins">{children}</text>
+  <text x={x} y={y} textAnchor="middle" fontSize={size} fontWeight={900} fill={fill} stroke="none" fontFamily="Poppins">{children}</text>
 );
 
 // smile -1..1, open 0..1 (mouth), brow -1 (angry/flat) .. 1 (raised), laugh 0..1 (eyes squeeze shut), wide 0..1
