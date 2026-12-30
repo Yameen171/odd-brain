@@ -7,3 +7,5 @@ Notes: Souman and others 2009 (Current Biology): GPS tracks in the Bienwald fore
 Sources:
 - https://pubmed.ncbi.nlm.nih.gov/19699093/
 - https://www.mpg.de/596269/pressRelease200908171
+
+Sound effects: yes. Checked 30 December: frames, words, sound.
