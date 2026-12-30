@@ -1,7 +1,7 @@
 # Story 02: the skyscraper fixed in secret at night (Citicorp Center, New York)
 
 Goes public: Thursday 31 December 2026, 17:00 UK.
-Stage: script written and voice recorded (13 chapters, 9 min 44 s: `script.sh`, sound in `public/citicorp`, word times in `src/citicorp`). Next: listen check, scenes, preview, render, checks, thumbnail.
+Stage: all 13 chapters are drawn and checked as stills (`src/citicorp`, compositions `Citi0` to `Citi12`), and `post.md` and the thumbnail are ready. Next: render with `tools/story.sh Citi <folder>`, look at every chapter, join, check, push, upload on 31 December after 08:00 UK.
 
 ## Facts so far
 - 59 storeys, about $175 million. It stands on stilts nine storeys high, set in the middle of each side and not at the corners, because St Peter's Lutheran Church kept its place on the plot. (Wikipedia; Online Ethics Center)
