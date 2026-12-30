@@ -6,3 +6,5 @@ Notes: Morrot, Brochet and Dubourdieu 2001 (Brain and Language): 54 tasters desc
 
 Sources:
 - https://pubmed.ncbi.nlm.nih.gov/11712849/
+
+Sound effects: yes. Checked 30 December: frames, words, sound.
