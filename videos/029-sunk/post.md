@@ -7,3 +7,5 @@ Notes: the sunk cost effect. Arkes and Blumer 1985: 60 people buying season tick
 Sources:
 - https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf
 - https://www.researchgate.net/publication/228471310_The_Sunk_Cost_and_Concorde_Effects_Are_Humans_Less_Rational_Than_Lower_Animals
+
+Sound effects added 30 December (made in our own code).

@@ -7,3 +7,5 @@ Notes: the moon illusion. NASA: photographs show the moon is the same width low 
 Sources:
 - https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/
 - https://www.nationalgeographic.com/science/article/moon-illusion-explained-horizon-size-supermoon-space-science
+
+Sound effects added 30 December (made in our own code).
