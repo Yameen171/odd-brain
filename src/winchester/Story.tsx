@@ -1,7 +1,8 @@
 import {Composition} from "remotion";
 import {FPS} from "../kit";
 import {C0, C1, C2, C3} from "./A";
-import c0 from "./c0.json"; import c1 from "./c1.json"; import c2 from "./c2.json"; import c3 from "./c3.json";
-const ALL = [[C0, c0], [C1, c1], [C2, c2], [C3, c3]] as const;
+import {C4, C5, C6, C7, C8} from "./B";
+import c0 from "./c0.json"; import c1 from "./c1.json"; import c2 from "./c2.json"; import c3 from "./c3.json"; import c4 from "./c4.json"; import c5 from "./c5.json"; import c6 from "./c6.json"; import c7 from "./c7.json"; import c8 from "./c8.json";
+const ALL = [[C0, c0], [C1, c1], [C2, c2], [C3, c3], [C4, c4], [C5, c5], [C6, c6], [C7, c7], [C8, c8]] as const;
 // Story 07, one composition per chapter; tools/story.sh renders and joins them
 export const WinCompositions: React.FC = () => <>{ALL.map(([C, v], i) => <Composition key={i} id={`Win${i}`} component={C} durationInFrames={Math.floor(v.total * FPS)} fps={FPS} width={1920} height={1080} />)}</>;
