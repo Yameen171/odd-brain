@@ -9,3 +9,5 @@ Sources:
 - https://www.researchgate.net/publication/228471310_The_Sunk_Cost_and_Concorde_Effects_Are_Humans_Less_Rational_Than_Lower_Animals
 
 Sound effects added 30 December (made in our own code).
+
+TikTok: https://www.tiktok.com/@a4xdxc/video/7725182319337688359

@@ -203,7 +203,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 - [ ] The word is on the tip of your tongue | tip-of-the-tongue state | fishing for a word that keeps slipping the hook
 - [ ] You only remember the start and the end | serial position effect | train whose middle carriages fade
 - [ ] Googling it makes you forget it | digital amnesia (M) | brain hands boxes to a phone
-- [ ] A smell just threw you back ten years | odour and memory | scent trail pulls him through a time tunnel
+- [x] A smell just threw you back ten years | odour and memory | scent trail pulls him through a time tunnel
 - [ ] Your brain edits a memory each time you open it | reconsolidation | video editor cutting old film
 - [ ] Why you can't remember being a baby | childhood amnesia | library with an empty first shelf
 - [ ] Cramming feels like it works | spacing effect | bucket with a hole vs slow drip
@@ -214,14 +214,14 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 - [ ] The whole room changed and you didn't notice | change blindness | background swaps, then a reveal
 - [x] Why you see faces in plug sockets | pareidolia | house, car and socket all pull faces
 - [ ] The first tick of a clock lasts too long | stopped-clock illusion | second hand freezes and sweats
-- [ ] These two greys are the same | brightness contrast | strip slides across to prove it
-- [ ] The moon isn't bigger, your brain is guessing | moon illusion | moon shrinks beside a ruler
+- [x] These two greys are the same | brightness contrast | strip slides across to prove it
+- [x] The moon isn't bigger, your brain is guessing | moon illusion | moon shrinks beside a ruler
 - [x] Stare here, then look away | afterimages | viewer test with colour flip
 - [ ] What you see changes what you hear | McGurk effect | two mouths, one sound
 - [ ] A still picture that moves | motion illusions | pattern drifts as he stares, dizzy
 
 ## 3. Bad decisions
-- [ ] You paid, so you stay | sunk cost | drags a growing anchor out of a cinema
+- [x] You paid, so you stay | sunk cost | drags a growing anchor out of a cinema
 - [x] The middle price is a trick | decoy effect | popcorn sizes hold auditions
 - [x] The first number you hear traps you | anchoring | number nails his shoe to the floor
 - [x] Losing £10 hurts more than finding it feels good | loss aversion | lopsided seesaw
@@ -283,7 +283,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 ## 8. Words and numbers
 - [x] One of these is bouba, one is kiki | bouba/kiki effect | round and spiky characters
 - [x] Say the colour, not the word | Stroop effect | viewer test
-- [ ] A word repeated stops being a word | semantic satiation | word melts
+- [x] A word repeated stops being a word | semantic satiation | word melts
 - [ ] You just learned a word; now it's everywhere | frequency illusion | word peeks from corners
 - [ ] It rhymes, so it feels true | rhyme as reason | two signs, one dances
 - [ ] You read it even when you try not to | automatic reading | sign shouts at him
@@ -295,7 +295,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 ## 9. Focus and habits
 - [ ] You aren't multitasking | task switching | juggler swaps hats
 - [x] A song is stuck in your head | earworms | tiny band moves in
-- [ ] Don't think of a white bear | ironic process | bear refuses to leave
+- [x] Don't think of a white bear | ironic process | bear refuses to leave
 - [ ] Your mind wanders a lot | mind wandering | balloon head drifts off
 - [ ] You drove home and don't remember it | automatic behaviour | autopilot in a tiny cap
 - [ ] Make a plan with "if" | implementation intentions | dominoes set in advance

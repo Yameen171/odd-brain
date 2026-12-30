@@ -38,7 +38,7 @@ export const Stage: React.FC<{v: Voice; n: string; dir?: string; bg?: string; ch
 
 // ---- skies
 export const SKY = {dusk: ["#4b4f9e", "#a9679b", "#ff9f72", "#ffd394"], night: ["#0d1240", "#25277a", "#54458f", "#8a569c"], day: ["#4f8fd6", "#86bfe8", "#c9e7ee", "#fff0cf"], dawn: ["#56589f", "#c0809f", "#ffb58b", "#ffe5b5"], storm: ["#1b2350", "#34427d", "#5f6aa0", "#9b93b8"]};
-type SkyName = keyof typeof SKY;
+export type SkyName = keyof typeof SKY;
 const CL: Record<SkyName, [string, string, string]> = {dusk: ["#a8608c", "#e08a82", "#ffe0ae"], night: ["#3a3576", "#594f96", "#a795d6"], day: ["#a9cfe6", "#d8ecf2", "#ffffff"], dawn: ["#b8788f", "#eda38f", "#fff0cf"], storm: ["#3d4678", "#5d6699", "#b9bfe0"]};
 export const Sky: React.FC<{t: number; L: View; k: SkyName; sun?: P; moon?: P; clouds?: number; mixTo?: SkyName; u?: number}> = ({t, L, k, sun, moon, clouds = 7, mixTo, u = 0}) => { const c = CL[u > 0.5 && mixTo ? mixTo : k], dark = k === "night" ? 1 - (mixTo ? u : 0) : mixTo === "night" ? u : k === "storm" ? 0.3 : 0; return <g>
   <Deep {...L} d={0.06}><rect x={-1500} y={-1100} width={6000} height={3200} fill={`url(#k-${k})`} />{mixTo && <rect x={-1500} y={-1100} width={6000} height={3200} fill={`url(#k-${mixTo})`} opacity={u} />}
