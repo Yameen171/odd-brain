@@ -9,3 +9,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Chronostasis
 - https://en.wikipedia.org/wiki/Saccadic_masking
 - https://michaelbach.de/ot/lum-saccadicSuppression/
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.

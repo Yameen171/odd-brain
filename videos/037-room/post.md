@@ -8,3 +8,5 @@ Sources:
 - https://gwern.net/doc/psychology/cognitive-bias/illusion-of-depth/1998-simons.pdf
 - https://www.apa.org/monitor/oct06/eyes
 - https://las.illinois.edu/news/2003-10-01/now-you-see-it
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.

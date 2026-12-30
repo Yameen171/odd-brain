@@ -7,3 +7,5 @@ Notes: the gambler's fallacy. At the Monte Carlo casino on 18 August 1913 the ba
 Sources:
 - https://en.wikipedia.org/wiki/Gambler%27s_fallacy
 - https://gizmodo.com/the-night-the-gamblers-fallacy-lost-people-millions-1496890660
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.

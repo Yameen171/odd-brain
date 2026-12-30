@@ -7,3 +7,5 @@ Notes: Zampini and Spence 2004 (Journal of Sensory Studies): volunteers wore hea
 Sources:
 - https://improbable.com/2014/09/25/potato-chip-sound-modifier-ig-nobel-prize-winner-profiled/
 - https://www.atlasobscura.com/articles/doritos-for-women-taste-terrible
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.

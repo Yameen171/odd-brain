@@ -8,3 +8,5 @@ Sources:
 - https://www.scientificamerican.com/blog/thoughtful-animal/yawn-yawn-yawn-yawn-yawn-contagious-yawn/
 - https://www.nbcnews.com/news/amp/wbna39188900
 - https://pubmed.ncbi.nlm.nih.gov/22526686/
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.

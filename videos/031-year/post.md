@@ -7,3 +7,5 @@ Notes: Wittmann and Lehnhoff (2005) asked 499 people aged 14 to 94. At every age
 Sources:
 - https://pubmed.ncbi.nlm.nih.gov/16512313/
 - https://www.scientificamerican.com/article/why-does-time-fly-as-we-get-older/
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.

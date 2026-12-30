@@ -7,3 +7,5 @@ Notes: the curse of knowledge. Elizabeth Newton's 1990 Stanford PhD study: tappe
 Sources:
 - https://en.wikipedia.org/wiki/Curse_of_knowledge
 - https://law.temple.edu/aer/2021/03/02/brain-lessons-tappers-and-the-curse-of-knowledge/
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.

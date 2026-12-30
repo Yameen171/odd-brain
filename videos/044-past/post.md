@@ -8,3 +8,5 @@ Sources:
 - https://www.salk.edu/news-release/we-live-in-the-past-salk-scientists-discover/
 - https://www.edge.org/3rd_culture/eagleman09/eagleman09_index.html
 - https://blogs.scientificamerican.com/observations/time-on-the-brain-how-you-are-always-living-in-the-past-and-other-quirks-of-perception/
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.

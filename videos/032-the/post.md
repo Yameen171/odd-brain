@@ -8,3 +8,5 @@ Sources:
 - https://propel.umass.edu/sites/default/files/publications/2025-03/HuangStaubLLC2021.pdf
 - https://www.aol.com/normal-blindness-study-explains-why-202913709.html
 - https://englelab.gatech.edu/articles/2022/Burgoyne%20et%20al.%20(2022)%20Revisiting%20the%20self-generation%20effect%20in%20proofreading.pdf
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.

@@ -8,3 +8,5 @@ Sources:
 - https://news.yale.edu/2025/03/20/why-dont-we-remember-being-baby-new-study-provides-clues
 - https://pubmed.ncbi.nlm.nih.gov/40112047/
 - https://www.psychologicalscience.org/news/releases/many-peoples-earliest-memories-may-be-fictional.html
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.

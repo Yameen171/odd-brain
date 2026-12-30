@@ -7,3 +7,5 @@ Notes: Izawa and others, Science 2019: in mice, cells that make melanin-concentr
 Sources:
 - https://www.nih.gov/news-events/news-releases/scientists-identify-neurons-help-brain-forget
 - https://www.sciencedaily.com/releases/2019/09/190919142225.htm
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.

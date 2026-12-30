@@ -7,3 +7,5 @@ Notes: Dai, Milkman and Riis 2014, "The Fresh Start Effect" (Management Science)
 Sources:
 - https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf
 - https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.

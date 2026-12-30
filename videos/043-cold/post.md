@@ -8,3 +8,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule
 - https://en.wikipedia.org/wiki/Duration_neglect
 - https://web.colby.edu/cogblog/2018/04/25/alls-well-that-ends-well-at-least-thats-what-your-mind-thinks/
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.

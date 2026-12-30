@@ -8,3 +8,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Body_transfer_illusion
 - https://news.ki.se/amputees-can-experience-prosthetic-hand-as-their-own
 - https://neurophilosophy.wordpress.com/2008/12/16/rubber_hand_feels_real_for_amputees/
+
+Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.
