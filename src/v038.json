@@ -1,0 +1,296 @@
+{
+ "total": 66.195,
+ "lines": [
+  {
+   "text": "I flip a coin five times. Heads. Heads. Heads. Heads. Heads.",
+   "start": 0.0612,
+   "dur": 3.8938,
+   "words": [
+    0.061,
+    0.208,
+    0.413,
+    0.501,
+    0.864,
+    1.18,
+    1.947,
+    2.333,
+    2.725,
+    3.145,
+    3.559
+   ]
+  },
+  {
+   "text": "What's next? A, heads. B, tails.",
+   "start": 4.3949,
+   "dur": 2.1201,
+   "words": [
+    4.395,
+    4.663,
+    5.202,
+    5.382,
+    5.8,
+    6.043
+   ]
+  },
+  {
+   "text": "Most people feel it in their stomach. Tails is due. It has to be.",
+   "start": 7.1098,
+   "dur": 3.9252,
+   "words": [
+    7.11,
+    7.367,
+    7.758,
+    8.011,
+    8.092,
+    8.172,
+    8.37,
+    9.096,
+    9.509,
+    9.699,
+    10.295,
+    10.403,
+    10.652,
+    10.772
+   ]
+  },
+  {
+   "text": "But the coin doesn't know that. It hasn't got a memory. It hasn't got a brain. It's a coin.",
+   "start": 11.4942,
+   "dur": 5.0608,
+   "words": [
+    11.494,
+    11.625,
+    11.769,
+    12.174,
+    12.465,
+    12.687,
+    13.187,
+    13.272,
+    13.573,
+    13.756,
+    13.876,
+    14.587,
+    14.678,
+    14.98,
+    15.154,
+    15.267,
+    15.905,
+    16.063,
+    16.188
+   ]
+  },
+  {
+   "text": "Every single flip, it's fifty fifty. Even after five heads. Even after fifty.",
+   "start": 17.0425,
+   "dur": 4.9075,
+   "words": [
+    17.043,
+    17.382,
+    17.778,
+    18.06,
+    18.245,
+    18.581,
+    19.256,
+    19.555,
+    19.87,
+    20.225,
+    20.927,
+    21.242,
+    21.561
+   ]
+  },
+  {
+   "text": "In nineteen thirteen, in a casino in Monte Carlo, the ball landed on black. Again. And again. And again.",
+   "start": 22.5462,
+   "dur": 6.7138,
+   "words": [
+    22.546,
+    22.669,
+    23.153,
+    23.711,
+    23.792,
+    23.875,
+    24.481,
+    24.597,
+    24.943,
+    25.465,
+    25.597,
+    25.943,
+    26.346,
+    26.56,
+    27.287,
+    28.018,
+    28.137,
+    28.816,
+    28.939
+   ]
+  },
+  {
+   "text": "The crowd went mad. Red had to be next. So they piled their money on red.",
+   "start": 29.6912,
+   "dur": 4.5738,
+   "words": [
+    29.691,
+    29.832,
+    30.268,
+    30.475,
+    31.157,
+    31.382,
+    31.494,
+    31.616,
+    31.763,
+    32.544,
+    32.668,
+    32.852,
+    33.272,
+    33.454,
+    33.762,
+    33.976
+   ]
+  },
+  {
+   "text": "Black. They doubled it. Black. They doubled it again. Black.",
+   "start": 34.6998,
+   "dur": 3.0652,
+   "words": [
+    34.7,
+    35.077,
+    35.229,
+    35.586,
+    35.791,
+    36.332,
+    36.473,
+    36.782,
+    36.875,
+    37.372
+   ]
+  },
+  {
+   "text": "It landed on black twenty six times in a row. And people lost a fortune, betting on a feeling.",
+   "start": 38.2765,
+   "dur": 5.7285,
+   "words": [
+    38.276,
+    38.435,
+    38.865,
+    39.072,
+    39.428,
+    39.753,
+    40.038,
+    40.439,
+    40.514,
+    40.66,
+    41.277,
+    41.4,
+    41.768,
+    42.057,
+    42.175,
+    43.018,
+    43.366,
+    43.486,
+    43.624
+   ]
+  },
+  {
+   "text": "You do it too. Three boys in a row? The next one must be a girl. Four red lights? The next one's got to be green.",
+   "start": 44.5837,
+   "dur": 6.8712,
+   "words": [
+    44.584,
+    44.723,
+    44.877,
+    45.066,
+    45.629,
+    45.92,
+    46.274,
+    46.353,
+    46.505,
+    47.15,
+    47.249,
+    47.513,
+    47.709,
+    47.941,
+    48.063,
+    48.178,
+    48.725,
+    49.045,
+    49.274,
+    49.991,
+    50.092,
+    50.367,
+    50.633,
+    50.747,
+    50.864,
+    51.129
+   ]
+  },
+  {
+   "text": "Your brain hates a streak. It thinks luck has to even itself out, right now, while you're watching.",
+   "start": 51.923,
+   "dur": 5.212,
+   "words": [
+    51.923,
+    52.119,
+    52.479,
+    52.763,
+    52.871,
+    53.623,
+    53.757,
+    54.085,
+    54.325,
+    54.513,
+    54.66,
+    54.919,
+    55.381,
+    55.709,
+    55.969,
+    56.346,
+    56.516,
+    56.674
+   ]
+  },
+  {
+   "text": "But luck doesn't keep score. Only you do.",
+   "start": 57.5966,
+   "dur": 2.5484,
+   "words": [
+    57.597,
+    57.793,
+    58.036,
+    58.317,
+    58.571,
+    59.309,
+    59.689,
+    59.898
+   ]
+  },
+  {
+   "text": "So. Five heads in a row. What's next?",
+   "start": 60.7849,
+   "dur": 2.1851,
+   "words": [
+    60.785,
+    61.145,
+    61.468,
+    61.685,
+    61.758,
+    61.896,
+    62.337,
+    62.577
+   ]
+  },
+  {
+   "text": "Nobody knows. Especially not the coin.",
+   "start": 63.685,
+   "dur": 2.495,
+   "words": [
+    63.685,
+    64.162,
+    64.911,
+    65.487,
+    65.678,
+    65.813
+   ]
+  }
+ ]
+}
