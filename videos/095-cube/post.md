@@ -1,6 +1,6 @@
 # Which side's the front?
 
-Caption: How many flips in ten seconds? 🧊 #illusion #brain #psychology #brainfacts #oddbrain
+Caption: How many flips in five seconds? 🧊 #illusion #brain #psychology #brainfacts #oddbrain
 
 Notes: The Necker cube, Louis Necker 1832. The drawing on screen never moves during the test. How often it flips differs a lot from person to person, so no average is given. Better: a test with a number to post. Style: clean.
 
