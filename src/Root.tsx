@@ -33,6 +33,10 @@ import {BabyComposition} from "./Baby";
 import {FlipComposition} from "./Flip";
 import {DreamComposition} from "./Dream";
 import {TapComposition} from "./Tap";
+import {RuleComposition} from "./Rule";
+import {TipComposition} from "./Tip";
+import {DriftComposition} from "./Drift";
+import {HabitComposition} from "./Habit";
 import {HandComposition} from "./Hand";
 import {CrispComposition} from "./Crisp";
 import {ColdComposition} from "./Cold";
@@ -68,7 +72,7 @@ export const RemotionRoot: React.FC = () => (
     <BuzzComposition />
     <RoadComposition />
     <LetterComposition />
-    <BounceComposition /><StroopComposition /><JoltComposition /><AnchorComposition /><GhostComposition /><SlowmoComposition /><PennyComposition /><FacesComposition /><NameComposition /><BikeComposition /><GreysComposition /><MoonComposition /><BearComposition /><SpoonComposition /><SunkComposition /><SmellComposition /><YearComposition /><TheComposition /><YawnComposition /><FrogComposition /><ChangeComposition /><ClockComposition /><BabyComposition /><FlipComposition /><DreamComposition /><TapComposition /><HandComposition /><CrispComposition /><ColdComposition /><PastComposition /><MondayComposition />
+    <BounceComposition /><StroopComposition /><JoltComposition /><AnchorComposition /><GhostComposition /><SlowmoComposition /><PennyComposition /><FacesComposition /><NameComposition /><BikeComposition /><GreysComposition /><MoonComposition /><BearComposition /><SpoonComposition /><SunkComposition /><SmellComposition /><YearComposition /><TheComposition /><YawnComposition /><FrogComposition /><ChangeComposition /><ClockComposition /><BabyComposition /><FlipComposition /><DreamComposition /><TapComposition /><HandComposition /><CrispComposition /><ColdComposition /><PastComposition /><MondayComposition /><HabitComposition /><DriftComposition /><TipComposition /><RuleComposition />
     <EiffelComposition />
     <StoryCompositions /><CitiCompositions /><MonaCompositions /><LbridgeCompositions /><PisaCompositions />
     <Avatars />

@@ -81,7 +81,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. New Year topics first and last. Eve
 9. Smiling might lift your mood, slightly [character] | "Put a pen in your teeth. Now."
 10. LONG: More people, less help [cinematic] | "You fall over. Do you want one person there, or ten?"
 11. LONG: Heard often enough, it feels true [clean] | "True or false: you only use 10% of your brain."
-12. Holding your nose changes the flavour [character] | "Apple or onion? Your nose is blocked."
+12. Holding your nose changes the flavour [character] | "Pinch your nose, and eat a sweet. Your nose is blocked."
 13. LONG: You aren't multitasking [clean] | "Say one A, two B, three C. As fast as you can."
 14. LONG: Future you is a stranger [cinematic] | "Fifty pounds now, or a hundred in a year?"
 15. LONG: Make a plan with "if" [character] | "Your New Year plan's missing one word."
