@@ -7,3 +7,5 @@ Notes: Buehler, Griffin and Ross 1994: 37 students guessed 33.9 days on average 
 Sources:
 - https://en.wikipedia.org/wiki/Planning_fallacy
 - https://nma.gov.au/defining-moments/resources/sydney-opera-house
+
+Sound effects: yes. Checked 30 December: frames, words, sound.
