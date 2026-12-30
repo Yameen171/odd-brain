@@ -10,19 +10,19 @@ How sure are we? The burst, the 21 people who died, the six inches of water, the
 One more thing: the same black cat is hiding in all 14 chapters. Did you spot every one?
 
 0:00 The wave
-0:40 Why so much treacle?
-1:30 Six inches
-2:16 Free pudding
-2:54 Rust like snow
-3:31 The man who couldn't sleep
-4:08 A lovely warm day
-4:53 12:40 p.m.
-5:40 Royal Leeman
-6:24 Martin's bed
-7:07 The cruel part
-7:50 The sticky city
-8:25 The answer
-9:13 Still there
+0:41 Why so much treacle?
+1:32 Six inches
+2:18 Free pudding
+2:57 Rust like snow
+3:35 The man who couldn't sleep
+4:15 A lovely warm day
+5:00 12:40 p.m.
+5:48 Royal Leeman
+6:31 Martin's bed
+7:15 The cruel part
+7:59 The sticky city
+8:34 The answer
+9:24 Still there
 
 Sources:
 https://www.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end

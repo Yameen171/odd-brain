@@ -10,18 +10,18 @@ How sure are we? The date, the gap on the wall, the queues, the arrest in Floren
 One more thing: the same black cat is hiding in all 13 chapters. Did you spot every one?
 
 0:00 Off the wall
-0:42 Before she was famous
-1:29 Nobody looks at a white coat
-2:15 The most helpful man in crime
-2:54 Nobody noticed
-3:38 They queued up to see a gap
-4:23 A really good clue
-5:12 Picasso and the suitcase
-6:04 The missing name
-6:52 What do you do with a stolen Mona Lisa?
-7:40 A cheap hotel in Florence
-8:28 A hero, sort of
-9:23 Would you know her name?
+0:43 Before she was famous
+1:31 Nobody looks at a white coat
+2:19 The most helpful man in crime
+3:00 Nobody noticed
+3:46 They queued up to see a gap
+4:34 A really good clue
+5:24 Picasso and the suitcase
+6:17 The missing name
+7:08 What do you do with a stolen Mona Lisa?
+7:58 A cheap hotel in Florence
+8:49 A hero, sort of
+9:43 Would you know her name?
 
 Sources:
 https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece

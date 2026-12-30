@@ -10,19 +10,19 @@ How sure are we? The curse, the medium, the maze and the midnight room are legen
 How many ghosts did you count?
 
 0:00 Don't open that door
-0:36 The legend
-1:16 A maze for ghosts
-1:55 The man from Boston
-2:35 Did the hammers ever stop?
-3:12 Who she really was
-3:48 The house game
-4:36 44 tiny steps
-5:06 5:12 in the morning
-5:44 Where the stairs went
-6:25 Only gossip
-7:07 The ticket man
-7:47 The story grows
-8:26 Up to bed
+0:37 The legend
+1:18 A maze for ghosts
+1:58 The man from Boston
+2:40 Did the hammers ever stop?
+3:19 Who she really was
+3:56 The house game
+4:45 44 tiny steps
+5:17 5:12 in the morning
+5:55 Where the stairs went
+6:38 Only gossip
+7:22 The ticket man
+8:02 The story grows
+8:42 Up to bed
 
 Sources:
 https://en.wikipedia.org/wiki/Winchester_Mystery_House

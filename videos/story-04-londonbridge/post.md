@@ -10,18 +10,18 @@ How sure are we? The sale, the price, the numbered stones, the route, the buildi
 One more thing: the same black cat is hiding in all 13 chapters. Did you spot every one?
 
 0:00 London Bridge, in a desert
-0:42 It didn't fall down. It sank.
-1:19 What do you do with an old bridge?
-1:56 "Why don't we sell it?"
-2:29 Not just a bridge
-3:12 The city with nobody in it
-3:50 Free flights to nowhere
-4:28 How much is a bridge?
-5:10 The wrong bridge
-5:55 How to post a bridge
-6:37 Built on dry land
-7:15 The party
-8:03 What he really bought
+0:44 It didn't fall down. It sank.
+1:23 What do you do with an old bridge?
+2:00 "Why don't we sell it?"
+2:34 Not just a bridge
+3:18 The city with nobody in it
+3:57 Free flights to nowhere
+4:37 How much is a bridge?
+5:20 The wrong bridge
+6:08 How to post a bridge
+6:50 Built on dry land
+7:30 The party
+8:18 What he really bought
 
 Sources:
 https://www.history.com/articles/how-london-bridge-ended-up-in-arizona

@@ -10,18 +10,18 @@ How sure are we? The war that stopped the building, Mussolini's cement, the fall
 One more thing: the same black cat is hiding in all 13 chapters. Did you spot every one?
 
 0:00 The night it moved
-0:34 A swimming pool full of mud
-1:14 Saved by a war
-1:58 The banana
-2:42 Mussolini wants it straight
-3:16 The sergeant who did nothing
-3:59 Dear world, any ideas?
-4:41 The tower that fell
-5:24 600 tonnes of lead
-6:04 Black September
-6:56 The man who liked mud
-7:41 Stealing pudding
-8:25 Why it stayed wrong
+0:36 A swimming pool full of mud
+1:16 Saved by a war
+2:02 The banana
+2:49 Mussolini wants it straight
+3:24 The sergeant who did nothing
+4:09 Dear world, any ideas?
+4:51 The tower that fell
+5:36 600 tonnes of lead
+6:18 Black September
+7:12 The man who liked mud
+7:59 Stealing pudding
+8:43 Why it stayed wrong
 
 Sources:
 https://www.pbs.org/wgbh/nova/pisa/interventions2.html
