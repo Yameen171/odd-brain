@@ -59,7 +59,7 @@ export const Captions: React.FC<{t: number; voice: Voice; box?: React.CSSPropert
   return (
     <div style={{position: "absolute", top: 1420, left: 90, right: 150, textAlign: "center", fontWeight: 900, fontSize: 80, lineHeight: 1.12, fontFamily: "Poppins, Montserrat, Arial, sans-serif", ...box}}>
       {paged.filter((w) => w.page === paged[active].page).map((w) => (
-        <span key={w.i} style={{display: "inline-block", scale: String(w.i === active ? interpolate(t - w.start, [0, 0.07, 0.18], [0.9, 1.12, 1.04], clamp) : 1), margin: "0 12px", color: w.i === active ? YELLOW : "white", WebkitTextStroke: `${edge}px ${INK}`, paintOrder: "stroke fill"}}>{w.w}</span>
+        <span key={w.i} style={{display: "inline-block", scale: String(w.i === active ? interpolate(t - w.start, [0, 0.07, 0.18], [0.9, 1 + Math.min(0.12, 0.55 / w.w.length), 1 + Math.min(0.04, 0.4 / w.w.length)], clamp) : 1), margin: "0 12px", color: w.i === active ? YELLOW : "white", WebkitTextStroke: `${edge}px ${INK}`, paintOrder: "stroke fill"}}>{w.w}</span>
       ))}
     </div>
   );
