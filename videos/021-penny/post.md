@@ -7,3 +7,5 @@ Notes: left-digit effect (Thomas and Morwitz, 2005: strongest when the left digi
 Sources:
 - https://www.sciencedaily.com/releases/2005/06/050607030351.htm
 - https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/
+
+Sound: soft effects made in code, under the voice. Fixed in the last check: price tags no longer touch the edges.
