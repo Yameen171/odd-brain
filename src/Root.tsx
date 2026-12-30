@@ -25,6 +25,7 @@ import {YearComposition} from "./Year";
 import {TheComposition} from "./The";
 import {YawnComposition} from "./Yawn";
 import {FrogComposition} from "./Frog";
+import {ChangeComposition} from "./Change";
 import {GreysComposition} from "./Greys";
 import {BikeComposition} from "./Bike";
 import {NameComposition} from "./Name";
@@ -55,7 +56,7 @@ export const RemotionRoot: React.FC = () => (
     <BuzzComposition />
     <RoadComposition />
     <LetterComposition />
-    <BounceComposition /><StroopComposition /><JoltComposition /><AnchorComposition /><GhostComposition /><SlowmoComposition /><PennyComposition /><FacesComposition /><NameComposition /><BikeComposition /><GreysComposition /><MoonComposition /><BearComposition /><SpoonComposition /><SunkComposition /><SmellComposition /><YearComposition /><TheComposition /><YawnComposition /><FrogComposition />
+    <BounceComposition /><StroopComposition /><JoltComposition /><AnchorComposition /><GhostComposition /><SlowmoComposition /><PennyComposition /><FacesComposition /><NameComposition /><BikeComposition /><GreysComposition /><MoonComposition /><BearComposition /><SpoonComposition /><SunkComposition /><SmellComposition /><YearComposition /><TheComposition /><YawnComposition /><FrogComposition /><ChangeComposition />
     <EiffelComposition />
     <StoryCompositions /><CitiCompositions /><MonaCompositions />
     <Avatars />
