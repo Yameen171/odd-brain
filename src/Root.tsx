@@ -15,6 +15,7 @@ import {CoinComposition} from "./Coin";
 import {BuzzComposition} from "./Buzz";
 import {RoadComposition} from "./Road";
 import {LetterComposition} from "./Letter";
+import {AnchorComposition} from "./Anchor";
 import {JoltComposition} from "./Jolt";
 import {StroopComposition} from "./Stroop";
 import {BounceComposition} from "./Bounce";
@@ -37,7 +38,7 @@ export const RemotionRoot: React.FC = () => (
     <BuzzComposition />
     <RoadComposition />
     <LetterComposition />
-    <BounceComposition /><StroopComposition /><JoltComposition />
+    <BounceComposition /><StroopComposition /><JoltComposition /><AnchorComposition />
     <EiffelComposition />
     <StoryCompositions /><CitiCompositions />
     <Avatars />
