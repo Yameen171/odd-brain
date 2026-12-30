@@ -1,6 +1,6 @@
 # Story 02: the skyscraper fixed in secret at night
 
-Title: The Skyscraper They Fixed in Secret Every Night (New York, 1978)
+Title: The Skyscraper They Fixed in Secret
 
 Description:
 In 1978, welders worked through the night inside a brand new New York skyscraper, because its engineer had done a calculation that frightened him. Almost nobody in the building was told why. And about forty years later, somebody found something wrong with that calculation.

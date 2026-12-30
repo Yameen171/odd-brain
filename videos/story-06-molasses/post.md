@@ -1,6 +1,6 @@
 # Story 06: the wave of treacle
 
-Title: A 35 mph Wave of Treacle Hit This City. One Man Knew. (1919)
+Title: The Wave of Treacle That Hit a City
 
 Description:
 In January 1919 a tank burst in Boston, and a wave of molasses taller than a house came down the street faster than anybody could run. Everyone said nobody could have seen it coming. But one worker had been running across the city in the middle of the night, for months, to check that the tank was still standing.

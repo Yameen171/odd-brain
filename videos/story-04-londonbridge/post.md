@@ -1,6 +1,6 @@
 # Story 04: the man who bought London Bridge
 
-Title: He Bought London Bridge. Everyone Laughed. (1968)
+Title: The Man Who Bought London Bridge
 
 Description:
 In 1968 a man who made chainsaws paid $2,460,000 for London Bridge, had it carried five thousand miles, and built it in the middle of the Arizona desert, where there wasn't even any water. People said he'd bought the wrong bridge. So why is it still working today?

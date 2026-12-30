@@ -1,6 +1,6 @@
 # Story 03: the man who walked out with the Mona Lisa
 
-Title: He Just Walked Out With the Mona Lisa (Paris, 1911)
+Title: He Walked Out With the Mona Lisa
 
 Description:
 One Monday morning in 1911, a man in a white work coat lifted the Mona Lisa off the wall of the Louvre and left. It took more than a day for anyone to notice, and two years to find her. The police already had his photograph and his fingerprints. So how did they miss him?

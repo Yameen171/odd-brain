@@ -1,6 +1,6 @@
 # Story 01: the Eiffel Tower
 
-Title: The Man Who Sold the Eiffel Tower (And the Trick He's Playing on You)
+Title: The Man Who Sold the Eiffel Tower
 
 Description:
 In 1925, the story goes, a con man called Victor Lustig sold the Eiffel Tower for scrap. This is how he did it, step by step. Keep one eye open, though: there's a second trick, and it's on you.

@@ -1,6 +1,6 @@
 # Story 07: the Winchester Mystery House
 
-Title: Why Does This House Have a Door to Nowhere? (Not Ghosts)
+Title: The House With a Door to Nowhere
 
 Description:
 There is a house in California with a door that opens on to thin air and a staircase that stops at the ceiling. The famous story says that a rich widow built it to hide from ghosts, and that she would die if the hammers ever stopped. So we took that story apart, one piece at a time. What is underneath it is sadder, kinder and much better.
