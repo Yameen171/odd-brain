@@ -7,3 +7,5 @@ Notes: Wilson and others 2014 (Science): 6 of 24 women and 12 of 18 men gave the
 Sources:
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC4260464
 - https://www.frontiersin.org/articles/10.3389/fpsyg.2014.01427/full
+
+Sound effects: yes. Checked 30 December: frames, words, sound.
