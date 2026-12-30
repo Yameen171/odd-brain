@@ -196,6 +196,24 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 14. The potatoes that lost 50 kilos [clean] 149-spuds
 15. LONG: Can you feel someone looking at you? [cinematic] 150-stare
 
+## Running order: 8 January
+10 LONG, 5 short, 5 of each style. All checked against every earlier title (30 December). Lesson used: quick tests are short, long ones are stories. Videos 151 to 165.
+1. LONG: The bomb flown by a pigeon [character] 151-pigeon
+2. LONG: The nursery that fined late parents [clean] 153-fine
+3. LONG: A whole town hid from nobody [cinematic] 154-slasher
+4. You've got a floating sausage [clean] 161-sausage
+5. LONG: Buy a hoover, fly to America [character] 156-hoover
+6. LONG: The woman who can't feel fear [cinematic] 158-almond
+7. LONG: The talk that meant nothing [character] 155-fox
+8. That's not the sea [cinematic] 164-shell
+9. LONG: Nobody's average [clean] 160-average
+10. LONG: The painter who lost his colours [cinematic] 157-painter
+11. Your body thinks you're a frog [character] 163-bath
+12. LONG: The same cucumber [cinematic] 152-cucumber
+13. You've got two noses [clean] 165-noses
+14. LONG: Everybody came to her door [character] 159-berners
+15. You only read the top half [clean] 162-half
+
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
 - [x] You remember things that never happened | false memories | photo album redraws itself

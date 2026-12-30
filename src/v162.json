@@ -1,0 +1,159 @@
+{
+ "total": 32.94433333333334,
+ "lines": [
+  {
+   "text": "You're only getting half of this sentence. And you can still read it.",
+   "start": 0.0708,
+   "dur": 3.3807,
+   "words": [
+    0.071,
+    0.249,
+    0.569,
+    0.884,
+    1.174,
+    1.266,
+    1.465,
+    2.265,
+    2.398,
+    2.521,
+    2.738,
+    3.121,
+    3.438
+   ]
+  },
+  {
+   "text": "So here's another one. And it's the other half.",
+   "start": 4.3798,
+   "dur": 2.5616,
+   "words": [
+    4.38,
+    4.594,
+    4.979,
+    5.367,
+    5.789,
+    5.918,
+    6.116,
+    6.269,
+    6.56
+   ]
+  },
+  {
+   "text": "That's a lot harder, isn't it?",
+   "start": 9.4215,
+   "dur": 1.4498,
+   "words": [
+    9.422,
+    9.65,
+    9.736,
+    10.037,
+    10.554,
+    10.841
+   ]
+  },
+  {
+   "text": "It's the same letters. But the top half's got all of the clues in it. It's got the bumps, and the sticks, and the dots.",
+   "start": 11.322,
+   "dur": 6.241,
+   "words": [
+    11.322,
+    11.513,
+    11.679,
+    11.976,
+    12.655,
+    12.776,
+    12.878,
+    13.183,
+    13.538,
+    13.788,
+    13.996,
+    14.067,
+    14.207,
+    14.621,
+    14.744,
+    15.13,
+    15.319,
+    15.522,
+    15.67,
+    16.161,
+    16.262,
+    16.41,
+    16.862,
+    16.963,
+    17.098
+   ]
+  },
+  {
+   "text": "And the bottom half's mostly just legs.",
+   "start": 17.7945,
+   "dur": 2.1376,
+   "words": [
+    17.794,
+    17.894,
+    17.992,
+    18.393,
+    18.769,
+    19.173,
+    19.5
+   ]
+  },
+  {
+   "text": "And people noticed this in the eighteen hundreds. And it's not the same everywhere. In Hebrew, it's the bottom half that matters.",
+   "start": 20.2159,
+   "dur": 7.0204,
+   "words": [
+    20.216,
+    20.344,
+    20.716,
+    21.101,
+    21.539,
+    21.653,
+    21.79,
+    22.197,
+    22.991,
+    23.102,
+    23.292,
+    23.528,
+    23.666,
+    23.997,
+    24.842,
+    24.996,
+    25.58,
+    25.761,
+    25.87,
+    26.28,
+    26.557,
+    26.762
+   ]
+  },
+  {
+   "text": "So your eyes have been skimming along the tops, your whole life.",
+   "start": 27.5363,
+   "dur": 3.658,
+   "words": [
+    27.536,
+    27.697,
+    27.922,
+    28.268,
+    28.399,
+    28.608,
+    29.026,
+    29.33,
+    29.462,
+    30.299,
+    30.486,
+    30.804
+   ]
+  },
+  {
+   "text": "And nobody told you.",
+   "start": 31.6944,
+   "dur": 1.235,
+   "words": [
+    31.694,
+    31.894,
+    32.451,
+    32.806
+   ]
+  }
+ ]
+}
