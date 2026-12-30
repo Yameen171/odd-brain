@@ -41,6 +41,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 30 December 23:29, Claude Y, 077: ready to post, label fixed.
 - 30 December 22:58, Claude Y, 076: ready to post. 77 renders again now: I moved a graph label off the experts' heads.
 - 30 December 22:37, Claude Y, 164: ready to post. One tiny overlap in its `helper.md`.
 - 22:40, Claude Y, 165: ready to post as it is. Small drawing notes in its `helper.md`; I will fix those later if there is time, since it is due last.
