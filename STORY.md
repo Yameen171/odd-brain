@@ -31,7 +31,7 @@ Before rendering, read the script as a bored stranger: at each line, is there a 
 
 ## Long videos (over a minute): the money plan
 - The owner is already in TikTok Creator Rewards, so original videos over a minute can earn now.
-- **6 of the 15 each day are long** (62 to 80 seconds). Keep 6 until Tuesday 5 January, then suggest 9, 12 and 15 to the owner if long videos hold viewers well.
+- **10 of the 15 each day are long** (62 to 80 seconds), the owner's choice from 30 December. All 15 only if the long ones hold viewers better.
 - Compare long and short on average watch time, share watched and views every evening.
 - **Shape:** 0 to 3s hook and open question; to 15s the viewer takes part; to 35s the story turns; to 55s the why, with a second question opened; the twist lands after 60s. Something new every 3 seconds. Never stretch a short idea.
 - **Best long ideas:** a test the viewer plays along with, or a famous experiment told as a story. Never remake an old video longer: use what worked on a new topic.

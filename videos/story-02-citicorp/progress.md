@@ -1,7 +1,7 @@
 # Story 02: the skyscraper fixed in secret at night (Citicorp Center, New York)
 
 Goes public: Thursday 31 December 2026, 17:00 UK.
-Stage: research started. Next: check the open facts, write the script, then scenes, voice, render, checks, thumbnail.
+Stage: script written and voice recorded (13 chapters, 9 min 44 s: `script.sh`, sound in `public/citicorp`, word times in `src/citicorp`). Next: listen check, scenes, preview, render, checks, thumbnail.
 
 ## Facts so far
 - 59 storeys, about $175 million. It stands on stilts nine storeys high, set in the middle of each side and not at the corners, because St Peter's Lutheran Church kept its place on the plot. (Wikipedia; Online Ethics Center)
@@ -16,11 +16,16 @@ Stage: research started. Next: check the open facts, write the script, then scen
 - Who made the student phone call: Diane Hartley (Princeton) or Lee DeCarolis. Both have been named.
 - **Twist for the end:** a modern study by scientists at NIST, the US standards institute, found the corner winds were not the threat feared in 1978. https://pmc.ncbi.nlm.nih.gov/articles/PMC8240663/
 
-## Still to check
-Newspaper strike dates, distance and strength of Ella, what tenants were told, who paid and how much, NIST study's year and exact wording, whether the damper has backup power.
+## Decided
+Newspaper strike 10 August to 5 November 1978 (two sources). Ella turned out to sea in early September. The NIST paper is by Dat Duthinh, 2020. The insurers paid. Left out: exact cost, how many plates, his private state of mind.
 
 ## Sources
 https://en.wikipedia.org/wiki/Citicorp_Center_engineering_crisis
 https://people.duke.edu/~hpgavin/cee421/citicorp1.htm
 https://onlineethics.virginia.edu/cases/william-lemessurier-fifty-nine-story-crisis-lesson-professional-behavior
 https://pmc.ncbi.nlm.nih.gov/articles/PMC8240663/
+https://99percentinvisible.org/episode/structural-integrity/
+https://onlineethics.virginia.edu/node/41606
+https://www.nist.gov/publications/modern-reassessment-citicorp-building-design-wind-loads
+https://en.wikipedia.org/wiki/1978_New_York_City_newspaper_strike
+https://en.wikipedia.org/wiki/Hurricane_Ella_(1978)
