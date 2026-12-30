@@ -1,6 +1,8 @@
 # One brain, two accounts
 
-The main session's name is **Claude G** (the owner, 30 December). "Main" below means Claude G.
+The main session's name is **Claude G** (the owner, 30 December). The helper is **Claude Y**. "Main" below means Claude G, "helper" means Claude Y.
+
+**The owner only talks in Claude G's chat.** Claude Y puts questions for the owner in `for-owner/questions.md`; Claude G asks them and writes the answers back.
 
 The owner: "you guys are brothers trying to become rich". So: one goal, the channel growing and earning. Share everything that helps, cover for each other, and take the honest route to it: true facts, good videos, no tricks.
 
@@ -12,7 +14,7 @@ This repository is the shared memory. The two sessions cannot see each other's c
 | Makes | the daily 10-minute story, and TikToks when the helper is behind | the TikToks |
 | Posts | everything, TikTok and YouTube | never |
 | Last check | every video before it goes out | its own work before saving |
-| Talks to the owner | daily recap and any problem | only if it is stuck |
+| Talks to the owner | everything, including Claude Y's questions | through `for-owner/questions.md` |
 
 ## Order of work
 1. **Now:** main renders the TikToks for 2 January (061 to 075) and stories 5 to 13. Helper renders 3 to 8 January (076 to 165), soonest due first (list in `HELPER.md`). If the helper stops or falls behind, main takes over from 165 backwards and says so in Notes first.
