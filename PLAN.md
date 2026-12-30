@@ -104,6 +104,24 @@ Same mix: 10 LONG, 5 short, 5 of each style. Every one opens with a choice or so
 14. You trust one good trait too far [clean] | "Which one's got the nicer voice?"
 15. LONG: You can't see your own eyes move [cinematic] | "Look in a mirror."
 
+## Running order: 3 January
+Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Sunday, so the last one is about Sunday evenings.
+1. LONG: Stick or swap? The three doors [clean] | "Three doors. One car, two goats. Pick one."
+2. LONG: The wallet test in 40 countries [cinematic] | "You find a wallet. Would you hand it in?"
+3. Two free stamps [character] | "Two coffee cards. Which one would you finish first?"
+4. LONG: One word changed the crash [cinematic] | "Watch this. How fast was that car going?"
+5. LONG: 23 people, one birthday [clean] | "How many people do you need in a room?"
+6. The little one feels heavier [character] | "Same colour. Same metal. Which one's heavier?"
+7. If it rhymes, it feels true [clean] | "Which one sounds more true?"
+8. LONG: Would you take two pounds? [character] | "I've got ten pounds. You get two."
+9. LONG: The songs you had at 14 [cinematic] | "Think of a song that takes you right back."
+10. LONG: The rope nobody was pulling [character] | "Grab the rope, and pull."
+11. LONG: Fold it 42 times [clean] | "How high would it go?"
+12. Why you look away to think [cinematic] | "Look me in the eyes. What's seventeen times six?"
+13. LONG: The word that skips the queue [character] | "Can I push in? Because I need to go in front of you."
+14. The arrows that lie to you [clean] | "Which line's longer?"
+15. LONG: That Sunday feeling [cinematic] | "It's Sunday. Can you feel that?"
+
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
 - [x] You remember things that never happened | false memories | photo album redraws itself
