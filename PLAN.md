@@ -158,7 +158,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. Every one opens with a choice or so
 - [x] Your phone didn't buzz | phantom vibrations | pocket ghost
 - [ ] The dot that is also a rabbit | cutaneous rabbit illusion | tiny rabbit hops up an arm
 - [ ] Holding your nose changes the flavour | smell and taste | apple and onion swap costumes
-- [ ] That jolt as you fall asleep | hypnic jerk | trips off a pavement in bed
+- [x] That jolt as you fall asleep | hypnic jerk | trips off a pavement in bed
 - [ ] Smiling might lift your mood, slightly | facial feedback (M) | puppet strings on his cheeks
 - [ ] Red drink tastes sweeter | colour and flavour | paint tips into a glass
 - [ ] Crunchier sound, fresher crisp | sonic chip effect | headphones on a crisp
