@@ -1,3 +1,4 @@
+import {CitiCompositions} from "./citicorp/Story";
 import {MyComposition} from "./Composition";
 import {TickleComposition} from "./Tickle";
 import {Avatars} from "./Avatar";
@@ -36,7 +37,7 @@ export const RemotionRoot: React.FC = () => (
     <LetterComposition />
     <BounceComposition />
     <EiffelComposition />
-    <StoryCompositions />
+    <StoryCompositions /><CitiCompositions />
     <Avatars />
     <Brand />
   </>
