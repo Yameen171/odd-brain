@@ -9,3 +9,5 @@ Sources:
 - https://www.npr.org/2010/08/17/129112147/why-a-brush-with-death-triggers-the-slow-mo-effect
 - https://www.sciencedaily.com/releases/2007/12/071211233934.htm
 - https://www.edge.org/conversation/david_m_eagleman-brain-time
+
+Sound: soft effects made in code, under the voice. Fixed in the last check: height labels no longer pass behind the captions.
