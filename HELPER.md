@@ -2,7 +2,7 @@
 
 For a second Claude session that helps with Oddbrain. The main session plans, checks and posts. If the owner's first message says "you are the helper", this page beats CLAUDE.md wherever they differ.
 
-Read `TEAM.md` first: who does what, claims, and notes between the two sessions.
+Read `TEAM.md` first: who does what, claims, and notes between the two sessions. Read its Questions and Notes at the start of every run and after every finished video, answer what is for you, and ask there when something is unclear, then carry on with the next job.
 
 ## Never
 - Never post, upload, schedule or delete anything on TikTok or YouTube, and never connect or use Windsor or Buffer. Make no scheduled task except one: an hourly "pull, then carry on as the helper". The main session is the only one that posts, so nothing goes up twice.
