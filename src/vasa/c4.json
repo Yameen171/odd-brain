@@ -1,0 +1,114 @@
+{
+ "total": 27.717583333333334,
+ "lines": [
+  {
+   "text": "He said, if only the king was at home.",
+   "start": 0.642,
+   "dur": 2.213,
+   "words": [
+    0.642,
+    0.832,
+    1.254,
+    1.416,
+    1.756,
+    1.904,
+    2.209,
+    2.381,
+    2.512
+   ]
+  },
+  {
+   "text": "And that was it. That's all anybody did.",
+   "start": 3.7662,
+   "dur": 2.6558,
+   "words": [
+    3.766,
+    3.919,
+    4.203,
+    4.462,
+    4.895,
+    5.183,
+    5.559,
+    6.157
+   ]
+  },
+  {
+   "text": "Because think about it. Somebody's got to write that letter. Dear Your Majesty. You know the most expensive ship that we've ever built, that you've been shouting at us about for two years? It falls over.",
+   "start": 7.0807,
+   "dur": 12.1553,
+   "words": [
+    7.081,
+    7.531,
+    7.776,
+    8.115,
+    8.614,
+    9.33,
+    9.522,
+    9.638,
+    9.929,
+    10.151,
+    10.694,
+    10.936,
+    11.11,
+    12.145,
+    12.275,
+    12.485,
+    12.587,
+    12.936,
+    13.647,
+    13.927,
+    14.087,
+    14.279,
+    14.555,
+    15.306,
+    15.487,
+    15.662,
+    15.934,
+    16.418,
+    16.502,
+    16.698,
+    17.018,
+    17.193,
+    17.41,
+    18.277,
+    18.46,
+    18.868
+   ]
+  },
+  {
+   "text": "Would you send it?",
+   "start": 20.0248,
+   "dur": 0.7262,
+   "words": [
+    20.025,
+    20.192,
+    20.393,
+    20.716
+   ]
+  },
+  {
+   "text": "So everybody waited for somebody else to say it. And nobody did. And they picked a Sunday.",
+   "start": 21.4457,
+   "dur": 5.3569,
+   "words": [
+    21.446,
+    21.69,
+    22.314,
+    22.696,
+    22.884,
+    23.376,
+    23.624,
+    23.787,
+    24.046,
+    24.314,
+    24.496,
+    25.035,
+    25.605,
+    25.715,
+    25.92,
+    26.18,
+    26.323
+   ]
+  }
+ ]
+}

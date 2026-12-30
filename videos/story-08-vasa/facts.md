@@ -1,0 +1,17 @@
+# Vasa: facts and how sure we are
+- Sank 10 August 1628 on her first trip, after about 1,300 m and roughly 20 minutes, about 120 m from land, in 32 m of water. (Vasa Museum, Wikipedia, Mental Floss)
+- 64 bronze guns, two gun decks. Hundreds of painted carvings. About 150 on board, about 30 died; the museum's FAQ gives 150 to 200 and 30 to 50, so say "about". Families were allowed along for the first stretch.
+- Test at the quay: 30 men ran across the deck; stopped after three runs because she rolled so much. Vice Admiral Klas Fleming was there. Jöran Matsson, the master, reported hearing him say "If only His Majesty were at home!" (museum inquest page)
+- Four sails set. A first gust leaned her, she came back; at the gap at Tegelviken a stronger one put the open lower gunports under. The ports were open to fire a salute.
+- The captain, Söfring Hansson, was dragged under and only just got out. Arrested the same day. Guns were lashed. The council's letter took more than two weeks to reach the king, who was at war in Poland/Prussia; he answered that it was "imprudence and negligence" and wanted the guilty punished.
+- Inquest 5 September 1628: ship narrow and top heavy; Hein Jakobsson finished her after Henrik Hybertsson died in 1627; the king had approved the measurements. "Only God knows": Arendt (Hybertsson) de Groote, Henrik's brother and partner. Nobody punished. The captain and Matsson both had navy jobs afterwards.
+- 1663 to 1665: Albreckt von Treileben and Andreas Peckell raised more than 50 of the guns with a diving bell. An Italian priest described the diver in leather standing on a lead platform.
+- Anders Franzén searched for years (systematically from 1954). His catch: "rusty iron cookers, ladies' bicycles, Christmas trees, and dead cats". 25 August 1956, black oak plug. Per Edvin Fälting dived on 4 September and felt the hull in the dark. Reason she survived: no shipworm in the brackish Baltic.
+- Six tunnels under the hull from 1957, in total darkness, with water jets, hundreds of tons of ship above. Over 1,300 dives, no serious accidents. First lift 20 August 1959, 18 stages in shallower water.
+- 24 April 1961, 9:03: surfaced after 333 years, live on television around Europe. Floated into dock on her own keel on 4 May.
+- Paavo Nurmi: a small bronze copy of the running statue was found on the ship as she came up. Technical students from Finland had paid a diver to put it there, and told the press afterwards. (Wikipedia, Aalto University)
+- 40,000+ objects, more than 4,000 coins, 6 sails still folded as delivered, a backgammon game. At least 17 skeletons; "G", thought to be a man for years, was shown to be a woman by DNA in 2023; probably a wife.
+- Four rulers found: two in Swedish feet (12 inches), two in Amsterdam feet (11 inches). Fred Hocker: the ship is heavier to port; "each carpenter had used his own". The top heavy design matters more than the rulers: say so.
+- PEG sprayed for 17 years, dried for 9.
+- Sister ship Äpplet: same builders, made a bit wider, launched 1629, in service about 30 years, sunk on purpose at Vaxholm in 1659, found December 2021, identified October 2022.
+- The Vasa Museum calls itself the most visited museum in Sweden (we say "one of the most visited in Scandinavia").

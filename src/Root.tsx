@@ -49,6 +49,7 @@ import {LbridgeCompositions} from "./londonbridge/Story";
 import {PisaCompositions} from "./pisa/Story";
 import {MolCompositions} from "./molasses/Story";
 import {WinCompositions} from "./winchester/Story";
+import {VasaCompositions} from "./vasa/Story";
 import {MyComposition} from "./Composition";
 import {TickleComposition} from "./Tickle";
 import {Avatars} from "./Avatar";
@@ -132,7 +133,7 @@ export const RemotionRoot: React.FC = () => (
     <LetterComposition />
     <BounceComposition /><StroopComposition /><JoltComposition /><AnchorComposition /><GhostComposition /><SlowmoComposition /><PennyComposition /><FacesComposition /><NameComposition /><BikeComposition /><GreysComposition /><MoonComposition /><BearComposition /><SpoonComposition /><SunkComposition /><SmellComposition /><YearComposition /><TheComposition /><YawnComposition /><FrogComposition /><ChangeComposition /><ClockComposition /><BabyComposition /><FlipComposition /><DreamComposition /><TapComposition /><HandComposition /><CrispComposition /><ColdComposition /><PastComposition /><MondayComposition /><HabitComposition /><DriftComposition /><TipComposition /><RuleComposition /><DriverComposition /><PetrichorComposition /><MugComposition /><PenComposition /><LucidComposition /><CrowdComposition /><TenthComposition /><NoseComposition /><SwapComposition /><LaterComposition /><IfComposition /><DejavuComposition /><LiftComposition /><BoxComposition /><OxComposition /><SelfieComposition /><VoiceComposition /><FallComposition /><SnoozeComposition /><AskComposition /><LindaComposition /><PickComposition /><BakerComposition /><JumbleComposition /><CubeComposition /><PushComposition /><SundayComposition /><BecauseComposition /><ArrowsComposition /><AwayComposition /><FoldComposition /><PullComposition /><SongComposition /><DealComposition /><RhymeComposition /><HeavyComposition /><TwinComposition /><CrashComposition /><StampsComposition /><WalletComposition /><DoorsComposition /><MirrorComposition /><HaloComposition /><SleepComposition /><BookComposition /><WhaleComposition /><QuizComposition /><CoffeeComposition /><OperaComposition /><EyesComposition /><RabbitComposition /><JamComposition /><FavourComposition /><WineComposition /><ShockComposition /><CirclesComposition />
     <EiffelComposition />
-    <StoryCompositions /><CitiCompositions /><MonaCompositions /><LbridgeCompositions /><PisaCompositions /><MolCompositions /><WinCompositions />
+    <StoryCompositions /><CitiCompositions /><MonaCompositions /><LbridgeCompositions /><PisaCompositions /><MolCompositions /><WinCompositions /><VasaCompositions />
     <Avatars />
     <Brand />
   </>
