@@ -11,4 +11,4 @@ Sources:
 
 TikTok: https://www.tiktok.com/@a4xdxc/video/7724652903570443559
 
-YouTube Short: posted 30 December 2026 with Buffer (first test).
+YouTube Short: https://www.youtube.com/watch?v=28weHdv4KNE (30 December 2026, first Buffer test)
