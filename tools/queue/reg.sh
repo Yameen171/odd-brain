@@ -1,0 +1,1 @@
+cd /home/user/odd-brain; for n in "$@"; do grep -q "\"./$n\"" src/Root.tsx || { sed -i "0,/^import /s//import {${n}Composition} from \".\/$n\";\nimport /" src/Root.tsx; sed -i "s|<IfComposition />|<IfComposition /><${n}Composition />|" src/Root.tsx; }; done; npx tsc --noEmit

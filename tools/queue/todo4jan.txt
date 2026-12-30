@@ -1,0 +1,15 @@
+Snooze 091-snooze
+Baker 092-baker
+Jumble 093-jumble
+Push 094-push
+Cube 095-cube
+Dejavu 096-dejavu
+Pick 097-pick
+Linda 098-linda
+Voice 099-voice
+Ask 100-ask
+Ox 101-ox
+Dance 102-dance
+Selfie 103-flip
+Box 104-box
+Lift 105-lift

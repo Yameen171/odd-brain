@@ -1,0 +1,15 @@
+Doors 076-doors
+Wallet 077-wallet
+Stamps 078-stamps
+Crash 079-crash
+Twin 080-birthday
+Heavy 081-heavy
+Rhyme 082-rhyme
+Deal 083-deal
+Song 084-song
+Pull 085-pull
+Fold 086-fold
+Away 087-away
+Because 088-because
+Arrows 089-arrows
+Sunday 090-sunday
