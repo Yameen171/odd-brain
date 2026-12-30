@@ -12,7 +12,7 @@ Format: hook line | what it is | main visual idea
 - Sat 2 Jan: London Bridge moves to Arizona
 - Sun 3 Jan: the night the Leaning Tower of Pisa nearly fell
 - Mon 4 Jan: the Boston molasses flood
-- Tue 5 Jan: the Winchester Mystery House, legend against record
+- Tue 5 Jan: the Winchester Mystery House, legend against record (written, voiced, drawn; waiting to render)
 
 ## Running order: 29 December
 Make these in this order, whatever the series rule says. If one fails its checks, swap in another topic. LONG = 62 to 80 seconds. After these, choose from the lists below.
