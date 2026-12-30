@@ -1,0 +1,280 @@
+{
+ "total": 62.84500000000001,
+ "lines": [
+  {
+   "text": "True or false? You only use ten percent of your brain.",
+   "start": 0.0862,
+   "dur": 3.2088,
+   "words": [
+    0.086,
+    0.421,
+    0.623,
+    1.361,
+    1.491,
+    1.819,
+    2.144,
+    2.396,
+    2.729,
+    2.807,
+    2.96
+   ]
+  },
+  {
+   "text": "It's false. You use all of it. It's even busy when you're asleep.",
+   "start": 3.8917,
+   "dur": 3.6283,
+   "words": [
+    3.892,
+    4.105,
+    4.759,
+    4.9,
+    5.199,
+    5.439,
+    5.553,
+    5.929,
+    6.091,
+    6.411,
+    6.78,
+    6.911,
+    7.054
+   ]
+  },
+  {
+   "text": "But it felt true, didn't it? Because you've heard it before. And that's the trick.",
+   "start": 7.972,
+   "dur": 3.918,
+   "words": [
+    7.972,
+    8.097,
+    8.221,
+    8.515,
+    8.878,
+    9.162,
+    9.496,
+    9.771,
+    9.976,
+    10.186,
+    10.291,
+    11.058,
+    11.176,
+    11.444,
+    11.582
+   ]
+  },
+  {
+   "text": "In nineteen seventy seven, researchers gave people a list. True, or false? Then they brought them back, and slipped in some of the same ones.",
+   "start": 12.435,
+   "dur": 8.07,
+   "words": [
+    12.435,
+    12.557,
+    12.975,
+    13.377,
+    13.924,
+    14.575,
+    14.837,
+    15.169,
+    15.268,
+    15.994,
+    16.568,
+    16.82,
+    17.63,
+    17.82,
+    17.967,
+    18.236,
+    18.435,
+    18.798,
+    18.978,
+    19.321,
+    19.477,
+    19.632,
+    19.708,
+    19.869,
+    20.2
+   ]
+  },
+  {
+   "text": "And the ones that they'd seen before felt more true. Even the ones that were wrong.",
+   "start": 21.0,
+   "dur": 4.26,
+   "words": [
+    21.0,
+    21.105,
+    21.206,
+    21.542,
+    21.716,
+    22.026,
+    22.378,
+    22.769,
+    23.043,
+    23.322,
+    23.984,
+    24.281,
+    24.39,
+    24.714,
+    24.843,
+    25.011
+   ]
+  },
+  {
+   "text": "It can even work when you know the answer. Because the second time, it's easier to read. And easy feels right.",
+   "start": 25.8043,
+   "dur": 6.0557,
+   "words": [
+    25.804,
+    25.921,
+    26.065,
+    26.398,
+    26.664,
+    26.799,
+    26.925,
+    27.136,
+    27.311,
+    28.042,
+    28.345,
+    28.489,
+    28.834,
+    29.237,
+    29.457,
+    29.855,
+    30.001,
+    30.729,
+    30.92,
+    31.307,
+    31.699
+   ]
+  },
+  {
+   "text": "Goldfish forget everything in three seconds. Wrong. Bulls hate red. Wrong. Napoleon was tiny. Wrong. He was about average.",
+   "start": 32.3849,
+   "dur": 7.9101,
+   "words": [
+    32.385,
+    32.932,
+    33.267,
+    33.736,
+    33.9,
+    34.191,
+    35.008,
+    35.556,
+    35.909,
+    36.205,
+    36.877,
+    37.326,
+    37.971,
+    38.166,
+    38.762,
+    39.204,
+    39.31,
+    39.435,
+    39.749
+   ]
+  },
+  {
+   "text": "Sorry, goldfish.",
+   "start": 40.8014,
+   "dur": 1.0436,
+   "words": [
+    40.801,
+    41.2
+   ]
+  },
+  {
+   "text": "You didn't check. You just heard it again.",
+   "start": 42.337,
+   "dur": 2.068,
+   "words": [
+    42.337,
+    42.461,
+    42.735,
+    43.37,
+    43.479,
+    43.74,
+    43.956,
+    44.054
+   ]
+  },
+  {
+   "text": "That's how adverts work. And rumours. And your uncle.",
+   "start": 44.941,
+   "dur": 2.864,
+   "words": [
+    44.941,
+    45.162,
+    45.413,
+    45.945,
+    46.362,
+    46.523,
+    47.126,
+    47.243,
+    47.452
+   ]
+  },
+  {
+   "text": "But there's a fix. The very first time that you hear something, stop, and ask, is that true? That one little question seems to take the magic away.",
+   "start": 48.3208,
+   "dur": 8.6092,
+   "words": [
+    48.321,
+    48.47,
+    48.679,
+    48.84,
+    49.566,
+    49.675,
+    50.001,
+    50.274,
+    50.592,
+    50.723,
+    50.869,
+    51.145,
+    51.781,
+    52.255,
+    52.441,
+    53.125,
+    53.258,
+    53.528,
+    54.194,
+    54.374,
+    54.589,
+    54.814,
+    55.311,
+    55.627,
+    55.749,
+    56.02,
+    56.146,
+    56.598
+   ]
+  },
+  {
+   "text": "So let's try you one more time. You only use ten percent of your brain.",
+   "start": 57.5063,
+   "dur": 4.0687,
+   "words": [
+    57.506,
+    57.666,
+    57.914,
+    58.217,
+    58.356,
+    58.562,
+    58.816,
+    59.495,
+    59.632,
+    60.013,
+    60.377,
+    60.641,
+    61.0,
+    61.085,
+    61.251
+   ]
+  },
+  {
+   "text": "Still false.",
+   "start": 62.1033,
+   "dur": 0.7318,
+   "words": [
+    62.103,
+    62.408
+   ]
+  }
+ ]
+}
