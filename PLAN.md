@@ -157,11 +157,11 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 - [x] You have a hole in your vision right now | blind spot | viewer test with a dot that vanishes
 - [x] You can miss a gorilla | inattentional blindness | huge odd thing strolls behind the action
 - [ ] The whole room changed and you didn't notice | change blindness | background swaps, then a reveal
-- [ ] Why you see faces in plug sockets | pareidolia | house, car and socket all pull faces
+- [x] Why you see faces in plug sockets | pareidolia | house, car and socket all pull faces
 - [ ] The first tick of a clock lasts too long | stopped-clock illusion | second hand freezes and sweats
 - [ ] These two greys are the same | brightness contrast | strip slides across to prove it
 - [ ] The moon isn't bigger, your brain is guessing | moon illusion | moon shrinks beside a ruler
-- [ ] Stare here, then look away | afterimages | viewer test with colour flip
+- [x] Stare here, then look away | afterimages | viewer test with colour flip
 - [ ] What you see changes what you hear | McGurk effect | two mouths, one sound
 - [ ] A still picture that moves | motion illusions | pattern drifts as he stares, dizzy
 
@@ -205,7 +205,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 - [ ] Years go faster as you age | time perception (M) | birthday cakes on a speeding belt
 - [x] A new route home feels longer | return trip effect | road stretches, then snaps back
 - [ ] A watched kettle takes ages | attention and time | kettle naps
-- [ ] Slow motion in a scare happens afterwards | memory density | falling clip expands in the edit
+- [x] Slow motion in a scare happens afterwards | memory density | falling clip expands in the edit
 - [ ] Future you is a stranger | future self (M) | pushes chores at an older him
 - [ ] Holidays end and feel short | holiday paradox | fast week, thick album
 - [ ] You live a moment in the past | processing delay | his reflection lags
@@ -232,10 +232,10 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 - [ ] You just learned a word; now it's everywhere | frequency illusion | word peeks from corners
 - [ ] It rhymes, so it feels true | rhyme as reason | two signs, one dances
 - [ ] You read it even when you try not to | automatic reading | sign shouts at him
-- [ ] £9.99 is not £9 | left-digit effect | first digit hogs the stage
+- [x] £9.99 is not £9 | left-digit effect | first digit hogs the stage
 - [ ] Heard often enough, it feels true | illusory truth | parrot becomes a professor
 - [ ] Your brain skips the the mistake | proofreading blindness | viewer test
-- [ ] Your name cuts through any noise | cocktail party effect | name flies through a crowd
+- [x] Your name cuts through any noise | cocktail party effect | name flies through a crowd
 
 ## 9. Focus and habits
 - [ ] You aren't multitasking | task switching | juggler swaps hats
@@ -250,7 +250,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 - [ ] Just start for five minutes | task starting (M) | boulder that rolls once nudged
 
 ## 10. Confidence tricks
-- [ ] You don't know how a zip works | illusion of explanatory depth | tries to draw a bike
+- [x] You don't know how a zip works | illusion of explanatory depth | tries to draw a bike
 - [ ] Knowing it makes you bad at explaining it | curse of knowledge | taps a tune nobody hears
 - [ ] Most people think they're better than average | better-than-average effect | crowded top step
 - [ ] The least skilled can feel most sure | Dunning-Kruger (M) | tiny hill, huge flag

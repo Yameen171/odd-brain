@@ -9,3 +9,5 @@ Sources:
 - https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/
 
 Sound: soft effects made in code, under the voice. Fixed in the last check: price tags no longer touch the edges.
+
+TikTok: https://www.tiktok.com/@a4xdxc/video/7725086332049034529

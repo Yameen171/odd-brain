@@ -17,3 +17,9 @@ id,topic,posted_utc,seconds,hook_type,viewer_does,ending,style
 016,stroop,2026-12-30T07:19,33,viewer test,says ink colours aloud,a word made of shapes nobody can read,clean
 017,jolt,2026-12-30T10:13,68,feeling you know,recognises it,your brain checks you every night,cinematic
 018,anchor,2026-12-30T10:58,68,test,guess a number,question,character
+019,ghost,2026-12-30T11:44,67,viewer test,stares at a dot,try it again with a new picture,clean
+020,slowmo,2026-12-30T12:34,68,real experiment,imagines the fall,question,cinematic
+021,penny,2026-12-30T13:20,32,pick one,picks the cheaper one,joke,character
+022,faces,2026-12-30T14:05,68,pick one,picks the angry one,look around your house,clean
+023,name,2026-12-30T14:56,38,feeling you know,recognises it,joke,cinematic
+024,bike,2026-12-30T15:42,67,test,draws a bike,question,character

@@ -10,3 +10,5 @@ Sources:
 - https://www.scientificamerican.com/article/the-neuroscience-of-yoricks-ghost-a/
 - https://www.livescience.com/32450-why-do-doctors-wear-green-or-blue-scrubs-.html
 - https://www.mentalfloss.com/article/25981/why-are-scrubs-usually-blue-or-green
+
+TikTok: https://www.tiktok.com/@a4xdxc/video/7725061751900818721
