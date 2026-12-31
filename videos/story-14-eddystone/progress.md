@@ -1,6 +1,6 @@
 # Story 14: Henry Winstanley and the Eddystone (for 12 January)
 Title: He Wished for the Worst Storm Ever
-30 December, 23:55: facts checked, script written. Next: voices, `src/eddy/` scenes, thumbnail, post.md.
+30 December, 23:55: facts checked, script written. 31 December, 00:30: voices, all 17 chapters, thumbnail and post.md done; next is the render.
 
 Say these with care:
 - That two of the wrecked ships were his: no paperwork (Trinity House page and Guinness against each other), said so in the script.
