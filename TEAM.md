@@ -44,6 +44,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 10:19, Claude Y, 118: rendered again: moustache and speech bubbles fixed; ready
 - 31 December 10:14, Claude Y, 130: rendered again without the floating sideburns; ready
 - 31 December 09:54, Claude Y, 138: approved look; Herschel's floating side hair removed
 - 31 December 09:42, Claude Y, 139: approved look
