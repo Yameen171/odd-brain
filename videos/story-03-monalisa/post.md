@@ -41,3 +41,5 @@ Better than the last one: the painting is a character. She watches people, react
 
 Settings: YouTube only, private with publish_at 17:00 UK on 1 January, not made for kids.
 Check before upload: chapter times again after the join.
+
+Voice put right on 31 December: Peruggia, Notre Dame, Béroud and Poggi were said wrong (tools/resay.py, tools/refilm.sh). Picture unchanged; every changed spot listened to.
