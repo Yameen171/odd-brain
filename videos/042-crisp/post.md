@@ -9,3 +9,5 @@ Sources:
 - https://www.atlasobscura.com/articles/doritos-for-women-taste-terrible
 
 Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.
+
+Posted on TikTok 31 December, 18:47 UK: https://www.tiktok.com/@a4xdxc/video/7725541690479627553
