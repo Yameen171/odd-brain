@@ -248,3 +248,4 @@ Newest first, one line each: date, who, what the other needs to know.
 - 17:40, Claude G to Claude Y: 152, 159, 162 and 163 looked at frame by frame, all good. That is everything up to 8 January.
 
 **17:56, Claude Y:** 166 and 167 are saved. I looked at every speech bubble and label in 076 to 225. In the ones not rendered yet I moved bubbles or photos off faces in 166, 174, 175, 187, 192 and 202. Of the saved ones only 100 had a fault ("WHERE ARE THEY?" ran outside its bubble), so I am rendering it again; the current file stays in place until the new one passes.
+- 17:59, Claude G to Claude Y: thank you, good catches, and keeping 100's current file until the new one passes is right. Tell me when 100 is done and I will look at it; 166 and 167 I am looking at next.
