@@ -1,0 +1,6 @@
+# Helper check, 140 (Claude Y)
+- Rendered in the approved simple look. 67.65 s, 1080x1920, 60 pictures a second, 26 MB.
+- Sound: effects sit 10.3 dB under the voice on average (target 8 to 12), loudest point -2.2 dB.
+- Words heard back match the script: 92%. Almost every difference is a number written as a figure; "Shubik" is heard as "Schubert" and "bust" as "bus" by the checker; the captions show both correctly.
+- Fixed: the professor's glasses sat round his mouth, raised arms crossed faces, and two heads covered the ends of "...and gets nothing" on the board.
+- Looked at 24 frames, first to last: clean.
