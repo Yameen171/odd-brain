@@ -2,10 +2,12 @@
 import {useEffect, useState} from "react";
 import {Easing, continueRender, delayRender, interpolate, spring, staticFile} from "remotion";
 
+import {Features, Fist, Folk, LookDefs, Sh, Sleeve} from "./look";
+
 export const FPS = 60;
 export const INK = "#1d1b3a", CREAM = "#fff3dc", CORAL = "#ff6b4a", YELLOW = "#ffc93c", TEAL = "#5cc2b5", PURPLE = "#8d7bea", NIGHT = "#2b2757", PINK = "#ff9eb5";
 export const FLOOR = 1330;
-export const LINE = 8; // ink outline on every character and prop, as in the profile picture
+export const LINE = 5; // ink outline on every character and prop, as in the profile picture
 export const TAU = Math.PI * 2;
 export const clamp = {extrapolateLeft: "clamp", extrapolateRight: "clamp"} as const;
 export const ease = {...clamp, easing: Easing.inOut(Easing.cubic)};
@@ -73,7 +75,7 @@ export const ik = (a: P, b: P, l1: number, l2: number, bend: 1 | -1): P => {
   return [a[0] + Math.cos(ang) * l1, a[1] + Math.sin(ang) * l1];
 };
 export const Limb: React.FC<{pts: P[]; c: string; w: number; o?: number}> = ({pts, c, w, o = 0}) => { const p = pts.map((q) => q.join(",")).join(" "); return (
-  <g fill="none" strokeLinecap="round" strokeLinejoin="round">{o > 0 && <polyline points={p} stroke={INK} strokeWidth={w + o * 2} />}<polyline points={p} stroke={c} strokeWidth={w} /></g>
+  <g fill="none" strokeLinecap="round" strokeLinejoin="round">{o > 0 && <polyline points={p} stroke={INK} strokeWidth={w + Math.min(o, 5) * 2} />}<polyline points={p} stroke={c} strokeWidth={w} />{w > 15 && <g><polyline points={p} stroke="#12061f" strokeWidth={w * 0.4} opacity={0.22} transform={`translate(${w * 0.24} ${w * 0.16})`} /><polyline points={p} stroke="#ffe9c0" strokeWidth={w * 0.15} opacity={0.4} transform={`translate(${-w * 0.28} ${-w * 0.18})`} /></g>}</g>
 ); };
 export const Txt: React.FC<{x?: number; y?: number; size: number; fill?: string; children: React.ReactNode}> = ({x = 0, y = 0, size, fill = "white", children}) => (
   <text x={x} y={y} textAnchor="middle" fontSize={size} fontWeight={900} fill={fill} stroke="none" fontFamily="Poppins">{children}</text>
@@ -81,28 +83,8 @@ export const Txt: React.FC<{x?: number; y?: number; size: number; fill?: string;
 
 // smile -1..1, open 0..1 (mouth), brow -1 (angry/flat) .. 1 (raised), laugh 0..1 (eyes squeeze shut), wide 0..1
 export type Mood = {smile?: number; open?: number; brow?: number; laugh?: number; wide?: number; lids?: number};
-export const Face: React.FC<{t: number; look?: P; mood?: Mood; blinkSeed?: number}> = ({t, look = [0, 0], mood = {}, blinkSeed = 0}) => {
-  const {smile = 0.5, open = 0, brow = 0, laugh = 0, wide = 0, lids = 0} = mood;
-  const b = (t + 0.6 + blinkSeed) % 2.9;
-  const shut = b < 0.11 || (b > 1.7 && b < 1.8 && blinkSeed > 1) ? 0.12 : 1;
-  return (
-    <g transform={`translate(${look[0]} ${look[1]})`}>
-      {[-17, 17].map((ex) => laugh > 0.5
-        ? <path key={ex} d={`M${ex - 14} 6Q${ex} ${-16 * laugh} ${ex + 14} 6`} stroke={INK} strokeWidth={8} fill="none" strokeLinecap="round" />
-        : <g key={ex} transform={`translate(${ex} 0) scale(${1 + wide * 0.45} ${(1 + wide * 0.45) * shut * (1 - lids * 0.55)})`}><circle r={11} fill={INK} /><circle cx={4} cy={-4} r={3.8} fill="white" /><circle cx={-4} cy={5} r={1.9} fill="white" opacity={0.7} /></g>)}
-      <path d={`M-31 ${-26 - brow * 14}Q-17 ${-36 - brow * 20} -5 ${-28 - brow * 12}M7 ${-28 - brow * 12}Q17 ${-36 - brow * 20} 29 ${-26 - brow * 14}`} stroke={INK} strokeWidth={8} fill="none" strokeLinecap="round" />
-      {open > 0.06
-        ? <g><path d={`M${-20 - open * 6} 36Q0 ${36 - smile * 6} ${20 + open * 6} 36Q${20 + open * 4} ${40 + open * 42} 0 ${40 + open * 42}Q${-20 - open * 4} ${40 + open * 42} ${-20 - open * 6} 36Z`} fill={INK} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
-          <ellipse cx={0} cy={36 + open * 34} rx={12} ry={7 * open} fill={CORAL} /></g>
-        : <path d={`M-18 ${40 - smile * 5}Q0 ${40 + smile * 19} 18 ${40 - smile * 5}`} stroke={INK} strokeWidth={8} fill="none" strokeLinecap="round" />}
-    </g>
-  );
-};
+export const Face: React.FC<{t: number; look?: P; mood?: Mood; blinkSeed?: number}> = ({t, look = [0, 0], mood = {}, blinkSeed = 0}) => <Features t={t} look={look} mood={mood} seed={blinkSeed} E={17} />;
 
-// A hand with fingers and a thumb, turned the way the forearm points. cuff: sleeve colour
-const Hand: React.FC<{from: P; to: P; r: number; skin: string; cuff?: string}> = ({from, to, r, skin, cuff}) => { const a = Math.atan2(to[1] - from[1], to[0] - from[0]) * 57.3; return <g transform={`rotate(${a})`}>
-  {cuff && <rect x={-r - 13} y={-r - 1} width={15} height={r * 2 + 2} rx={6} fill={cuff} stroke={INK} strokeWidth={5} />}<path d={`M-2 ${-r + 4}Q6 ${-r - 15} 17 ${-r - 6}Q21 ${-r + 4} 8 ${-r + 13}Z`} fill={skin} stroke={INK} strokeWidth={LINE - 1} strokeLinejoin="round" />
-  <circle r={r} fill={skin} stroke={INK} strokeWidth={LINE} /><path d={`M${r * 0.35} -7H${r - 3}M${r * 0.4} 1H${r - 1}M${r * 0.35} 9H${r - 4}`} stroke={INK} strokeWidth={3.5} strokeLinecap="round" opacity={0.55} /><path d={`M${-r * 0.5} ${-r * 0.55}Q0 ${-r * 0.85} ${r * 0.4} ${-r * 0.6}`} stroke="white" strokeWidth={4} strokeLinecap="round" fill="none" opacity={0.35} /></g>; };
 // Tailored jacket front: lapels, buttons, pocket and a handkerchief
 const Jacket: React.FC<{lite: string; dark: string; hank: string; b: number}> = ({lite, dark, hank, b}) => <g transform={`translate(0 ${b})`}><path d="M27 -292Q34 -230 28 -160" stroke={INK} strokeWidth={4.5} fill="none" opacity={0.8} /><path d="M-8 -386L26 -290L10 -262L-22 -326L-10 -336Z" fill={lite} stroke={INK} strokeWidth={5} strokeLinejoin="round" /><path d="M50 -382L28 -290L40 -268L60 -326L52 -336Z" fill={dark} stroke={INK} strokeWidth={5} strokeLinejoin="round" /><circle cx={17} cy={-240} r={5.5} fill={hank} stroke={INK} strokeWidth={3} /><circle cx={18} cy={-206} r={5.5} fill={hank} stroke={INK} strokeWidth={3} /><path d="M-50 -216H-14L-16 -204H-50Z" fill={dark} stroke={INK} strokeWidth={4} strokeLinejoin="round" /><path d="M-44 -300l7 -15l6 10l8 -12l3 17Z" fill={hank} stroke={INK} strokeWidth={3.5} strokeLinejoin="round" /></g>;
 
@@ -112,31 +94,35 @@ export const Guy: React.FC<GuyProps> = ({t, x, y = FLOOR, s = 1, flip = false, h
   const breathe = Math.sin(t * 2.6) * 2;
   const h: P = [hip[0], hip[1] + breathe * 0.6];
   const sh: P = [0, -345 + breathe], elN = ik(sh, handN, 70, 70, bendN), elF = ik(sh, handF, 70, 70, bendF), sw = -hair * 1.1 + Math.sin(t * 2.1) * 2;
+  const own = suit.body === CORAL, gown = tails >= 125, gb = Math.min(tails - 158, 8), gw = 66 + gb * 0.12 + Math.max(0, Math.abs(footN[0] - footF[0]) / 2 - 24) * 0.8, hc = hairc === INK ? "#2a2038" : hairc, hi = hairc === INK ? "#ffd9a0" : "#ffffff", torso = `M-58 -160C-66 -230 -68 -290 -60 ${-338 + breathe}C-54 ${-376 + breathe} -28 ${-393 + breathe} 0 ${-393 + breathe}C32 ${-393 + breathe} 54 ${-376 + breathe} 60 ${-338 + breathe}C68 -290 64 -230 57 -158C30 -150 -30 -150 -58 -160Z`;
   return (
-    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
-      {shadow && <ellipse cx={0} cy={2} rx={104} ry={15} fill={INK} opacity={0.22} />}
-      {([[footF, legs[0], shoeF], [footN, legs[1], shoeN]] as [P, string, string][]).map(([ft, c, shoe], i) => (
-        <g key={i}><Limb pts={[h, ik(h, ft, 92, 96, -1), ft]} c={c} w={42} o={LINE} /><path d={`M${[h, ik(h, ft, 92, 96, -1), ft].map((p) => `${p[0] + 7} ${p[1]}`).join("L")}`} stroke={i ? legs[2] : legs[0] === "#34305f" ? "#4a4680" : legs[2]} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" fill="none" opacity={0.75} /><g transform={`translate(${ft[0]} ${ft[1] + 6})`}><path d="M-20 -14H14Q42 -10 42 14H-20Z" fill={shoe} stroke={INK} strokeWidth={LINE} strokeLinejoin="round" /><path d="M-18 11H40" stroke={INK} strokeWidth={5} opacity={0.5} /><path d="M2 -11l7 9M11 -10l7 9" stroke={INK} strokeWidth={3.5} strokeLinecap="round" opacity={0.7} /><path d="M20 -6Q32 -3 35 4" stroke="white" strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.7} /></g></g>
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}><LookDefs />
+      {shadow && <ellipse cx={0} cy={2} rx={112} ry={17} fill="url(#lkS)" />}
+      {([[footF, legs[0], !own && shoeF === CREAM ? "#4f3229" : shoeF], [footN, legs[1] === INK ? "#26233f" : legs[1], !own && shoeN === CREAM ? "#4f3229" : shoeN]] as [P, string, string][]).map(([ft, c, shoe], i) => (
+        <g key={i}><Sleeve a={h} e={ik(h, ft, 92, 96, -1)} h={ft} c={c} w={42} /><g transform={`translate(${ft[0]} ${ft[1] + 6})`}><Sh c={shoe} d="M-22 14V-12Q-4 -18 14 -14Q44 -10 44 14Z" w={3.4} /><path d="M-21 11H43" stroke="#c96a4a" strokeWidth={5} opacity={0.75} /><path d="M2 -12l7 9M11 -11l7 9" stroke={INK} strokeWidth={2.8} strokeLinecap="round" opacity={0.7} /></g></g>
       ))}
       <g transform={`translate(${hip[0]} ${hip[1] + 205}) rotate(${lean} 0 -190)`}>
-        {tails > 0 && <path d={`M-58 -232Q${-72 + sw * 0.4} -180 ${-66 + sw} ${-154 + tails}Q${-20 + sw} ${-144 + tails} ${2 + sw * 0.8} ${-152 + tails}L20 -190Z`} fill={suit.dark} stroke={INK} strokeWidth={LINE} strokeLinejoin="round" />}
-        <Limb pts={[sh, elF, handF]} c={suit.far} w={36} o={LINE} />
-        <g transform={`translate(${handF[0]} ${handF[1]})`}>{heldF}<Hand from={elF} to={handF} r={20} skin="#e0a577" cuff={jacket} /></g>
-        <rect x={-62} y={-392 + breathe} width={124} height={238 - breathe} rx={58} fill={suit.body} stroke={INK} strokeWidth={LINE * 2} paintOrder="stroke" />
-        <path d={`M-62 -330A58 58 0 0 1 -20 ${-388 + breathe}V-160Q-62 -170 -62 -215Z`} fill={suit.dark} />
-        <path d={`M38 ${-372 + breathe}Q50 -352 50 -318`} stroke={suit.lite} strokeWidth={11} fill="none" strokeLinecap="round" /><path d={`M-58 -196Q0 -176 60 -200V-190Q50 ${-156} 0 -156Q-50 -156 -58 -190Z`} fill={INK} opacity={0.14} /><path d="M-50 -262q12 10 26 8M-48 -186q14 6 30 0" stroke={INK} strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.3} />
+        {tails > 0 && !gown && <Sh c={suit.dark} d={`M-58 -232Q${-72 + sw * 0.4} -180 ${-66 + sw} ${-154 + tails}Q${-20 + sw} ${-144 + tails} ${2 + sw * 0.8} ${-152 + tails}L20 -190Z`} />}
+        <Sleeve a={sh} e={elF} h={handF} c={suit.far} w={36} />
+        <g transform={`translate(${handF[0]} ${handF[1]})`}>{heldF}</g><Fist p={handF} from={elF} r={20} skin="#e0a577" cuff={jacket ?? suit.far} />
+        {gown && <g><Sh c={suit.body} d={`M-54 -190C-62 -130 ${-gw - 6 + sw} -60 ${-gw + sw} ${gb - 6}Q${sw} ${gb + 12} ${gw + sw} ${gb - 6}C${gw + 6 + sw} -60 62 -130 54 -190Z`} /><path d={`M-28 -176Q-36 -90 ${-gw * 0.55 + sw} ${gb - 6}M2 -172Q2 -90 ${sw} ${gb - 2}M30 -176Q38 -90 ${gw * 0.55 + sw} ${gb - 6}`} stroke="#12061f" strokeWidth={3} opacity={0.32} fill="none" strokeLinecap="round" /><path d={`M${-gw + 2 + sw} ${gb - 18}Q${sw} ${gb} ${gw - 2 + sw} ${gb - 18}`} stroke={suit.lite} strokeWidth={5} opacity={0.7} fill="none" /></g>}
+        <Sh c={suit.body} d={torso} /><path d={torso} fill="url(#lkD)" /><path d="M-50 -262q12 10 26 8M-48 -186q14 6 30 0M52 -244q-10 10 -20 9" stroke="#12061f" strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.35} />
+        {own && !shirt && <g><path d="M-58 -176C-30 -166 30 -166 58 -174" stroke={INK} strokeWidth={2.6} opacity={0.55} fill="none" /><path d="M-57 -167C-30 -157 30 -157 56 -165" stroke="#12061f" strokeWidth={14} strokeDasharray="3 5" opacity={0.18} fill="none" />{[-316, -282, -248, -214].map((q, r) => <path key={q} d={[-34, -8, 18, 42].map((a) => `M${a + (r % 2) * 12 - 6} ${q}l6 7l6 -7`).join("")} stroke="#12061f" strokeWidth={2.6} opacity={0.18} fill="none" strokeLinecap="round" />)}</g>}
         {jacket && <Jacket lite={suit.lite} dark={suit.dark} hank={jacket} b={breathe * 0.6} />}{shirt}
-        <path d="M-22 -414V-380Q0 -364 22 -380V-414Z" fill="#d1935f" stroke={INK} strokeWidth={LINE} strokeLinejoin="round" />
+        <Sh c="#e0a06c" g="lkD" d="M-20 -414V-382Q0 -364 24 -382V-414Z" w={3} />{own && <g fill="none" strokeLinecap="round"><path d={`M-24 ${-385 + breathe}Q2 ${-364 + breathe} 28 ${-385 + breathe}`} stroke={INK} strokeWidth={18} /><path d={`M-24 ${-386 + breathe}Q2 ${-365 + breathe} 28 ${-386 + breathe}`} stroke={suit.lite} strokeWidth={11} /><path d={`M-24 ${-386 + breathe}Q2 ${-365 + breathe} 28 ${-386 + breathe}`} stroke="#12061f" strokeWidth={11} strokeDasharray="3 5" opacity={0.2} strokeLinecap="butt" /></g>}
         <g transform={`translate(0 ${breathe}) rotate(${tilt - lean * 0.5} 0 -400)`}>
-          <circle cx={0} cy={-475} r={88} fill="#f3b98b" stroke={INK} strokeWidth={LINE * 2} paintOrder="stroke" />
-          <path d="M-86 -488A88 88 0 0 0 34 -394A104 104 0 0 1 -86 -488Z" fill="#dd9f70" /><circle cx={-22 + look[0] * 0.4} cy={-462} r={18} fill="#eaae7f" stroke={INK} strokeWidth={6} /><path d={`M${-29 + look[0] * 0.4} -455Q${-30 + look[0] * 0.4} -472 ${-16 + look[0] * 0.4} -470Q${-10 + look[0] * 0.4} -462 ${-20 + look[0] * 0.4} -456`} stroke="#b9764a" strokeWidth={4} fill="none" strokeLinecap="round" /><path d="M40 -550A88 88 0 0 1 84 -470" stroke="#ffe0bd" strokeWidth={8} fill="none" strokeLinecap="round" opacity={0.75} /><path d={`M${64 + look[0] * 0.9} ${-462 + look[1]}q11 8 1 15`} stroke="#b9764a" strokeWidth={5} fill="none" strokeLinecap="round" /><circle cx={8 + look[0] * 0.7} cy={-434} r={13} fill="#ff8a6e" opacity={0.45} />
-          <g transform="translate(50 -470)"><Face t={t} look={look} mood={mood} /></g>
-          <path d="M-90 -470A90 90 0 0 1 80 -518Q20 -502 -20 -522Q-40 -470 -90 -470Z" fill={hairc} stroke={INK} strokeWidth={LINE} strokeLinejoin="round" /><path d="M-52 -530Q-24 -556 14 -552" stroke={hairc === INK ? "#4d4a86" : "#ffffff66"} strokeWidth={11} fill="none" strokeLinecap="round" /><path d="M-80 -496Q-66 -530 -40 -544M-70 -482Q-54 -496 -42 -516" stroke={hairc === INK ? "#4d4a86" : "#ffffff66"} strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.8} />
-          <path d="M-14 -556Q-34 -604 6 -612Q-6 -590 20 -558Z" fill={hairc} stroke={INK} strokeWidth={hairc === INK ? 0 : 6} strokeLinejoin="round" transform={`rotate(${hair - lean * 1.5} 0 -556)`} />
+          <Sh c="#f0b88c" g="lkF" d="M-86 -484C-88 -540 -50 -563 0 -563C54 -563 88 -536 88 -486C89 -452 84 -424 62 -404C46 -390 26 -386 6 -387C-22 -388 -48 -396 -64 -418C-80 -438 -86 -460 -86 -484Z" w={4} />
+          <ellipse cx={34} cy={-512} rx={52} ry={17} fill="url(#lkS)" opacity={0.55} /><path d="M80 -500C84 -470 80 -440 64 -418" stroke="#ffe9c0" strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.5} />
+          <g transform={`translate(${look[0] * 0.4} 0)`}><Sh c="#e9ac7e" g="lkF" d="M-38 -470C-40 -486 -22 -490 -14 -480C-7 -470 -10 -454 -20 -446C-28 -441 -37 -450 -38 -470Z" w={3} /><path d="M-31 -466C-30 -479 -20 -480 -17 -473C-16 -465 -22 -460 -24 -455" stroke="#8a4a34" strokeWidth={3} fill="none" strokeLinecap="round" /></g>
+          <circle cx={10 + look[0] * 0.7} cy={-436} r={21} fill="url(#lkC)" /><circle cx={76 + look[0] * 0.4} cy={-436} r={13} fill="url(#lkC)" />
+          <g transform="translate(47 -468)"><Features t={t} look={look} mood={mood} E={21} brows={hc} /></g>
+          <path d={`M${50 + look[0]} ${-462 + look[1]}q15 12 3 17q-7 2 -10 -3`} fill="#4a1038" fillOpacity={0.14} stroke={INK} strokeWidth={3.4} strokeOpacity={0.7} strokeLinecap="round" strokeLinejoin="round" />
+          {!hat && <g transform={`rotate(${hair - lean * 1.5} 0 -556)`}><Sh c={hc} g="lkH" d="M-16 -552Q-36 -606 8 -614Q-4 -592 24 -554Z" w={3.4} /></g>}
+          <Sh c={hc} g="lkH" d="M-92 -462C-100 -540 -58 -582 0 -580C52 -580 84 -556 86 -512C62 -500 18 -500 -14 -520C-26 -506 -34 -494 -44 -488C-50 -474 -54 -466 -60 -456C-68 -446 -88 -448 -92 -462Z" w={4} /><path d="M-60 -546Q-30 -570 14 -566M-72 -528Q-44 -556 -4 -556M-80 -504Q-66 -532 -40 -544M-74 -482Q-62 -506 -42 -522M10 -548Q44 -540 72 -524M-4 -536Q30 -522 60 -516" stroke={hi} strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.32} />
           {hat && <g transform={`translate(-6 -545) rotate(${hair * 0.35})`}>{hat}</g>}
         </g>
-        <Limb pts={[sh, elN, handN]} c={suit.near} w={36} o={LINE} /><path d={`M${sh[0] - 9} ${sh[1] - 4}Q${(sh[0] + elN[0]) / 2 - 10} ${(sh[1] + elN[1]) / 2 - 6} ${elN[0] - 8} ${elN[1] - 8}`} stroke={suit.lite} strokeWidth={7} strokeLinecap="round" fill="none" opacity={0.7} /><path d={`M${elN[0] - 4} ${elN[1] - 15}q9 10 4 22`} stroke={INK} strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.35} />
-        <g transform={`translate(${handN[0]} ${handN[1]})`}>{held}<Hand from={elN} to={handN} r={21} skin="#f3b98b" cuff={jacket} /></g>
+        <Sleeve a={sh} e={elN} h={handN} c={suit.near} w={36} />
+        <g transform={`translate(${handN[0]} ${handN[1]})`}>{held}</g><Fist p={handN} from={elN} r={21} skin="#f3b98b" cuff={jacket ?? suit.near} />
       </g>
     </g>
   );
@@ -180,22 +166,8 @@ export const Cam: React.FC<{x?: number; y?: number; z?: number; r?: number; chil
 
 // A bystander facing the viewer. Origin is the floor between the feet, about 470 tall at s = 1.
 export const Person: React.FC<{t: number; x: number; y?: number; s?: number; c: string; skin?: string; hair?: string; bun?: boolean; look?: P; mood?: Mood; tilt?: number; seed?: number; phone?: number; hand?: P; prop?: React.ReactNode}> = ({t, x, y = FLOOR, s = 1, c, skin = "#e0a577", hair = INK, bun = false, look, mood, tilt = 0, seed = 0, phone = 0, hand, prop}) => {
-  const b = Math.sin(t * 2.4 + seed * 2) * 3, hd: P = hand ?? [58 - phone * 34, -170 - phone * 50];
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <ellipse cx={0} cy={2} rx={84} ry={12} fill={INK} opacity={0.22} />
-      <path d="M-26 -120V-8M26 -120V-8" stroke={INK} strokeWidth={36 + LINE * 2} strokeLinecap="round" /><path d="M-26 -120V-8M26 -120V-8" stroke="#34305f" strokeWidth={36} strokeLinecap="round" /><path d="M-54 6Q-54 -20 -26 -20H-8V6ZM54 6Q54 -20 26 -20H8V6Z" fill={INK} />
-      <path d={`M-66 -100V${-240 + b}Q-66 ${-302 + b} 0 ${-302 + b}Q66 ${-302 + b} 66 ${-240 + b}V-100Z`} fill={c} stroke={INK} strokeWidth={LINE} strokeLinejoin="round" /><path d={`M-61 -105V${-240 + b}Q-60 ${-280 + b} -30 ${-292 + b}Q-42 -200 -30 -105Z`} fill={INK} opacity={0.13} />
-      <Limb pts={[[-56, -240 + b], [-76, -190], [-62, -140]]} c={c} w={30} o={LINE - 1} /><circle cx={-62} cy={-138} r={17} fill={skin} stroke={INK} strokeWidth={LINE - 1} />
-      <g transform={`translate(0 ${b}) rotate(${tilt} 0 -300)`}>
-        {bun && <circle cx={0} cy={-462} r={34} fill={hair} stroke={INK} strokeWidth={LINE - 1} />}
-        <circle cx={0} cy={-372} r={74} fill={skin} stroke={INK} strokeWidth={LINE * 2 - 2} paintOrder="stroke" /><path d="M-73 -384A74 74 0 0 0 40 -310A86 86 0 0 1 -73 -384Z" fill={INK} opacity={0.12} /><path d="M-78 -372A78 78 0 0 1 78 -372Q40 -416 0 -412Q-46 -410 -78 -372Z" fill={hair} stroke={INK} strokeWidth={LINE - 1} strokeLinejoin="round" />
-        <g transform="translate(0 -362)"><Face t={t} look={look} mood={mood} blinkSeed={seed} /></g>
-      </g>
-      {phone > 0.02 && <g transform={`translate(${hd[0]} ${hd[1] - 34}) scale(${phone}) rotate(-8)`}><rect x={-30} y={-46} width={60} height={92} rx={10} fill={INK} /><circle cx={0} cy={-26} r={7} fill="#5b52a8" /></g>}
-      <Limb pts={[[56, -240 + b], ik([56, -240 + b], hd, 62, 62, -1), hd]} c={c} w={30} o={LINE - 1} /><g transform={`translate(${hd[0]} ${hd[1]})`}>{prop}<circle r={17} fill={skin} stroke={INK} strokeWidth={LINE - 1} /></g>
-    </g>
-  );
+  const hd: P = hand ?? [58 - phone * 34, -170 - phone * 50];
+  return <Folk {...{t, x, y, s, c, skin: skin === "#e0a577" ? "#e8b48a" : skin, hair, bun, look, mood, tilt, seed}} hand={hd} prop={phone > 0.02 ? <g>{prop}<g transform={`translate(0 -34) scale(${phone}) rotate(-8)`}><rect x={-30} y={-46} width={60} height={92} rx={10} fill={INK} /><rect x={-25} y={-40} width={50} height={78} rx={5} fill="#6f8fd8" /><circle cx={0} cy={-26} r={7} fill="#fff6e6" /></g></g> : prop} />;
 };
 
 // Sharp finishing touches. Light sits above the background and below the characters; Hit marks an impact; Dash trails fast movement.

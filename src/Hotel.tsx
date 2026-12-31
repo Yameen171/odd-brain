@@ -11,7 +11,7 @@ const Guard: React.FC<{t: number; x: number; y: number; s?: number; aim?: number
   const hand: P = [235, 60 + asleep * 120], a = aim + asleep * 60;
   return <g transform={`translate(${x} ${y}) scale(${s}) rotate(${asleep * -7})`}><g filter="url(#night)"><Brain t={asleep ? t * 0.5 : t} x={0} y={0} squash={asleep * 0.05} look={look} mood={asleep > 0.5 ? {lids: 1.6, smile: 0.7, brow: 0.3} : {smile: happy ? 1 : -0.2, brow: happy ? 0.9 : 0.1, lids: happy ? 0 : 0.25}} handL={[-215, 150]} handR={hand}
     heldR={<g transform={`rotate(${a})`}><rect x={-46} y={-19} width={100} height={38} rx={12} fill="#4b5078" stroke={INK} strokeWidth={8} /><path d="M54 -20L88 -36V36L54 20Z" fill={YELLOW} stroke={INK} strokeWidth={8} strokeLinejoin="round" /></g>} />
-    <g transform={`translate(${asleep * 46} ${-178 + asleep * 20}) rotate(${asleep * 16})`}><path d="M-150 10Q-176 -92 -60 -112Q0 -140 60 -112Q176 -92 150 10Z" fill="#2f4d8f" stroke={INK} strokeWidth={11} strokeLinejoin="round" /><path d="M-150 10Q0 -34 150 10V38Q0 -6 -150 38Z" fill={INK} /><path d="M-128 34Q0 -8 128 34Q90 84 0 78Q-90 84 -128 34Z" fill="#1c2a5c" stroke={INK} strokeWidth={9} /><path d="M0 -92L14 -66L43 -62L22 -42L27 -13L0 -27L-27 -13L-22 -42L-43 -62L-14 -66Z" fill={YELLOW} stroke={INK} strokeWidth={6} strokeLinejoin="round" /></g></g>
+    <g transform={`translate(${asleep * 46} ${-178 + asleep * 20}) rotate(${asleep * 16})`}><path d="M-150 10Q-176 -92 -60 -112Q0 -140 60 -112Q176 -92 150 10Z" fill="#2f4d8f" stroke={INK} strokeWidth={6.8} strokeLinejoin="round" /><path d="M-150 10Q0 -34 150 10V38Q0 -6 -150 38Z" fill={INK} /><path d="M-128 34Q0 -8 128 34Q90 84 0 78Q-90 84 -128 34Z" fill="#1c2a5c" stroke={INK} strokeWidth={5.6} /><path d="M0 -92L14 -66L43 -62L22 -42L27 -13L0 -27L-27 -13L-22 -42L-43 -62L-14 -66Z" fill={YELLOW} stroke={INK} strokeWidth={6} strokeLinejoin="round" /></g></g>
     {asleep < 0.5 && <g transform={`translate(${hand[0]} ${hand[1]}) rotate(${a})`} style={{mixBlendMode: "screen"}}><path d="M88 -34L1500 -330V330L88 34Z" fill="url(#torch)" /></g>}</g>;
 };
 
@@ -26,13 +26,13 @@ const Giant: React.FC<{t: number}> = ({t}) => {
       <clipPath id="hl"><rect x={-600} y={-600} width={1140} height={2600} /></clipPath><clipPath id="hr"><rect x={540} y={-600} width={1200} height={2600} /></clipPath>
       <g clipPath="url(#hl)"><g filter="url(#sleep)"><Brain t={t * 0.4} x={540} y={by} s={1.95} mood={{lids: 1.6, smile: 0.3, brow: 0.2}} handL={[-190, 130]} /></g></g>
       <g clipPath="url(#hr)"><g transform={awake ? `translate(${wobble(t, up, 9, 40)} 0)` : undefined}><Brain t={t} x={540} y={by} s={1.95} look={split > 0.3 ? lx : [0, 0]} mood={split > 0.3 ? {wide: 0.35 + awake * 0.55, brow: 0.5 + awake * 0.5, smile: awake ? -0.4 : 0, open: awake * 0.35} : {lids: 1.6, smile: 0.3, brow: 0.2}} handR={[190, 130]} /></g></g>
-      {split > 0 && <path d={`M540 ${by - 420}V${by - 420 + split * 750}`} stroke="#ffe9c4" strokeWidth={10} strokeLinecap="round" strokeDasharray="4 26" opacity={0.9} />}
+      {split > 0 && <path d={`M540 ${by - 420}V${by - 420 + split * 750}`} stroke="#ffe9c4" strokeWidth={6.2} strokeLinecap="round" strokeDasharray="4 26" opacity={0.9} />}
       {split > 0.6 && <Zzz t={t} x={300} y={by - 330} s={1.1} />}
-      {t > al && <g transform={`translate(770 ${by - 455}) scale(${pop(t, al, 10, 170)}) rotate(5)`}><rect x={-150} y={-56} width={300} height={104} rx={52} fill={YELLOW} stroke={INK} strokeWidth={10} /><Txt y={20} size={60} fill={INK}>ALERT</Txt></g>}</Deep>
+      {t > al && <g transform={`translate(770 ${by - 455}) scale(${pop(t, al, 10, 170)}) rotate(5)`}><rect x={-150} y={-56} width={300} height={104} rx={52} fill={YELLOW} stroke={INK} strokeWidth={6.2} /><Txt y={20} size={60} fill={INK}>ALERT</Txt></g>}</Deep>
     {t > bp && [0, 1, 2, 3].map((i) => { const w = (t - bp - i * 0.16) / 0.9; return w > 0 && w < 1 ? <path key={i} d={`M${1090 - w * 330} ${560 - 60 - w * 130}Q${1020 - w * 380} 620 ${1090 - w * 330} ${740 + w * 130}`} stroke={TEAL} strokeWidth={18} fill="none" strokeLinecap="round" opacity={1 - w} /> : null; })}
     <Deep {...L} d={1.05}><Cloud seed="g" x={180 - t * 6} y={1190} s={1.5} body="#4d3a7c" mid="#8b5a96" lit="#ffc9a8" /><Cloud seed="h" x={960 - t * 6} y={1210} s={1.6} body="#4d3a7c" mid="#8b5a96" lit="#ffc9a8" /></Deep>
     <Deep {...L} d={1.5}><Cloud seed="k" x={500 + t * 10} y={1560} s={2.6} n={13} body="#1d1848" mid="#3b2d6d" lit="#a5669b" /><rect x={-600} y={1520} width={2300} height={1300} fill="#1d1848" /></Deep>
-    {t > bp && t < S[4] && <g transform={`translate(830 1010) scale(${pop(t, bp, 9, 200)}) rotate(-6)`}><path d="M-120 -52H120V52H-20L-70 92L-66 52H-120Z" fill="white" stroke={INK} strokeWidth={10} strokeLinejoin="round" /><Txt y={24} size={66} fill={CORAL}>BEEP</Txt></g>}</g>;
+    {t > bp && t < S[4] && <g transform={`translate(830 1010) scale(${pop(t, bp, 9, 200)}) rotate(-6)`}><path d="M-120 -52H120V52H-20L-70 92L-66 52H-120Z" fill="white" stroke={INK} strokeWidth={6.2} strokeLinejoin="round" /><Txt y={24} size={66} fill={CORAL}>BEEP</Txt></g>}</g>;
 };
 
 const Roof: React.FC<{t: number}> = ({t}) => {
@@ -40,10 +40,10 @@ const Roof: React.FC<{t: number}> = ({t}) => {
   const L = {z: interpolate(u, [0, 1], two ? [1.12, 1] : [1.9, 1]), x: interpolate(u, [0, 1], two ? [-60, 0] : [150, 0]), y: interpolate(u, [0, 1], two ? [0, 0] : [150, 0]), fy: 880}, fl = Math.sin(t * 31) > 0.93 ? 0.55 : 1;
   const aim = two ? 10 : -28 + Math.sin((t - S[4]) * 1.9) * 26;
   return <g><NightCity t={two ? t + 13 : t} L={L} my={two ? 300 : 430} />
-    <Deep {...L} d={0.95}><g><rect x={90} y={440} width={150} height={620} rx={26} fill="#1a1440" stroke="#0f0c2b" strokeWidth={12} /><g opacity={fl} style={{filter: "drop-shadow(0 0 22px #ff5f7d)"}}>{"HOTEL".split("").map((c, i) => <Txt key={i} x={165} y={548 + i * 112} size={96} fill="#ffb3bf">{c}</Txt>)}</g></g><path d="M130 1060V1200M200 1060V1200" stroke="#0f0c2b" strokeWidth={16} /></Deep>
+    <Deep {...L} d={0.95}><g><rect x={90} y={440} width={150} height={620} rx={26} fill="#1a1440" stroke="#0f0c2b" strokeWidth={7.4} /><g opacity={fl} style={{filter: "drop-shadow(0 0 22px #ff5f7d)"}}>{"HOTEL".split("").map((c, i) => <Txt key={i} x={165} y={548 + i * 112} size={96} fill="#ffb3bf">{c}</Txt>)}</g></g><path d="M130 1060V1200M200 1060V1200" stroke="#0f0c2b" strokeWidth={16} /></Deep>
     <Deep {...L} d={1}><rect x={-700} y={1150} width={2500} height={1700} fill="#1b1645" /><rect x={-700} y={1150} width={2500} height={56} fill="#33296b" /><rect x={-700} y={1150} width={2500} height={9} fill="#e29a94" />{Array.from({length: 9}, (_, i) => <rect key={i} x={-300 + i * 200} y={1260} width={150} height={9} rx={4} fill="#2b2259" />)}
       <ellipse cx={600} cy={1160} rx={300} ry={26} fill="#0c0a28" opacity={0.6} /><Guard t={t} x={600} y={1000} s={1.02} aim={aim} asleep={sleep} look={[aim > -28 ? 9 : 4, aim * 0.25]} />{sleep > 0.8 && <Zzz t={t} x={480} y={760} />}</Deep>
-    <g transform={`translate(540 ${interpolate(pop(t, a + (two ? 0.1 : 1.3), 15, 150), [0, 1], [-140, 270])})`}><rect x={-215} y={-64} width={430} height={118} rx={59} fill={two ? TEAL : YELLOW} stroke={INK} strokeWidth={10} /><Txt y={21} size={64} fill={INK}>{two ? "NIGHT 2" : "NIGHT 1"}</Txt></g>
+    <g transform={`translate(540 ${interpolate(pop(t, a + (two ? 0.1 : 1.3), 15, 150), [0, 1], [-140, 270])})`}><rect x={-215} y={-64} width={430} height={118} rx={59} fill={two ? TEAL : YELLOW} stroke={INK} strokeWidth={6.2} /><Txt y={21} size={64} fill={INK}>{two ? "NIGHT 2" : "NIGHT 1"}</Txt></g>
     <Deep {...L} d={1.7} blur={10}><path d="M-200 2300V1500H70L120 1440H230V2300Z" fill="#0b0925" /></Deep></g>;
 };
 

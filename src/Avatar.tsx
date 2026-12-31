@@ -21,7 +21,7 @@ const Avatar: React.FC<{v: number}> = ({v}) => {
             : <g><circle cx={82} cy={4} r={47} fill="white" stroke={INK} strokeWidth={15} /><circle cx={76} cy={0} r={21} fill={INK} /><circle cx={84} cy={-8} r={7} fill="white" /></g>}
           <path d={v === 1 ? "M36 -52Q80 -78 122 -48" : "M46 -74Q86 -104 130 -80"} stroke={INK} strokeWidth={18} fill="none" strokeLinecap="round" />
           {v === 2
-            ? <g><path d="M-52 92H62Q58 158 4 158Q-48 158 -52 92Z" fill={INK} stroke={INK} strokeWidth={12} strokeLinejoin="round" /><path d="M-30 142Q4 112 40 142Q24 158 4 158Q-16 158 -30 142Z" fill={CORAL} /><rect x={-12} y={90} width={34} height={22} rx={5} fill="white" /></g>
+            ? <g><path d="M-52 92H62Q58 158 4 158Q-48 158 -52 92Z" fill={INK} stroke={INK} strokeWidth={7.4} strokeLinejoin="round" /><path d="M-30 142Q4 112 40 142Q24 158 4 158Q-16 158 -30 142Z" fill={CORAL} /><rect x={-12} y={90} width={34} height={22} rx={5} fill="white" /></g>
             : <path d="M-46 98Q16 146 78 84M66 78L88 92" stroke={INK} strokeWidth={18} fill="none" strokeLinecap="round" />}
         </g>
       </svg>

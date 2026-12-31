@@ -30,7 +30,7 @@ const Tub: React.FC<TubProps> = ({t, x, y = TOP, s = 1, mood, look, squash = 0, 
 };
 
 const Price: React.FC<{x: number; at?: number; t: number; big?: number; hot?: number; children: string}> = ({x, at = -9, t, big = 1, hot = 0, children}) => (
-  <g transform={`translate(${x} 1112) scale(${pop(t, at, 10, 170) * big}) rotate(${(1 - pop(t, at, 8)) * -20})`}><rect x={-95} y={-54} width={190} height={108} rx={18} fill={hot ? YELLOW : CREAM} stroke={INK} strokeWidth={9} /><Txt y={23} size={58} fill={INK}>{children}</Txt></g>
+  <g transform={`translate(${x} 1112) scale(${pop(t, at, 10, 170) * big}) rotate(${(1 - pop(t, at, 8)) * -20})`}><rect x={-95} y={-54} width={190} height={108} rx={18} fill={hot ? YELLOW : CREAM} stroke={INK} strokeWidth={5.6} /><Txt y={23} size={58} fill={INK}>{children}</Txt></g>
 );
 
 const Cinema: React.FC<{t: number; dark?: number}> = ({t, dark = 0}) => (
@@ -88,11 +88,11 @@ const Shop: React.FC<{t: number}> = ({t}) => {
     <Price x={140} at={end ? -9 : small + 0.35} t={t}>£4</Price>
     {(end || t > seven) && <Price x={345} at={end ? -9 : seven} t={t}>£7</Price>}
     <Price x={590} at={end ? -9 : large + 0.35} t={t} big={1 + wobble(t, lot, 0.35, 16, 5) + glow * 0.12} hot={glow > 0.5 ? 1 : 0}>£7.50</Price>
-    {!end && t > only && <g transform={`translate(465 ${600 - ramp(t, wow, wow + 0.3) * 20}) scale(${pop(t, only + 0.15, 9, 170)}) rotate(-7)`}><rect x={-205} y={-68} width={410} height={128} rx={26} fill={GREEN} stroke={INK} strokeWidth={10} /><Txt y={26} size={64}>ONLY +50p</Txt></g>}
+    {!end && t > only && <g transform={`translate(465 ${600 - ramp(t, wow, wow + 0.3) * 20}) scale(${pop(t, only + 0.15, 9, 170)}) rotate(-7)`}><rect x={-205} y={-68} width={410} height={128} rx={26} fill={GREEN} stroke={INK} strokeWidth={6.2} /><Txt y={26} size={64}>ONLY +50p</Txt></g>}
     <Guy t={t} x={gx} flip s={1.18} handN={gh} handF={end || grab < 0.1 ? [-10, -214] : [120, -370]} lean={hide > 0.1 ? 8 : grab * 7} hair={wobble(t, only, 14)}
       look={end && t > still ? [0, 0] : chooseS > 0.3 ? [12, 8] : [13, 3 + (t < S[4] ? Math.sin(t * 5) * 5 : 0)]} tilt={t > lot && t < go ? -8 : 0}
       mood={end ? (t > still ? {smile: -0.2, brow: 1.1, wide: 0.2} : {smile: 0.4}) : grab > 0.3 ? {open: 0.6, smile: 1, brow: 1, wide: 0.7} : glow > 0.4 ? {smile: 0.7, brow: 1, wide: 0.6} : t > lot && t < go ? {smile: -0.9, brow: 0.9} : {smile: 0.2, brow: 0.3}} />
-    {hide > 0.02 && <g transform={`translate(${345 + (1 - hide) * 700} ${870 - (1 - hide) * 200})`}><Limb pts={[[528, 62], [270, 96], [0, 30]]} c="#ff8a6e" w={62} /><path d="M-128 -120Q-140 -160 -100 -156L86 -140Q124 -134 120 -90V90Q116 134 70 134H-80Q-126 130 -128 84Z" fill="#f3b98b" /><path d="M-124 -56H-20M-126 6H-20M-124 66H-20" stroke="#e0a577" strokeWidth={13} strokeLinecap="round" /></g>}
+    {hide > 0.02 && <g transform={`translate(${345 + (1 - hide) * 700} ${870 - (1 - hide) * 200})`}><Limb pts={[[528, 62], [270, 96], [0, 30]]} c="#ff8a6e" w={62} /><path d="M-128 -120Q-140 -160 -100 -156L86 -140Q124 -134 120 -90V90Q116 134 70 134H-80Q-126 130 -128 84Z" fill="#f3b98b" /><path d="M-124 -56H-20M-126 6H-20M-124 66H-20" stroke="#e0a577" strokeWidth={8.1} strokeLinecap="round" /></g>}
   </Cam>;
 };
 
@@ -102,7 +102,7 @@ const Same: React.FC<{t: number}> = ({t}) => {
     <g transform={`translate(${x} 0)`}><rect x={-235} y={330} width={470} height={900} rx={46} fill={bg} /><Txt y={440} size={74} fill={INK}>{title}</Txt>
       <ellipse cx={0} cy={1012} rx={180} ry={24} fill={INK} opacity={0.15} />
       <Tub t={t} x={0} s={1.55} y={1010} label="L" seed={1} mood={happy ? {smile: 1, brow: 0.6} : {smile: -0.6, brow: 0.5}} look={[happy ? -12 : 12, 0]} />
-      <g transform={`translate(0 1118) scale(${1 + wobble(t, pr, 0.3, 18, 6)})`}><rect x={-140} y={-62} width={280} height={118} rx={20} fill={YELLOW} stroke={INK} strokeWidth={9} /><Txt y={24} size={78} fill={INK}>£7.50</Txt></g></g>
+      <g transform={`translate(0 1118) scale(${1 + wobble(t, pr, 0.3, 18, 6)})`}><rect x={-140} y={-62} width={280} height={118} rx={20} fill={YELLOW} stroke={INK} strokeWidth={5.6} /><Txt y={24} size={78} fill={INK}>£7.50</Txt></g></g>
   );
   return <g><rect width={1080} height={1920} fill={PURPLE} />{Array.from({length: 14}, (_, i) => <circle key={i} cx={(i * 211) % 1080} cy={((i * 397 + t * 40) % 2000) - 40} r={26 + (i % 3) * 16} fill="#9d8df0" />)}
     <Cam z={1 + ramp(t, S[6], S[7]) * 0.05}>{card(285, "BEFORE", "#ffb9a8", false)}{card(795, "AFTER", "#fff0c2", true)}
@@ -115,7 +115,7 @@ const Stage: React.FC<{t: number}> = ({t}) => {
   return <Cam x={540} y={930} z={1.02 + ramp(t, S[7], S[8]) * 0.08}>
     <Cinema t={t} dark={0.55} /><path d="M-700 1130H1800V2300H-700Z" fill="#8a4b22" /><path d="M-700 1130H1800V1160H-700Z" fill="#c47a35" />
     <Spot x={330} y={1190} r={250} o={0.3 * (1 - fall * 0.7)} /><Spot x={760} y={1190} r={270} o={0.12 + pop(t, good, 14, 90) * 0.3} />
-    <g transform={`translate(330 560) scale(${pop(t, dec, 9, 160)}) rotate(-6)`}><rect x={-215} y={-80} width={430} height={150} rx={24} fill={YELLOW} stroke={INK} strokeWidth={11} /><Txt y={34} size={104} fill={INK}>DECOY</Txt></g>
+    <g transform={`translate(330 560) scale(${pop(t, dec, 9, 160)}) rotate(-6)`}><rect x={-215} y={-80} width={430} height={150} rx={24} fill={YELLOW} stroke={INK} strokeWidth={6.8} /><Txt y={34} size={104} fill={INK}>DECOY</Txt></g>
     <Tub t={t} x={330} y={1190} s={1.5} label="M" shades={1} tilt={-fall * 14 + wobble(t, lose + 0.25, 7)} squash={fall * 0.1} mood={{smile: fall > 0.5 ? 0.8 : 0.9, open: fall > 0.5 ? 0.35 : 0}} look={[8, 0]} armR={fall > 0.5 ? [100, -178] : [104, -70]} held={fall > 0.5 ? <g transform="translate(6 -58)"><rect x={-7} y={0} width={14} height={60} fill="#a34f2e" /><rect x={-66} y={-46} width={132} height={64} rx={12} fill="#cfd3e6" stroke={INK} strokeWidth={6} /><Txt y={2} size={40} fill={INK}>LAST</Txt></g> : null} />
     <Tub t={t} x={770} y={1190} s={1.75} label="L" seed={1.4} squash={wobble(t, good, 0.12)} mood={t > good ? {smile: 1, open: 0.6, brow: 1} : {smile: 0.3}} look={t > good ? [0, -4] : [-10, 0]} armL={t > good ? [-108, -172] : undefined} armR={t > good ? [100, -176] : undefined}
       held={t > good ? <g transform="translate(0 -40)"><path d="M-32 -60H32Q32 0 0 8Q-32 0 -32 -60Z" fill={YELLOW} stroke={INK} strokeWidth={6} /><rect x={-7} y={6} width={14} height={20} fill={YELLOW} /><rect x={-26} y={22} width={52} height={14} rx={5} fill={INK} /></g> : null} />
@@ -147,8 +147,8 @@ const Diamonds: React.FC<{t: number}> = ({t}) => {
       <Gem t={t} x={690} y={680} s={1.35} c="#7fd6ee" mood={t > dec ? {smile: 1, brow: 0.7, open: 0.4} : {smile: 0.5}} tilt={Math.sin(t * 3) * 3 + wobble(t, dec + 0.5, 8)} />
       <g transform={`translate(${interpolate(t, [dec - 0.1, dec + 0.35], [-460, 0], easeOut)} 0)`}><clipPath id="scr"><rect x={122} y={436} width={1400} height={452} /></clipPath><g clipPath={t < dec + 0.4 ? undefined : "url(#scr)"}><Gem t={t} x={350} y={700} s={1.05} c="#b9c2d6" mood={{smile: -0.6, lids: 0.5}} tilt={-6} /><g transform="translate(350 640)"><path d="M-46 -14H46V2Q42 20 24 20Q6 20 3 0H-3Q-6 20 -24 20Q-42 20 -46 2Z" fill={INK} /></g></g></g>
       {Array.from({length: 7}, (_, i) => { const h = (60 + i * 6) * (1 + g * (i / 6) * 0.9) * pop(t, S[9] + 0.3 + i * 0.07, 14, 120); return <rect key={i} x={150 + i * 114} y={1290 - h * 1.5} width={86} height={h * 1.5} rx={12} fill={i === 6 ? YELLOW : TEAL} />; })}
-      <path d="M130 1300H960" stroke={CREAM} strokeWidth={10} strokeLinecap="round" />
-      {t > pct && <g transform={`translate(420 1080) scale(${pop(t, pct + 0.2, 9, 160)}) rotate(-6)`}><rect x={-250} y={-92} width={500} height={170} rx={30} fill={GREEN} stroke={INK} strokeWidth={11} /><Txt y={36} size={116}>+14%</Txt></g>}
+      <path d="M130 1300H960" stroke={CREAM} strokeWidth={6.2} strokeLinecap="round" />
+      {t > pct && <g transform={`translate(420 1080) scale(${pop(t, pct + 0.2, 9, 160)}) rotate(-6)`}><rect x={-250} y={-92} width={500} height={170} rx={30} fill={GREEN} stroke={INK} strokeWidth={6.8} /><Txt y={36} size={116}>+14%</Txt></g>}
     </Cam></g>;
 };
 
@@ -157,7 +157,7 @@ const Ninety: React.FC<{t: number}> = ({t}) => {
   const shown = Math.floor(interpolate(t, [n0, n1], [0, 91], clamp)), wins = new Set([3, 11, 19, 26, 38, 44, 52, 60, 67, 75, 86]);
   const tw = pop(t, S[10] + 0.35, 9, 160) * (1 - ramp(t, n0 - 0.5, n0 - 0.2)), out = ramp(t, only, el);
   return <g><rect width={1080} height={1920} fill={NIGHT} />
-    {tw > 0.01 && <g transform={`translate(540 760) scale(${tw}) rotate(${-6 + Math.sin(t * 6) * 3})`}><rect x={-370} y={-150} width={740} height={270} rx={44} fill={CORAL} stroke={INK} strokeWidth={14} /><Txt y={62} size={190}>TWIST</Txt></g>}
+    {tw > 0.01 && <g transform={`translate(540 760) scale(${tw}) rotate(${-6 + Math.sin(t * 6) * 3})`}><rect x={-370} y={-150} width={740} height={270} rx={44} fill={CORAL} stroke={INK} strokeWidth={8.7} /><Txt y={62} size={190}>TWIST</Txt></g>}
     <Cam z={1 + ramp(t, el, S[11]) * 0.05} y={940}>
       {Array.from({length: shown}, (_, i) => { const x = 138 + (i % 10) * 90, y = 500 + Math.floor(i / 10) * 84, w = wins.has(i), a = n0 + (i / 91) * (n1 - n0);
         const s = pop(t, a, 10, 220) * (w ? 1 + out * 0.28 + wobble(t, el, 0.3, 20, 5) : 1 - out * 0.3);
@@ -174,7 +174,7 @@ const Taste: React.FC<{t: number}> = ({t}) => {
       <Guy t={t} x={400} s={1.55} handF={[104, -262]} handN={[interpolate(lift, [0, 1], [96, 72]), interpolate(lift, [0, 1], [-300, -428])]} held={lift > 0.05 && t < taste + 0.22 ? <g transform="translate(6 -20)"><circle r={18} fill="#ffe69a" /><circle cx={14} cy={-8} r={14} fill="#fff0c2" /></g> : null}
         heldF={<g transform="translate(16 40) scale(0.85)"><path d="M-70 -130H70L52 20H-52Z" fill={CREAM} />{[-1, 0, 1].map((k) => <path key={k} d={`M${k * 46 - 12} -130H${k * 46 + 12}L${k * 34 + 9} 20H${k * 34 - 9}Z`} fill={RED} />)}{[-50, -18, 16, 48].map((k, i) => <circle key={k} cx={k} cy={-138 - (i % 2) * 14} r={28} fill={i % 2 ? "#fff0c2" : "#ffe69a"} />)}</g>}
         look={[8, t < taste ? 8 : 0]} mood={t > taste + 0.2 ? {open: chew * 0.3, smile: 0.9, brow: 0.8, laugh: t > taste + 0.5 && t < num ? 1 : 0} : {smile: 0.4, brow: 0.6, wide: 0.3}} hair={chew * 8} />
-      {t > num && ["£4", "£7", "£7.50"].map((p, i) => { const a = num + i * 0.16, q = Math.max(0, t - a - 0.75); return <g key={p} transform={`translate(${800 + (i % 2) * 20 + q * 30} ${440 + i * 190 + q * q * 2600}) scale(${pop(t, a, 9, 170)}) rotate(${(i - 1) * 8 + q * 120})`}><rect x={-120} y={-64} width={240} height={122} rx={20} fill={CREAM} stroke={INK} strokeWidth={9} /><Txt y={26} size={74} fill={INK}>{p}</Txt></g>; })}
+      {t > num && ["£4", "£7", "£7.50"].map((p, i) => { const a = num + i * 0.16, q = Math.max(0, t - a - 0.75); return <g key={p} transform={`translate(${800 + (i % 2) * 20 + q * 30} ${440 + i * 190 + q * q * 2600}) scale(${pop(t, a, 9, 170)}) rotate(${(i - 1) * 8 + q * 120})`}><rect x={-120} y={-64} width={240} height={122} rx={20} fill={CREAM} stroke={INK} strokeWidth={5.6} /><Txt y={26} size={74} fill={INK}>{p}</Txt></g>; })}
     </Cam></g>;
 };
 

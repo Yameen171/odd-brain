@@ -45,7 +45,7 @@ const Living: React.FC<{t: number}> = ({t}) => (
 );
 
 const Envelope: React.FC = () => (
-  <g><rect x={-120} y={-78} width={240} height={156} rx={14} fill={CREAM} /><path d="M-116 -72L0 20L116 -72" stroke="#dcc79c" strokeWidth={9} fill="none" strokeLinejoin="round" /><Txt y={56} size={42} fill={CORAL}>TICKLE</Txt></g>
+  <g><rect x={-120} y={-78} width={240} height={156} rx={14} fill={CREAM} /><path d="M-116 -72L0 20L116 -72" stroke="#dcc79c" strokeWidth={5.6} fill="none" strokeLinejoin="round" /><Txt y={56} size={42} fill={CORAL}>TICKLE</Txt></g>
 );
 
 const Office: React.FC<{t: number; chaos: boolean}> = ({t, chaos}) => {
@@ -69,7 +69,7 @@ const Office: React.FC<{t: number; chaos: boolean}> = ({t, chaos}) => {
       <rect x={-300} y={-300} width={1700} height={2600} fill={chaos ? "#b5476b" : "#7c3f7e"} />
       {[250, 560, 870].map((y, i) => <path key={y} d={`M-300 ${y}Q250 ${y - 90 + i * 40} 540 ${y}T1400 ${y}`} stroke={chaos ? "#cc6484" : "#93519a"} strokeWidth={54} fill="none" opacity={0.75} />)}
       {chaos && <rect x={-300} y={-300} width={1700} height={2600} fill={CORAL} opacity={0.18 + 0.16 * Math.sin(t * 16)} />}
-      <g transform="translate(180 400)"><rect x={-110} y={-150} width={220} height={270} rx={14} fill={CREAM} /><Txt y={-92} size={38} fill={INK}>TODAY</Txt>{[-50, 0, 50].map((y) => <g key={y}><path d={`M-80 ${y}l14 16l26 -34`} stroke="#4bb578" strokeWidth={11} fill="none" strokeLinecap="round" /><path d={`M-20 ${y}H76`} stroke="#c9b58c" strokeWidth={12} strokeLinecap="round" /></g>)}</g>
+      <g transform="translate(180 400)"><rect x={-110} y={-150} width={220} height={270} rx={14} fill={CREAM} /><Txt y={-92} size={38} fill={INK}>TODAY</Txt>{[-50, 0, 50].map((y) => <g key={y}><path d={`M-80 ${y}l14 16l26 -34`} stroke="#4bb578" strokeWidth={6.8} fill="none" strokeLinecap="round" /><path d={`M-20 ${y}H76`} stroke="#c9b58c" strokeWidth={7.4} strokeLinecap="round" /></g>)}</g>
       <g transform={`translate(1010 ${430 - 0})`}>
         <g transform={`translate(${(1 - peek) * 420} ${Math.sin(t * 9) * 8 * peek})`}>
           <Limb pts={[[260, -170], [60, -120], [-90, 20]]} c="#8fa3c7" w={56} /><circle cx={60} cy={-120} r={40} fill="#5f7299" />
@@ -85,7 +85,7 @@ const Office: React.FC<{t: number; chaos: boolean}> = ({t, chaos}) => {
       {[0, 1].map((i) => <rect key={i} x={70 + i * 490} y={1240} width={450} height={130} rx={18} fill="#955433" />)}
       {!chaos && t > PREDICT - 1.2 && <g transform={`translate(${350 + envX - leave * 900} ${1120 - 26}) rotate(${Math.sin(envX * 0.02) * 6 + wobble(t, stampT, 5)}) scale(1 0.92)`}>
         <Envelope />
-        {t > stampT && <g transform={`translate(0 -34) rotate(-13) scale(${interpolate(t - stampT, [0, 0.1], [1.35, 1], clamp)})`}><rect x={-140} y={-46} width={280} height={82} rx={12} fill={CREAM} stroke="#2f9d63" strokeWidth={11} /><Txt y={17} size={48} fill="#2f9d63">EXPECTED</Txt></g>}
+        {t > stampT && <g transform={`translate(0 -34) rotate(-13) scale(${interpolate(t - stampT, [0, 0.1], [1.35, 1], clamp)})`}><rect x={-140} y={-46} width={280} height={82} rx={12} fill={CREAM} stroke="#2f9d63" strokeWidth={6.8} /><Txt y={17} size={48} fill="#2f9d63">EXPECTED</Txt></g>}
       </g>}
       <g transform="translate(870 1000)"><rect x={-82} y={-210} width={164} height={350} rx={28} fill={INK} /><Txt y={-158} size={34} fill={CREAM}>FEELING</Txt><rect x={-9} y={-130} width={18} height={236} rx={9} fill="#5b52a8" />
         <rect x={-9} y={106 - lever * 226} width={18} height={lever * 226} rx={9} fill={YELLOW} /><rect x={-50} y={88 - lever * 226} width={100} height={42} rx={16} fill={CORAL} /></g>
@@ -121,7 +121,7 @@ const Lab: React.FC<{t: number}> = ({t}) => {
   return (
     <g>
       <rect x={-600} y={-900} width={2300} height={FLOOR + 900} fill="#4aa9b5" /><rect x={-600} y={FLOOR} width={2300} height={1500} fill="#2f6f86" />
-      {Array.from({length: 7}, (_, i) => <path key={i} d={`M${-560 + i * 360} -900V${FLOOR}`} stroke="#5cbcc7" strokeWidth={10} />)}{[250, 620, 990].map((y) => <path key={y} d={`M-600 ${y}H1700`} stroke="#5cbcc7" strokeWidth={10} />)}
+      {Array.from({length: 7}, (_, i) => <path key={i} d={`M${-560 + i * 360} -900V${FLOOR}`} stroke="#5cbcc7" strokeWidth={6.2} />)}{[250, 620, 990].map((y) => <path key={y} d={`M-600 ${y}H1700`} stroke="#5cbcc7" strokeWidth={6.2} />)}
       <rect x={-600} y={FLOOR - 26} width={2300} height={26} fill={INK} opacity={0.18} />
       <g transform="translate(90 1000)"><rect x={-160} y={0} width={250} height={26} fill={CREAM} />{[-90, -20, 50].map((x, i) => <g key={x}><path d={`M${x - 14} -100V-60L${x - 32} 0H${x + 32}L${x + 14} -60V-100Z`} fill="#dff6f8" opacity={0.85} /><path d={`M${x - 24} -26L${x - 32} 0H${x + 32}L${x + 24} -26Z`} fill={[CORAL, YELLOW, "#8d7bea"][i]} /><circle cx={x + Math.sin(t * 3 + i) * 7} cy={-36 - ((t * 30 + i * 20) % 50)} r={6} fill="white" /></g>)}</g>
       {/* robot, behind the guy's hand */}

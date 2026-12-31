@@ -182,7 +182,7 @@ const RoomA: React.FC<{t: number}> = ({t}) => (
     <clipPath id="win"><rect x={150} y={520} width={300} height={330} rx={16} /></clipPath>
     <rect x={150} y={520} width={300} height={330} fill="#bfeaff" />
     <g clipPath="url(#win)" fill="white">{[0, 230].map((o) => <g key={o} transform={`translate(${((t * 34 + o) % 460) + 60} ${600 + o * 0.5})`}><circle r={30} /><circle cx={34} cy={-12} r={38} /><circle cx={72} r={28} /></g>)}</g>
-    <path d="M300 520V850M150 685H450" stroke={CREAM} strokeWidth={14} /><rect x={150} y={520} width={300} height={330} rx={16} fill="none" stroke={CREAM} strokeWidth={24} />
+    <path d="M300 520V850M150 685H450" stroke={CREAM} strokeWidth={8.7} /><rect x={150} y={520} width={300} height={330} rx={16} fill="none" stroke={CREAM} strokeWidth={24} />
     <path d={`M150 862H450L${640} ${FLOOR}H${300}Z`} fill="white" opacity={0.09} />
     <rect x={60} y={1120} width={430} height={170} rx={50} fill="#2f7f86" /><rect x={90} y={1010} width={370} height={180} rx={50} fill="#3b979d" />
     <rect x={640} y={640} width={190} height={230} fill={CREAM} /><circle cx={735} cy={755} r={56} fill={CORAL} />
@@ -190,11 +190,11 @@ const RoomA: React.FC<{t: number}> = ({t}) => (
 );
 const RoomB: React.FC<{t: number}> = ({t}) => (
   <Room x={1080} wall="#8d7bea" floor="#e6b06e">
-    <rect x={600} y={960} width={380} height={344} rx={14} fill="#5b48b8" /><path d="M600 1130H980" stroke={INK} strokeWidth={10} opacity={0.4} /><circle cx={790} cy={1050} r={13} fill={YELLOW} /><circle cx={790} cy={1215} r={13} fill={YELLOW} />
+    <rect x={600} y={960} width={380} height={344} rx={14} fill="#5b48b8" /><path d="M600 1130H980" stroke={INK} strokeWidth={6.2} opacity={0.4} /><circle cx={790} cy={1050} r={13} fill={YELLOW} /><circle cx={790} cy={1215} r={13} fill={YELLOW} />
     {[-34, -10, 16, 40].map((a, i) => <path key={a} d="M790 850Q744 760 790 690Q836 760 790 850Z" fill={i % 2 ? "#61c98a" : "#4bb578"} transform={`rotate(${a * 1.3 + Math.sin(t * 1.8 + i) * 4} 790 850)`} />)}
     <path d="M740 960L728 840H852L840 960Z" fill={YELLOW} />
-    <g transform="translate(270 560)"><circle r={86} fill={CREAM} stroke={INK} strokeWidth={14} />
-      <path d="M0 6V-50" stroke={INK} strokeWidth={11} strokeLinecap="round" transform={`rotate(${Math.floor(t * 2) * 30 + interpolate((t * 2) % 1, [0, 0.12, 0.2], [0, 36, 30], clamp) - 30})`} /><path d="M0 0L28 16" stroke={INK} strokeWidth={12} strokeLinecap="round" /></g>
+    <g transform="translate(270 560)"><circle r={86} fill={CREAM} stroke={INK} strokeWidth={8.7} />
+      <path d="M0 6V-50" stroke={INK} strokeWidth={6.8} strokeLinecap="round" transform={`rotate(${Math.floor(t * 2) * 30 + interpolate((t * 2) % 1, [0, 0.12, 0.2], [0, 36, 30], clamp) - 30})`} /><path d="M0 0L28 16" stroke={INK} strokeWidth={7.4} strokeLinecap="round" /></g>
   </Room>
 );
 
