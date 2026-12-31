@@ -38,3 +38,4 @@ id,topic,posted_utc,seconds,hook_type,viewer_does,ending,style
 037,room,2026-12-31T14:27,62,test,spots what changes,question,clean
 038,flip,2026-12-31T15:18,67,story,guesses the next flip,joke,character
 039,dream,2026-12-31T16:13,36,question,remembers last dream,joke,cinematic
+040,tap,2026-12-31T17:04,61,question,guesses the song from the knocks,lesson,clean
