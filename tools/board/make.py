@@ -1,6 +1,8 @@
 # Builds the owner's phone page from the real files: python3 tools/board/make.py now.json out.html
 # now.json: {"g": "...", "y": "...", "needs": ["..."], "steps": [["date","text",done]]}. Private page: publish it only as the owner's own artifact.
 import re, json, sys, os, base64, subprocess, csv, datetime, glob
+# Never more than 15 in any 24 hours: each post waits until the same number of yesterday's is a day old (30 December ran late, so the second goes at 10:15)
+SLOTS = '07:20 10:15 11:06 11:57 12:48 13:40 14:31 15:22 16:13 17:05 17:56 18:47 19:38 20:29 21:20'.split()
 os.chdir(os.path.join(os.path.dirname(__file__), '../..'))
 now = json.load(open(sys.argv[1])); plan = open('PLAN.md').read()
 posted = {r['video'] if 'video' in r else list(r.values())[0]: list(r.values())[2] for r in csv.DictReader(open('data/videos.csv'))}
@@ -28,7 +30,7 @@ for m in re.finditer(r'^## Running order: (\d+) (December|January)\n(.*?)(?=^## 
     for r in re.finditer(r'^(\d+)\. (?:~~)?(LONG: )?(.*?) \[(\w+)\]', m[3], re.M):
         i = int(r[1]) - 1; n = f'{base + i:03d}'; f = glob.glob(f'videos/{n}-*'); f = f[0] if f else ''
         st = 'posted' if n in posted else 'ready' if f and os.path.exists(f + '/video.mp4') else 'drawn' if f else 'planned'
-        t = posted[n][11:16] if n in posted else f'{7 + i:02d}:20'
+        t = posted[n][11:16] if n in posted else SLOTS[i]
         rows.append([t, r[3].strip(), r[4], 1 if r[2] else 0, st, f'v/{n}.mp4' if n in live else ''])
     k = (d - datetime.date(2026, 12, 30)).days + 1; s = glob.glob(f'videos/story-{k:02d}-*'); story = None
     if s:

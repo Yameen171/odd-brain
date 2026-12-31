@@ -2,6 +2,18 @@
 
 A hint is not a rule: call it a pattern only after 3 or more videos show it.
 
+## 30 December, second by second (read 07:25 on 31 December, numbers from about 05:00)
+Share still watching, average of all 15: 69% at 1 second, 41% at 3 seconds. **No better than 29 December (71% and 44%)**, so the opening is still the biggest thing to fix.
+
+| At 3 seconds | Videos |
+|---|---|
+| Best | 028 spoon 57%, 020 slow second 57%, 016 ink colours 49%, 024 bike 49%, 021 £9.99 47% |
+| Worst | 019 sunset dot 26%, 026 moon 28%, 030 smell 32%, 018 higher or lower 33% |
+
+- The best open on one big odd thing already moving (a man falling off a tower) or a thing you can do at once with no waiting (say spoon). The worst ask for patience ("something's going to appear"), show a pretty view where nothing happens, or give a question with no picture of what it is about.
+- 020 kept the most people to the end of a long one: 25% at 30 seconds and 9% at 60. It is one real story with a person in danger, and the answer comes late. That is the model for long ones.
+- Topics from 12 January on: at least 8 of the 10 long ones are real stories about a person or an event, starting in the middle of the strangest moment. Tests only as short ones.
+
 ## 30 December (15 videos, first read 20:21 the same evening, so evening ones are very young)
 - About 7,000 views so far. The six posted before 14:00 sit at 611 to 684 each, close to the day before. Finished: 12.4% for the £9.99 one (32 s), 10.5% for spoon (32 s), 9.9% for ink colours (33 s), 9.8% for the slow second (68 s, average watch 19.7 s), 9.6% for the cocktail party name (38 s).
 - Lowest finishes: angry faces 1.6%, moon 1.6%, greys 2.1%, sunset dot 2.2%, white bear 2.3%, all over a minute. Likely: a test that is over in 10 seconds gives no reason to stay for 60.
