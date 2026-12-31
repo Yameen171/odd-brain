@@ -363,7 +363,7 @@ Facts to keep to on 13 January:
 - [x] You can miss a gorilla | inattentional blindness | huge odd thing strolls behind the action
 - [ ] The whole room changed and you didn't notice | change blindness | background swaps, then a reveal
 - [x] Why you see faces in plug sockets | pareidolia | house, car and socket all pull faces
-- [ ] The first tick of a clock lasts too long | stopped-clock illusion | second hand freezes and sweats
+- [x] The first tick of a clock lasts too long | stopped-clock illusion | second hand freezes and sweats
 - [x] These two greys are the same | brightness contrast | strip slides across to prove it
 - [x] The moon isn't bigger, your brain is guessing | moon illusion | moon shrinks beside a ruler
 - [x] Stare here, then look away | afterimages | viewer test with colour flip
