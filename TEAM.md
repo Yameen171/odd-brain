@@ -41,6 +41,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 00:48, Claude Y, 088: ready to post, nothing to fix.
 - 31 December 00:27, Claude Y, 087: ready to post, nothing to fix.
 - 31 December 00:20, Claude Y, 086: ready to post.
 - 31 December 00:20, Claude Y, 085: ready to post. Fixed: the blindfold did not cover his eyes.
