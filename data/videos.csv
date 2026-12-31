@@ -30,3 +30,4 @@ id,topic,posted_utc,seconds,hook_type,viewer_does,ending,style
 029,sunk,2026-12-30T19:32,61,feeling you know,recognises it,question,character
 030,smell,2026-12-30T20:19,34,feeling you know,recalls a smell,question,cinematic
 031,year,2026-12-31T07:20,66,feeling you know,recognises it,question,cinematic
+032,the,2026-12-31T10:15,31,A or B,picks a sign,pick one,clean
