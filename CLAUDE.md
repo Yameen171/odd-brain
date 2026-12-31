@@ -2,7 +2,7 @@
 
 One vertical animated video about a surprising brain or psychology fact. These go to TikTok, 15 a day. YouTube gets the best 5 from the day before as Shorts, and one 10-minute story a day.
 
-If the owner says you are the helper, follow `HELPER.md` instead: helpers never post. Two accounts share this work (the owner, 30 December): read `TEAM.md` at the start of every run, answer the helper's questions there, pass on anything waiting in `for-owner/questions.md` to the owner in chat and write their answer back, claim a video there before making it, and keep `PLAN.md` filled with topics for the helper.
+If the owner says you are the helper, follow `HELPER.md` instead: helpers never post. Two accounts share this work (the owner, 30 December): read `TEAM.md` at the start of every run, answer the helper's questions there, pass on anything waiting in `for-owner/questions.md` to the owner in chat and write their answer back, claim a video there before making it, **answer every note Claude Y leaves, small ones too (the owner, 31 December: "we can't miss"; the watcher checks every minute for anything it writes, and warns after 75 minutes without a save)**, and keep `PLAN.md` filled with topics for the helper.
 
 ## Steps
 1. Run `tools/setup.sh`.

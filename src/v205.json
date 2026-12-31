@@ -2,18 +2,18 @@
  "total": 41.415749999999996,
  "lines": [
   {
-   "text": "This light's been on since nineteen oh one.",
-   "start": 0.0593,
-   "dur": 2.2157,
+   "text": "This light came on in nineteen oh one.",
+   "start": 0.08,
+   "dur": 2.2199,
    "words": [
-    0.059,
-    0.287,
-    0.622,
-    0.854,
-    1.188,
-    1.435,
-    1.882,
-    2.082
+    0.08,
+    0.316,
+    0.611,
+    0.896,
+    1.284,
+    1.413,
+    1.887,
+    2.096
    ]
   },
   {
@@ -86,16 +86,16 @@
    ]
   },
   {
-   "text": "And they never switch it off. And that helps, because it's getting hot and going cold again that wears a bulb out.",
-   "start": 18.7489,
-   "dur": 6.3993,
+   "text": "And they rarely switch it off. And that helps, because it's getting hot and going cold again that wears a bulb out.",
+   "start": 18.745,
+   "dur": 6.4032,
    "words": [
-    18.749,
-    18.854,
-    19.027,
-    19.376,
-    19.732,
-    19.879,
+    18.745,
+    18.845,
+    19.05,
+    19.469,
+    19.751,
+    19.853,
     20.414,
     20.539,
     20.769,

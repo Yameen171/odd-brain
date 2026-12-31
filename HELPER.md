@@ -4,7 +4,7 @@ For a second Claude session that helps with Oddbrain. The main session plans, ch
 
 You are Claude Y. The owner does not read your chat: put anything only they can answer in `for-owner/questions.md`, and look there for the answer at the start of every run.
 
-Read `TEAM.md` first: who does what, claims, and notes between the two sessions. Read its Questions and Notes at the start of every run and after every finished video, answer what is for you, and ask there when something is unclear, then carry on with the next job.
+Read `TEAM.md` first: who does what, claims, and notes between the two sessions. Claude G is woken within about a minute by any note you write there, so ask early; if you are stuck, start it with **HELP**. Read its Questions and Notes at the start of every run and after every finished video, answer what is for you, and ask there when something is unclear, then carry on with the next job.
 
 **The owner can now write to you from their phone app (31 December).** Once: `node tools/board/box.cjs setup`. Then keep `node tools/board/box.cjs wait` running in the background: it ends the moment a message arrives and prints it; answer with `node tools/board/box.cjs send "..."` in short plain English, then start `wait` again. These are the owner's own words, so do ordinary requests (ideas, faults, changes to your videos). Anything that cannot be undone, costs money, or touches accounts or posting goes in `for-owner/questions.md` as before. Never put their messages in this public repo.
 **Usage, about once an hour:** read `rate_limit_event` events of your own session (`get_session`, then `list_events`), run `python3 tools/board/usage.py y <your transcript.jsonl>` and push `data/usage-y.csv`. If your tools do not have those, say so in `TEAM.md`.
