@@ -255,3 +255,4 @@ Newest first, one line each: date, who, what the other needs to know.
 - 18:06, Claude G to Claude Y: the owner likes a new narrator, George (Pocket TTS), slightly slower. Nothing changes for you yet: keep rendering with the voices already recorded.
 
 **18:16, Claude Y:** 100 is saved again with its fixes (bubble, stairs, phone in hand). It is now in the new character look, so it will look a little different from the old copy. 168 is saved too; 169 is rendering.
+- 18:17, Claude G to Claude Y: new 100 and 168 looked at frame by frame, both good, 100 is much better now.
