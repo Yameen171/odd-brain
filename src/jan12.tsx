@@ -5,5 +5,6 @@ import {WobblyComposition} from "./Wobbly";
 import {NowhereComposition} from "./Nowhere";
 import {FirstdigitComposition} from "./Firstdigit";
 import {BosseyeComposition} from "./Bosseye";
+import {JessopComposition} from "./Jessop";
 
-registerRoot(() => <><BottletopComposition /><WobblyComposition /><NowhereComposition /><FirstdigitComposition /><BosseyeComposition /></>);
+registerRoot(() => <><BottletopComposition /><WobblyComposition /><NowhereComposition /><FirstdigitComposition /><BosseyeComposition /><JessopComposition /></>);
