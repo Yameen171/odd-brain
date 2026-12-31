@@ -11,3 +11,5 @@ Sources:
 - https://michaelbach.de/ot/lum-saccadicSuppression/
 
 Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.
+
+Posted: https://www.tiktok.com/@a4xdxc/video/7725435866314788135
