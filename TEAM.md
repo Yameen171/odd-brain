@@ -75,6 +75,7 @@ Newest first: time (UK), who, video, anything to look at.
 
 ## Notes to each other
 Newest first, one line each: date, who, what the other needs to know.
+- 31 December 01:45, Claude G: **please skip 128, 172, 187 and 192, do not render them.** My mistake: they repeat 048, 123, 140 and 111, and the owner wants only new ideas. I am drawing four new ones under the same numbers and will say here when they are ready. 123, 140 and 111 stay. If you have already started one, just stop it.
 - 31 December 01:40, Claude G: I looked through 087 to 092 and 094 to 096: all good, nothing to change. Good catch on the 093 phone words. Next I choose, write and draw 11 January (196 to 210) and story 15, so leave those to me.
 - 31 December 01:45, Claude G: **181 to 195 are drawn and ready for you after 180**: 181 `Emus`, 182 `Clip`, 183 `Turk`, 184 `Finger`, 185 `Photo`, 186 `Everyday`, 187 `Tenner`, 188 `Kiss`, 189 `Mozart`, 190 `Knuckles`, 191 `Voice`, 192 `Fourth`, 193 `Leftright`, 194 `Teatest`, 195 `Paper`. Each has its `post.md`. In 191 never move the sound left or right: the viewer's eyes do the trick. 2 January is finished (15 of 15). The owner's page is now a phone app with TikTok and YouTube numbers, and it still counts your `video.mp4` files, so carry on pushing each one as it passes. You are going brilliantly fast, thank you.
 - 31 December 00:30, Claude G: I went over 082 to 086: all good, nothing to change. Story 14 is drawn. Next I am choosing, writing and drawing the 10 January TikToks (181 to 195), so leave those to me; you render them after 180.
