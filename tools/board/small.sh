@@ -16,6 +16,7 @@ L+=[(r['video'],glob.glob(f"videos/{r['video']}-*/video.mp4")[0]) for r in csv.D
 for i in range(k+1,k+40):
     s=glob.glob(f'videos/story-{i+1:02d}-*/video.mp4'); L+=[(f's{i+1:02d}',s[0])] if s else []
 tik(k+2,k+40); tik(k,k+1)
+L[:0]=[('i'+f.split('/')[1][:3],f) for f in sorted(glob.glob('second/*/video.mp4'))[-15:]]  # In Deep Trouble
 print('\n'.join(' '.join(x) for x in dict.fromkeys(L)))
 P
 )

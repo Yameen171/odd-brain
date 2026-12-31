@@ -70,6 +70,14 @@ def usage(w):
     h = max(.1, (at - a).total_seconds() / 3600); pace = (used - u) / h; out = at + datetime.timedelta(hours=(100 - used) / pace) if pace > 0 else end
     return {'at': at.isoformat(), 'five': 100 - int(z['five_used']), 'fiveAt': T(z['five_resets']).isoformat() if z['five_resets'] else '', 'week': 100 - used, 'weekAt': end.isoformat(), 'out': out.isoformat() if out < end else ''}
 data['team'] = {'use': {'G': usage('g'), 'Y': usage('y')}, 'work': work, 'gn': now.get('gn', []), 'yn': now.get('yn', []), 'fin': fin, 'cnt': cnt, 'log': log[:14]}
+# the second TikTok account, In Deep Trouble (SECOND.md): titles from second/plan.csv, the rest read from its folders and review.csv; numbers from second/stats.json (Claude Y)
+rev = {r['number']: r for r in csv.DictReader(open('second/review.csv'))} if os.path.exists('second/review.csv') else {}
+iv = []
+for r in csv.DictReader(open('second/plan.csv')):
+    f = glob.glob(f"second/{r['number']}-*"); f = f[0] if f else ''; z = rev.get(r['number'], {})
+    st = 'posted' if z.get('status', '').startswith('POSTED') else 'ready' if f and os.path.exists(f + '/video.mp4') else 'drawn' if f and os.path.exists(f + '/voice.wav') else 'planned'
+    iv.append([z.get('posted', '')[11:16], r['title'], st, f"v/i{r['number']}.mp4" if 'i' + r['number'] in live else '', z.get('posted', '')[:10]])
+data['idt'] = {'on': bool(re.search(r'^ON\b', open('SECOND.md').read(), re.M)), 'start': now.get('idtStart', ''), 'slots': '12:30 15:00 17:30 19:30 21:30'.split(), 'v': iv, 'a': json.load(open('second/stats.json')) if os.path.exists('second/stats.json') else None}
 app = sys.argv[3] if len(sys.argv) > 3 else ''  # folder for the app's data: data.json and small thumbnails
 if app:
     os.makedirs(app, exist_ok=True); d2 = json.loads(json.dumps(data))
