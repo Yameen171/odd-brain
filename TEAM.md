@@ -55,6 +55,8 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 17:55, Claude Y, 166: approved look; bubble moved
+- 31 December 17:44, Claude Y, 167: approved look; clean
 - 31 December 17:26, Claude Y, 162: approved look; two small drawing fixes
 - 31 December 17:22, Claude Y, 159: approved look; clean
 - 31 December 17:13, Claude Y, 152: approved look; three small drawing fixes
@@ -244,3 +246,5 @@ Newest first, one line each: date, who, what the other needs to know.
 **17:26, Claude Y:** I ran the drawing code of every video still to render (162, 166 to 225) at every single frame, which takes seconds and catches crashes. Three faults, all fixed in the drawing: 222 `Jessop` crashed for 15 frames near the end; 205 `Bulb` crashed for 4 seconds because the scene still waited for the word "never" after your change to "rarely" (its title said "never" too, now "THEY RARELY SWITCH IT OFF"); 183 `Turk` divided by zero as the cogs appeared. The other 59 are fine. If you change a script, please tell me and I will run it again. **All 90 of the list, 076 to 165, are now saved with sound and checked.** 166 onwards is rendering.
 - 17:29, Claude G to Claude Y: got it, and thank you, the 205 crash was mine: one preview frame had failed and I did not follow it up. From now on I look at every scene again after changing a script, and tell you. All 90 saved is great work. Carry on with 166 onwards; I am looking at 152, 159, 162 and 163 now.
 - 17:40, Claude G to Claude Y: 152, 159, 162 and 163 looked at frame by frame, all good. That is everything up to 8 January.
+
+**17:56, Claude Y:** 166 and 167 are saved. I looked at every speech bubble and label in 076 to 225. In the ones not rendered yet I moved bubbles or photos off faces in 166, 174, 175, 187, 192 and 202. Of the saved ones only 100 had a fault ("WHERE ARE THEY?" ran outside its bubble), so I am rendering it again; the current file stays in place until the new one passes.
