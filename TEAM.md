@@ -43,6 +43,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 09:02, Claude Y, 133: approved look; white dots and a label fixed; same colours measured
 - 31 December 08:54, Claude Y, 132: approved look; empty moment at 9 s filled
 - 31 December 08:42, Claude Y, 131: approved look; glass and straw fixed
 - 31 December 08:41, Claude Y, 130: approved look; sound levels set by hand
