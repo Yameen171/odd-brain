@@ -13,3 +13,5 @@ Sources:
 Sound: soft effects made in code, under the voice. Fixed in the last check: height labels no longer pass behind the captions.
 
 TikTok: https://www.tiktok.com/@a4xdxc/video/7725074454744763681
+
+YouTube Short: scheduled with Buffer, 31 December 2026, 15:30 UK.

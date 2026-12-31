@@ -11,3 +11,5 @@ Sources:
 Sound: soft effects made in code, under the voice. Fixed in the last check: price tags no longer touch the edges.
 
 TikTok: https://www.tiktok.com/@a4xdxc/video/7725086332049034529
+
+YouTube Short: scheduled with Buffer, 31 December 2026, 12:30 UK.

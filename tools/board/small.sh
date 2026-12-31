@@ -10,11 +10,13 @@ def tik(a,b):
     for i in range(a,b):
         for n in range(16+i*15,31+i*15):
             f=glob.glob(f'videos/{n:03d}-*/video.mp4'); L.extend([(f'{n:03d}',f[0])] if f else [])
-tik(k+1,k+2)  # today first, then the stories, then the coming days, then yesterday
+tik(k+1,k+2)  # today first, today's Shorts, then the stories, then the coming days, then yesterday
+import csv
+L+=[(r['video'],glob.glob(f"videos/{r['video']}-*/video.mp4")[0]) for r in csv.DictReader(open('data/shorts.csv')) if r['date']==t.isoformat()]
 for i in range(k+1,k+40):
     s=glob.glob(f'videos/story-{i+1:02d}-*/video.mp4'); L+=[(f's{i+1:02d}',s[0])] if s else []
 tik(k+2,k+40); tik(k,k+1)
-print('\n'.join(' '.join(x) for x in L))
+print('\n'.join(' '.join(x) for x in dict.fromkeys(L)))
 P
 )
 while read -r a f; do [ -n "$a" ] || continue; [ $n -ge ${1:-3} ] && break; o=$A/v/$a.mp4; [ -s $o ] && [ $o -nt $f ] && continue

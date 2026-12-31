@@ -16,6 +16,10 @@ def about(k, st):
     if k in line and (line[0] == k or parts(k)): return f'Being turned into a video: {parts(k)} of {film[k]} parts done' if parts(k) < film[k] else 'All parts done. Being put together'
     q = line.index(k) if k in line else 0
     return 'Drawn. ' + ('Next to be turned into a video' if q == 1 else f'{q} films ahead of it to be turned into videos' if q else 'Waiting to be turned into a video')
+shorts = {}  # YouTube Shorts per day, from data/shorts.csv (written when they are scheduled in Buffer)
+for r in csv.DictReader(open('data/shorts.csv')):
+    gone = datetime.datetime.fromisoformat(f"{r['date']}T{r['time']}:00+00:00") + datetime.timedelta(minutes=3) < datetime.datetime.now(datetime.timezone.utc)
+    shorts.setdefault(r['date'], []).append([r['time'], r['title'], 'posted' if gone else 'ready', f"v/{r['video']}.mp4" if r['video'] in live else ''])
 days = []
 for m in re.finditer(r'^## Running order: (\d+) (December|January)\n(.*?)(?=^## |\Z)', plan, re.M | re.S):
     d = datetime.date(2026 if m[2] == 'December' else 2027, 12 if m[2] == 'December' else 1, int(m[1]))
@@ -34,7 +38,7 @@ for m in re.finditer(r'^## Running order: (\d+) (December|January)\n(.*?)(?=^## 
         story = [ti, 'posted' if d < datetime.date.fromisoformat(now['today']) or now.get('storyLive') else 'ready' if os.path.exists(s[0] + '/video.mp4') else 'drawn' if th else 'drawing', th]
         if d > datetime.date.fromisoformat(now['today']) and story[1] == 'posted': story[1] = 'ready' if os.path.exists(s[0] + '/video.mp4') else 'drawn' if th else 'drawing'
     if story: story += [about(k, story[1]), f'v/s{k:02d}.mp4' if f's{k:02d}' in live else '']
-    days.append({'d': d.isoformat(), 'v': rows, 's': story})
+    days.append({'d': d.isoformat(), 'v': rows, 's': story, 'y': shorts.get(d.isoformat(), [])})
 data = {'at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'), 'days': days, **{k: now[k] for k in ('today', 'g', 'y', 'needs', 'steps')}}
 # Team page: what each Claude has next, the production line, and what has just been finished
 names = {re.search(r'/([^/]+)/$', d)[1]: (re.search(r'^Title: (.*)', q, re.M) or re.search(r'^# (.*)', q, re.M))[1] for d in glob.glob('videos/*/') if os.path.exists(d + 'post.md') and (q := open(d + 'post.md').read())}

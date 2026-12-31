@@ -48,7 +48,7 @@ s 218 "Get a pencil. I'm going to make it go soft." pause:0.6 "Hold it near the 
 "So everybody who's ever done this at school was right." pause:0.3 "And everybody who said, do your work, was missing it."
 s 219 "This island was on Google Maps. And then some scientists went to have a look, and it wasn't there." pause:0.5 "It's called Sandy Island. And it's near Australia, and it's bigger than Manhattan. And it'd been on the charts for over a hundred years." \
 "And it's twenty twelve, and there's a ship going past. And they notice something funny. One map says that there's an island. And the other one says that the water's more than a kilometre deep." \
-"So they go and look. And they're creeping up on it, in the dark, in case they hit it." pause:0.6 "And there's nothing. It's just sea. And they sail right through the middle of it." \
+"So they go and look. And on the map, they're just about to hit it." pause:0.6 "And there's nothing. It's just sea. And they sail right through the middle of it." \
 "So who made it up?" pause:0.4 "Probably nobody. It goes back to a whaling ship, in eighteen seventy six, that wrote down that it'd seen some land. And they might have seen a floating island of rock, that'd come out of a volcano. Because that's a real thing." \
 "And then somebody copied it on to a map. And somebody else copied that map. And everybody thought that the last person must've checked." pause:0.4 "And it went all the way up to the satellites." \
 "So nobody lied. And nobody looked." pause:0.4 "And that's how you get an island. So where did you hear the last thing that you're sure about?"
