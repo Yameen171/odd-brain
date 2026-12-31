@@ -6,7 +6,21 @@ import os,re,json,sys,zlib,soundfile as sf,numpy as np
 from kokoro_onnx import Kokoro
 D=os.path.expanduser('~/.cache/kokoro'); SR=24000; SPEED=float(os.environ.get('SPEED','1.04')); GAP=.6  # GAP: longest silence kept inside a take, seconds
 def load(): return Kokoro(D+'/timed/model.onnx',D+'/voices-v1.0.bin')
-def ph(k,s): return ''.join(c for c in ' '.join(k.tokenizer.phonemize(s,'en-us').split()) if c in k.tokenizer.vocab)
+# Words the voice gets wrong: (when these words are in the sentence, the sound it makes, the right sound). Transcribing never shows
+# these, so read the sounds of every new name: python3 tools/say.py --sounds "sentence". Watch lead, read, lives, live, close, use, bow, tear.
+FIX=[(r"\bPeruggia",'pəɹˈʌɡiə','pəɹˈuːdʒə'),(r"\bda Vinci",'vˈɪnsaɪ','vˈɪntʃi'),(r"\bNotre Dame",r'nˈ?ˌ?[ɑoɔ]ː?[ɾt]ɚ dˈeɪm','nˌoʊtɹə dˈɑːm'),(r"\bBéroud",'bˈeɪɹaʊd','bɛɹˈuː'),(r"\bPoggi",'pˈɑːɡi','pˈɑːdʒi'),
+ (r"\bPavia",'pˈæviə','pəvˈiːə'),(r"\bCicero",'sˈaɪsɹoʊ','sˈɪsəɹoʊ'),(r"\bGiorgos",'dʒɪˈɔːɹɡoʊz','jˈɔːɹɡoʊs'),(r"\bSymi",'sˈɪmi','sˈiːmi'),(r"\bSwithun",'swɪðˈʌn','swˈɪðən'),(r"\bDeCarolis",'də kˈæɹɑːliz','dəkəɹˈoʊlɪs'),
+ (r"(?i)\bpetrichor",'tɹɪtʃɚ','tɹɪkɔːɹ'),(r"(?i)\bwason",'wˈɑːsən','wˈeɪsən'),(r"(?i)\bgigil",'dʒˈɪdʒɪl','ɡˈiːɡɪl'),(r"\bKuleshov",r'kj?ˈ?uː?lɪʃəv|kjˈuːlɪʃəv','kˌuːlɛʃˈɔːf'),(r"\bBraess",'bɹˈiːs','bɹˈɛs'),(r"\bUnger",'ʌndʒˈɜː|ˈʌndʒɚ','ˈʌŋɡɚ'),(r"(?i)\beigengrau",'dʒɹaʊ','ɡɹaʊ'),
+ (r"(?i)\b(of|the|used|more|this|and) lead('s)?\b(?! (to|us|them|him|her|you|singer|part|role))",'lˈiːd','lˈɛd'),
+ (r"(?i)\b(scientists|they|people|he|she|it was|he'd|she'd|they'd|had|been|and) read\b(?! (this|that) again)",'ɹˈiːd','ɹˈɛd'),
+ (r"(?i)\b(fear|he|she|it|who|that|butler|nobody|somebody|everybody|and) lives\b",'lˈaɪvz','lˈɪvz'),(r"(?i)\b(mostly|to|can't|you|we|they|people) live\b(?! on (air|tv))",'lˈaɪv','lˈɪv'),
+ (r"(?i)\bclose (your|my|his|her|their|the|one|both|door|it)\b",'klˈoʊs','klˈoʊz'),
+ (r"(?i)(\b(to|you|you'd|i|we|they|people|fingers|can|could|actually|would|and) use\b|^use )",'jˈuːs','jˈuːz')]
+def ph(k,s):
+    p=''.join(c for c in ' '.join(k.tokenizer.phonemize(s,'en-us').split()) if c in k.tokenizer.vocab)
+    for when,wrong,right in FIX:
+        if re.search(when,s): p=re.sub(wrong,right,p)
+    return p
 def match(words,groups):  # which spoken group each word starts in: espeak joins some words ("of the") and splits others ("1925")
     n,m=len(words),len(groups); C={(0,0):(0,None)}
     for i in range(n+1):
@@ -72,4 +86,6 @@ def record(k,out,voice,items):
     flush(); a=np.concatenate(parts); sf.write(out+'.wav',a,SR)
     os.system(f'ffmpeg -v error -y -i {out}.wav -af highpass=f=70,equalizer=f=220:t=q:w=1:g=2,equalizer=f=6500:t=q:w=1.2:g=-2,acompressor=threshold=-18dB:ratio=2:attack=12:release=140,loudnorm=I=-15:TP=-1.5:LRA=11 -ar 48000 {out}.n.wav && mv {out}.n.wav {out}.wav')
     json.dump(dict(total=t,lines=meta),open(out+'.json','w'),indent=1); print(round(t,2),[(m['text'],m['start'],m['dur']) for m in meta])
-if __name__=='__main__': record(load(),sys.argv[1],sys.argv[2],sys.argv[3:])
+if __name__=='__main__':
+    if sys.argv[1]=='--sounds': k=load(); [print(x,'\n  ',ph(k,x)) for x in sys.argv[2:]]
+    else: record(load(),sys.argv[1],sys.argv[2],sys.argv[3:])
