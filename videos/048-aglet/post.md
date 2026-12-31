@@ -8,3 +8,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Tip_of_the_tongue
 - https://www.eurekalert.org/news-releases/661549
 - https://www.sciencedaily.com/releases/2008/04/080401102954.htm
+
+Voice put right on 31 December: one word was said wrong (tools/resay.py), picture unchanged.

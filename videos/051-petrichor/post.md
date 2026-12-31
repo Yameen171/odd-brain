@@ -8,3 +8,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Frequency_illusion
 - https://languagelog.ldc.upenn.edu/nll/?p=42180
 - https://en.wikipedia.org/wiki/Petrichor
+
+Voice put right on 31 December: one word was said wrong (tools/resay.py), picture unchanged.
