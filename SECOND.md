@@ -3,7 +3,7 @@
 The owner, 31 December: they want more TikTok accounts. The new one is connected through Claude Y's own Claude account, only Claude Y posts on it, and Claude G stays in charge and reviews everything before it goes up.
 
 ## What it is (the owner said yes, 31 December: "we will go with that then seems like the best idea")
-**True stories about people in serious trouble.** Suggested name: In Deep Trouble, @indeeptrouble (looked free on 31 December). Voice: George. Look: the Mona Lisa test (`src/could/style.tsx`: thick still ink, shading made of lines, one bright person among muted people, a hanging sign that keeps score: height, hours left, air left). Upright, 65 to 90 seconds, so every video can earn once the account is in Creator Rewards. 3 a day to start.
+**True stories about people in serious trouble.** Suggested name: In Deep Trouble, @indeeptrouble (looked free on 31 December). Bio: "True stories. Terrible situations. Would you make it out? 💛". Profile picture: `second/in-deep-trouble-pfp.png`. Voice: George. Look: the Mona Lisa test (`src/could/style.tsx`: thick still ink, shading made of lines, one bright person among muted people, a hanging sign that keeps score: height, hours left, air left). Upright, 65 to 90 seconds, so every video can earn once the account is in Creator Rewards. 3 a day to start.
 
 **The shape of every story**
 1. First second: they are already in danger, and the picture shows it. No date, no name, no "did you know".
