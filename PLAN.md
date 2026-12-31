@@ -169,7 +169,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 5. LONG: The BBC sent a smell down the telly [cinematic] 125-onions
 6. LONG: Where's the missing pound? [character] 126-pound
 7. Are these lines straight or wonky? [clean] 127-tiles
-8. LONG: The word's on the tip of your tongue [cinematic] 128-drawer
+8. LONG: The ship that sailed itself [cinematic] 128-celeste
 9. LONG: Your friends have more friends than you [clean] 129-mia
 10. LONG: The rocks that climbed the hill [cinematic] 130-falls
 11. Your brain isn't freezing [character] 131-freeze
@@ -234,7 +234,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 6. LONG: The hand that wasn't there [cinematic] 171-phantom
    - Ramachandran, 1990s: people with a missing hand could feel it clenched and hurting; a mirror in a cardboard box let them 'open' it. 1996 paper: 4 of 5 with clenching spasms got relief. Must say: later reviews are mixed on it as a treatment. No advice.
    - Sources: npr.org/2009/03/18/101788221/how-do-you-amputate-a-phantom-limb; pubmed.ncbi.nlm.nih.gov/8637922; pmc.ncbi.nlm.nih.gov/articles/PMC4904333
-7. LONG: They paid for rat tails [character] 172-tails
+7. LONG: It wasn't aliens. It was Doug. [character] 172-corn
    - Hanoi, 1902: a cent a tail. Then rats turned up with no tails. People cut them off and let the rats go to have more; some accounts say they were bred. Can be backed up, unlike the famous cobra story from India (Michael Vann).
    - Sources: en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre; saigoneer.com/hanoi-heritage/23265-author-michael-vann-on-hanoi-s-infamous-colonial-rat-hunt
 8. The dots in the sky [cinematic] 173-skydots
@@ -270,15 +270,33 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 4. You can't lift this finger [character] 184-finger
 5. LONG: Nobody wanted this photo [clean] 185-photo
 6. LONG: She remembers every day [cinematic] 186-everyday
-7. LONG: Twelve pounds for a tenner [character] 187-tenner
+7. LONG: The worst race ever run [character] 187-marathon
 8. Which way do you kiss? [cinematic] 188-kiss
 9. LONG: Mozart won't make your baby clever [clean] 189-mozart
 10. LONG: He cracked one hand for 50 years [character] 190-knuckles
 11. Where's my voice coming from? [clean] 191-voice
-12. LONG: Three men, and somebody else [cinematic] 192-fourth
+12. LONG: Nobody's ever seen it drop [cinematic] 192-pitch
 13. Quick, point left [character] 193-left
 14. LONG: The cup of tea that changed science [clean] 194-tea
 15. Why paper cuts hurt so much [cinematic] 195-papercut
+
+## Running order: 11 January
+10 LONG, 5 short, 5 of each style. Checked with `tools/repeats.py` (31 December), which also caught four repeats: 128, 172, 187 and 192 are now new topics. Scripts in `data/scripts/11jan.sh`, posting order.
+1. LONG: This crow knows your face [cinematic] 196-crow
+2. LONG: He wore lemon juice to rob a bank [character] 197-lemon
+3. LONG: Can you see this ship? [clean] 198-dazzle
+4. Your leg's gone to sleep [cinematic] 199-deadleg
+5. LONG: The monster was a toy [character] 200-nessie
+6. Which circle's bigger? [clean] 201-circles
+7. LONG: The girls who fooled Conan Doyle [cinematic] 202-fairies
+8. Stand on one leg [character] 203-oneleg
+9. LONG: Britain lost eleven days [clean] 204-elevendays
+10. The light that's never gone out [cinematic] 205-bulb
+11. LONG: Who told you carrots help you see? [character] 206-carrots
+12. LONG: The rubbish glue [clean] 207-postit
+13. LONG: They dreamt a game they'd forgotten [cinematic] 208-blocks
+14. LONG: The army made of balloons [character] 209-balloon
+15. Why wheels spin backwards [clean] 210-wheels
 
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
