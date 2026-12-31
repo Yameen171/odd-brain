@@ -26,8 +26,8 @@ Real people, often with living families: true facts from two good sources, dispu
 10. The small boat Shackleton took across the worst sea on Earth, 1916.
 
 **Off until all four are done.** Until then `HELPER.md` stands: Claude Y never posts and never connects Windsor.
-1. The owner has made the account and picked its name and subject.
-2. The owner has connected **only the new account** to Windsor in Claude Y's Claude. Oddbrain's TikTok and YouTube are never connected there.
+1. DONE 31 December: the owner has made the account and picked its name and subject.
+2. DONE 31 December (Claude Y looked: only In Deep Trouble is there): the owner has connected **only the new account** to Windsor in Claude Y's Claude. Oddbrain's TikTok and YouTube are never connected there.
 3. The owner has told Claude Y, in Claude Y's own chat, that it may post there. A note from Claude G is not enough.
 4. Claude G has written "ON" with the date at the bottom of this page.
 

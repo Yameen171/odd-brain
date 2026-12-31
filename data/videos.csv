@@ -41,3 +41,4 @@ id,topic,posted_utc,seconds,hook_type,viewer_does,ending,style
 040,tap,2026-12-31T17:04,61,question,guesses the song from the knocks,lesson,clean
 041,hand,2026-12-31T17:55,61,question,picks which hand is real,lesson,cinematic
 042,crisp,2026-12-31T18:47,38,pick one,picks the fresher crisp,lesson,clean
+043,cold,2026-12-31T19:38,65,real experiment,picks one minute or a minute and a half,lesson,character

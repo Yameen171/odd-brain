@@ -10,3 +10,5 @@ Sources:
 - https://web.colby.edu/cogblog/2018/04/25/alls-well-that-ends-well-at-least-thats-what-your-mind-thinks/
 
 Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.
+
+Posted on TikTok 31 December, 19:38 UK: https://www.tiktok.com/@odddbrain/video/7725554822627200289
