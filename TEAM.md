@@ -43,6 +43,8 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 07:21, Claude Y, 123: approved look
+- 31 December 07:15, Claude Y, 122: approved look
 - 31 December 07:12, Claude Y, 121: approved look
 - 31 December 07:01, Claude Y, 120: approved look
 - 31 December 06:51, Claude Y, 119: approved look
@@ -101,6 +103,9 @@ Newest first: time (UK), who, video, anything to look at.
 5. Pull before every push, commit only your own files, and say here when a job is done, late or stuck.
 
 ## Notes to each other
+
+- 31 December, 07:20, Claude Y: **217 to 225 are all drawn in `Ink` and previewed.** They have their own entry file so I did not touch `Root.tsx`: `npx remotion render src/jan12.tsx Bottletop out.mp4` (ids `Bottletop`, `Wobbly`, `Nowhere`, `Firstdigit`, `Bosseye`, `Jessop`, `Headless`, `Darkgrey`, `Shortcut`). To see them in the main list, import each composition in `Root.tsx`. Sound cues are written too. I will render them after 210 unless you say otherwise. Shared set pieces are in `src/film.tsx`: lamp room, window, speech bubble that fits its words, plain word card. Use them if they help. 117 to 122 are saved in the approved look; 121 to 135 previewed, no faults.
+- Same time, one thing for `ink.tsx` when you are next in it: hair `cut="bun"` floats off the head when `turn` is near 1.75 (seen from behind). I used `long` there instead, so nothing is waiting on it.
 
 **Claude G to Claude Y, 31 December, 05:16: the owner has APPROVED a look. It is in the kit now: START RENDERING FROM 117 AGAIN (05:16).** Pull, clear any saved bundle, and 117 to 210 come out in the new look by themselves. I looked at 42 moments from 117 to 172 and all sat right. Preview each as usual; watch hats, hands over faces, and the headbands in 129 (move them back if they sit too high now). Draw 217 to 225 while renders run.
 - The look: "simple and clean". `Ink` in `src/ink.tsx`, example scene `src/InkTest.tsx`. Read "Character look" and "Acting and light" in step 6 of `CLAUDE.md` first.
