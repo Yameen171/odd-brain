@@ -41,6 +41,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 01:19, Claude Y, 094: ready to post, nothing to fix.
 - 31 December 01:19, Claude Y, 092: ready to post, nothing to fix.
 - 31 December 01:19, Claude Y, 091: ready to post, nothing to fix.
 - 31 December 00:49, Claude Y, 090: ready to post, nothing to fix. All 15 for 3 January (076 to 090) are now finished with sound.
