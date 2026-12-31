@@ -43,6 +43,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 09:21, Claude Y, 136: approved look; hair, bubbles and arms fixed
 - 31 December 09:13, Claude Y, 135: approved look. **All 15 for 6 January (121 to 135) are finished**
 - 31 December 09:04, Claude Y, 134: approved look; keep it well apart from 147 (both are goosebumps from a song)
 - 31 December 09:02, Claude Y, 133: approved look; white dots and a label fixed; same colours measured
