@@ -316,6 +316,36 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 14. You've never seen black [cinematic] 224-darkgrey
 15. LONG: The new road that made it worse [clean] 225-shortcut
 
+## Running order: 13 January
+10 LONG, 5 short, 5 of each style, all ten long ones true stories (first fact check done 31 December; check again when writing). Scripts go in `data/scripts/13jan.sh`. 226 to 231 Claude G, 232 to 240 Claude Y.
+1. LONG: He posted himself home [character] 226-crated
+2. See through your own hand [clean] 227-handhole
+3. LONG: Nobody told him the war was over [cinematic] 228-onoda
+4. LONG: The race to have the most babies [clean] 229-storkrace
+5. One bowl, hot and cold at once [character] 230-bowls
+6. LONG: 133 days alone on a raft [cinematic] 231-poonlim
+7. LONG: The garden chair that flew [character] 232-lawnchair
+8. You're colour blind at the edges [clean] 233-sidecolour
+9. LONG: She fell two miles and walked out [cinematic] 234-koepcke
+10. LONG: The tiny line that lost a rocket [clean] 235-overbar
+11. Why spoons turn you upside down [character] 236-spoonflip
+12. LONG: The man who lived in an airport [cinematic] 237-terminal
+13. LONG: Struck by lightning seven times [character] 238-sevenstrikes
+14. The mask that follows you [cinematic] 239-hollowmask
+15. LONG: 72 seconds from space [clean] 240-wow
+
+Facts to keep to on 13 January:
+- 226 Reg Spiers, javelin thrower, October 1964, Heathrow to Perth, about 63 hours; his friend John McSorley built the crate. Brian Robson copied him from Australia in 1965. Leave out the exact date and the label (sources clash).
+- 228 Hiroo Onoda, Lubang, until March 1974; Norio Suzuki went looking for "Lieutenant Onoda, a panda and the abominable snowman"; his old commander, now a bookseller, flew out to read him the order. Do not make him a hero: local people were killed. Find a solid source for the number or say "local people died".
+- 229 Charles Millar's will, Toronto, 1926 to 1936; four families tied with nine children each. The payout is given as 100,000 or 110,000 dollars: say "over 100,000" only if a solid source agrees. Be kind to the families.
+- 231 Poon Lim, SS Benlomond, 23 November 1942 to 5 April 1943, rescued off Brazil. Check the shark in a solid source or leave it out.
+- 232 Larry Walters, 2 July 1982, 42 balloons, about 16,000 feet, power lines, 1,500 dollar fine. Flight time is disputed: leave it out.
+- 234 Juliane Koepcke, 17, 24 December 1971, about 3,000 metres, 91 of 92 died, her mother among them: gentle, no jokes. Say "about 11 days". Lightning as the cause is not certain.
+- 235 Mariner 1, July 1962: a missing overbar, not a hyphen (NASA), and it only mattered because the radar link also failed. Mariner 2 reached Venus.
+- 237 Mehran Karimi Nasseri, Terminal 1, August 1988 to July 2006, died at the airport in November 2022. "He refused to sign his papers" needs a source first. Kind, never mocking.
+- 238 Roy Sullivan, 1942 to 1977, Guinness record; the strikes were not independently seen, so say "he was recorded as". Do not mention how he died.
+- 240 Wow! signal, August 1977, 72 seconds, never heard again; the hydrogen cloud idea (2024) is a possibility, not an answer.
+
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
 - [x] You remember things that never happened | false memories | photo album redraws itself
