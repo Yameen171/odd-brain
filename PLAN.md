@@ -291,7 +291,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 7. LONG: The girls who fooled Conan Doyle [cinematic] 202-fairies
 8. Stand on one leg [character] 203-oneleg
 9. LONG: Britain lost eleven days [clean] 204-elevendays
-10. The light that's never gone out [cinematic] 205-bulb
+10. The light bulb from 1901 [cinematic] 205-bulb
 11. LONG: Who told you carrots help you see? [character] 206-carrots
 12. LONG: The rubbish glue [clean] 207-postit
 13. LONG: They dreamt a game they'd forgotten [cinematic] 208-blocks

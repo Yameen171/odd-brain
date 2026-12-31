@@ -1,6 +1,7 @@
 import {useId} from "react";
-import {P, ik} from "./kit";
-import {RND} from "./parts";
+import {ik} from "./kit";
+import type {P} from "./kit";
+const RND = {strokeLinecap: "round", strokeLinejoin: "round"} as const;
 
 // The simple look: dot eyes, thin even lines, one hard shadow, light from the left. Same size as Person (feet at y, head centre 372 above).
 // turn: 0 faces us, 1 side on to the right, 1.8 the back of the head (negative: to the left). It can be animated, so heads really turn.
@@ -20,8 +21,8 @@ const HAIR: Record<Cut, [string, string]> = {
 };
 export const Skull: React.FC<Omit<InkProps, "x" | "y">> = ({t, turn = 0, eye = [0, 0], emo = {}, skin = "#f2c79c", hair = "#221f35", cut = "side", hat, beard, stubble, specs, sweat = 0, seed = 0, tash, flatHat, bare}) => {
   const id = useId().replace(/:/g, ""), {smile = 0, open = 0, brow = 0, angry = 0, lids = 0, wide = 0, laugh = 0} = emo, a = Math.min(1.8, Math.abs(turn)), d = turn < 0 ? -1 : 1, sx = 1 - 0.3 * Math.min(1, a), fx = d * (a <= 1 ? 50 * a : 50 + (a - 1) * 130), cx = fx + d * Math.min(1, a) * 8, g = 24 * (1 - 0.42 * Math.min(1, a));
-  const bl = (t + 0.7 + seed * 1.3) % 3.7 < 0.11 ? 0.1 : 1, [H, W] = HAIR[cut], win = `translate(${fx} 0) scale(${sx * (turn < 0 && cut !== "long" ? 1 : 1)} 1)`, eh = 10.5 * (1 + wide * 0.35) * (1 - lids * 0.62) * bl;
-  return <g><defs><clipPath id={`${id}h`}><path d={HEAD} /></clipPath><clipPath id={`${id}r`}><path d={H} /></clipPath><mask id={`${id}m`} maskUnits="userSpaceOnUse" x={-160} y={-160} width={320} height={340}><rect x={-160} y={-160} width={320} height={340} fill="white" /><path d={W} fill="black" transform={win} /></mask></defs>
+  const bl = (t + 0.7 + seed * 1.3) % 3.7 < 0.11 ? 0.1 : 1, [H, W] = HAIR[cut], win = `translate(${fx} 0) scale(${sx * (turn < 0 && cut !== "long" ? 1 : 1)} 1)`, eh = 10.5 * (1 + wide * 0.35) * (1 - lids * 0.62) * bl, men = cut !== "long" && cut !== "bun", nape = 12 + Math.max(0, a - 0.8) * 44, NP = `M-120 ${nape}Q0 ${nape + 9} 120 ${nape}`;
+  return <g><defs><clipPath id={`${id}h`}><path d={HEAD} /></clipPath><clipPath id={`${id}r`}><path d={H} /></clipPath><mask id={`${id}m`} maskUnits="userSpaceOnUse" x={-160} y={-160} width={320} height={340}><rect x={-160} y={-160} width={320} height={340} fill="white" /><path d={W} fill="black" transform={win} />{men && <path d={`${NP}V170H-120Z`} fill="black" />}</mask></defs>
     {cut === "bun" && <g><circle cx={-fx * 0.75} cy={-92 + Math.min(1, a) * 26} r={31} fill={hair} stroke={N} strokeWidth={LW} /><path d={`M${-fx * 0.75 - 16} ${-104 + Math.min(1, a) * 26}q14 -12 30 -2`} stroke="white" opacity={0.25} strokeWidth={5} fill="none" {...RND} /></g>}
     {cut === "long" && <g><path d={H} fill={hair} stroke={N} strokeWidth={LW} {...RND} /></g>}
     <path d={HEAD} fill={skin} stroke={N} strokeWidth={LW} />
@@ -36,7 +37,7 @@ export const Skull: React.FC<Omit<InkProps, "x" | "y">> = ({t, turn = 0, eye = [
       </g>
     </g>
     {!bare && <g mask={`url(#${id}m)`}>{cut !== "long" && <path d={H} fill={hair} stroke={N} strokeWidth={LW} {...RND} />}{cut === "long" && <path d={H} fill={hair} />}<g clipPath={`url(#${id}r)`}><path d="M30 -110C74 -50 70 40 40 130H110V-110Z" fill="#05030f" opacity={0.28} /><path d="M-58 -34C-54 -58 -40 -72 -16 -78" stroke="white" strokeWidth={7} opacity={0.2} fill="none" {...RND} /></g></g>}
-    {!bare && <g clipPath={`url(#${id}r)`}><path d={W} transform={win} fill="none" stroke={N} strokeWidth={LW} vectorEffect="non-scaling-stroke" {...RND} /></g>}
+    {!bare && <g clipPath={`url(#${id}r)`}><path d={W} transform={win} fill="none" stroke={N} strokeWidth={LW} vectorEffect="non-scaling-stroke" {...RND} />{men && a > 0.05 && <g mask={`url(#${id}m)`}><path d={NP} fill="none" stroke={N} strokeWidth={LW * 2} /></g>}</g>}
     {sweat > 0 && [0, 1].map((i) => { const u = (t * 0.55 + i * 0.5) % 1; return <path key={i} d="M0 -12Q10 4 0 9T0 -12Z" fill="#9ad8f5" stroke={N} strokeWidth={3} opacity={Math.min(1, (1 - u) * 3) * sweat} transform={`translate(${-d * 30 + i * d * 12 + fx * 0.5} ${-38 + u * 62})`} />; })}
     {hat && <g transform={`translate(${fx * 0.06} -58) ${flatHat ? "scale(0.94)" : "scale(0.86 0.8)"}`} stroke={N} strokeWidth={LW} {...RND}>{typeof hat === "function" ? hat(turn) : hat}</g>}
   </g>;
