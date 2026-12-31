@@ -7,3 +7,5 @@ Notes: Ansfield, Wegner and Bowser 1996: told to hurry, people slept sooner with
 Sources:
 - https://pubmed.ncbi.nlm.nih.gov/8826759/
 - https://pubmed.ncbi.nlm.nih.gov/34405469/
+
+Sound effects: yes. Checked 31 December: frames, words, sound.
