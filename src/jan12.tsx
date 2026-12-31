@@ -3,5 +3,6 @@ import {registerRoot} from "remotion";
 import {BottletopComposition} from "./Bottletop";
 import {WobblyComposition} from "./Wobbly";
 import {NowhereComposition} from "./Nowhere";
+import {FirstdigitComposition} from "./Firstdigit";
 
-registerRoot(() => <><BottletopComposition /><WobblyComposition /><NowhereComposition /></>);
+registerRoot(() => <><BottletopComposition /><WobblyComposition /><NowhereComposition /><FirstdigitComposition /></>);
