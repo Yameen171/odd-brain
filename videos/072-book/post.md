@@ -7,3 +7,5 @@ Notes: Franklin's own autobiography is the only source for the story, and the vi
 Sources:
 - https://en.wikipedia.org/wiki/Ben_Franklin_effect
 - https://www.futilitycloset.com/2018/11/08/the-ben-franklin-effect/
+
+Sound effects: yes. Checked 31 December: frames, words, sound.
