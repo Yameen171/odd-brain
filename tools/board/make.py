@@ -55,7 +55,21 @@ for n, t in posted.items():
 nd = datetime.datetime.now(datetime.timezone.utc).date().isoformat(); day0 = datetime.datetime.fromisoformat(nd + 'T00:00:00+00:00').timestamp()
 log.sort(key=lambda x: -x[0]); fin = {w: sum(x[1] == w and x[2] == 'Finished' and x[0] >= day0 for x in log) for w in 'GY'}
 cnt = {s: sum(r[4] == s for x in days for r in x['v']) for s in ('planned', 'drawn', 'ready', 'posted')}
-data['team'] = {'gn': now.get('gn', []), 'yn': now.get('yn', []), 'fin': fin, 'cnt': cnt, 'log': log[:14]}
+# what each Claude is on right now, read from the files themselves so it is never out of date
+ti = lambda k: next((names[os.path.basename(d.rstrip('/'))] for d in glob.glob(f'videos/story-{k:02d}-*/') if os.path.basename(d.rstrip('/')) in names), now.get('story', {}).get(str(k), 'Next story'))
+todo = [f"{r[1]}" + ('' if r[4] == 'drawn' else ' (still to draw)') + '|' + x['d'] for x in days for r in x['v'] if r[4] in ('drawn', 'planned')]
+work = {'G': {'what': 'Film being made', 'now': ti(line[0]), 'did': parts(line[0]), 'of': film[line[0]], 'left': f'{len(line)} films left to make', 'next': [ti(k) for k in line[1:4]]} if line else {'what': '', 'now': '', 'next': []},
+        'Y': {'what': 'TikToks being made', 'now': '', 'left': f'{len(todo)} TikToks left to make', 'next': [t.split('|')[0] + ', for ' + str(int(t[-2:])) + ' January' for t in todo[:3]]}}
+# plan usage (usage.py): left this week and in this 5-hour stretch, and when the week runs out at the pace so far
+def usage(w):
+    p = f'data/usage-{w}.csv'
+    if not os.path.exists(p): return None
+    T = lambda t: datetime.datetime.fromisoformat(t + '+00:00'); r = list(csv.DictReader(open(p))); z = r[-1]; at, end, used = T(z['at']), T(z['week_resets']), int(z['week_used'])
+    same = [q for q in r if q['week_resets'] == z['week_resets'] and at - T(q['at']) <= datetime.timedelta(hours=26)]; a, u = end - datetime.timedelta(days=7), 0
+    if at - T(same[0]['at']) >= datetime.timedelta(hours=20): a, u = T(same[0]['at']), int(same[0]['week_used'])  # the last day says more than the whole week
+    h = max(.1, (at - a).total_seconds() / 3600); pace = (used - u) / h; out = at + datetime.timedelta(hours=(100 - used) / pace) if pace > 0 else end
+    return {'at': at.isoformat(), 'five': 100 - int(z['five_used']), 'fiveAt': T(z['five_resets']).isoformat() if z['five_resets'] else '', 'week': 100 - used, 'weekAt': end.isoformat(), 'out': out.isoformat() if out < end else ''}
+data['team'] = {'use': {'G': usage('g'), 'Y': usage('y')}, 'work': work, 'gn': now.get('gn', []), 'yn': now.get('yn', []), 'fin': fin, 'cnt': cnt, 'log': log[:14]}
 app = sys.argv[3] if len(sys.argv) > 3 else ''  # folder for the app's data: data.json and small thumbnails
 if app:
     os.makedirs(app, exist_ok=True); d2 = json.loads(json.dumps(data))
