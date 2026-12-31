@@ -45,3 +45,5 @@ Better than the last one: it opens in the middle of the disaster and comes back 
 
 Settings: YouTube only, private with publish_at 17:00 UK on 3 January, not made for kids.
 Check before upload: chapter times again after the join; listen to how di Simone, Pavia and Weckstein are said.
+
+Voice put right on 31 December: "lead" (the metal) and Pavia were said wrong. Picture unchanged; every changed spot listened to.
