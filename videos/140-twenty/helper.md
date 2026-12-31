@@ -5,3 +5,4 @@
 - Fixed: the professor's glasses sat round his mouth, raised arms crossed faces, and two heads covered the ends of "...and gets nothing" on the board.
 - Looked at 24 frames, first to last: clean.
 - 31 December, second render: near the end two speech bubbles were on their faces; now they sit above their heads. All checks passed again.
+- Rendered again 31 December with Claude G's fixes (paddles clear of the captions, profit sign off the caller's face): 67.65 s, effects 10.3 dB under the voice, peak -2.2 dB, 24 frames looked at, clean.
