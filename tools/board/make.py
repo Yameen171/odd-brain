@@ -4,6 +4,18 @@ import re, json, sys, os, base64, subprocess, csv, datetime, glob
 os.chdir(os.path.join(os.path.dirname(__file__), '../..'))
 now = json.load(open(sys.argv[1])); plan = open('PLAN.md').read()
 posted = {r['video'] if 'video' in r else list(r.values())[0]: list(r.values())[2] for r in csv.DictReader(open('data/videos.csv'))}
+S = '/tmp/claude-0/s/237804757908/scratchpad'  # where the render queue keeps its parts and small.sh its list
+live = set(open(S + '/watchable.txt').read().split()) if os.path.exists(S + '/watchable.txt') else set()
+film = {int(m[1]): int(m[2]) + 1 for m in re.finditer(r'film \w+ story(\d+) \S+ \S+ (\d+)', open(S + '/queue11.sh').read())} if os.path.exists(S + '/queue11.sh') else {}
+parts = lambda k: len(glob.glob(f'{S}/story{k}/[0-9]*.mp4'))
+line = [k for k in sorted(film) if not glob.glob(f'videos/story-{k:02d}-*/video.mp4')]  # films still to make, in order
+def about(k, st):
+    if st == 'posted': return 'On YouTube now'
+    if st == 'ready': return 'Finished and ready to go up'
+    if st == 'drawing': return 'Being written and drawn'
+    if k in line and (line[0] == k or parts(k)): return f'Being turned into a video: {parts(k)} of {film[k]} parts done' if parts(k) < film[k] else 'All parts done. Being put together'
+    q = line.index(k) if k in line else 0
+    return 'Drawn. ' + ('Next to be turned into a video' if q == 1 else f'{q} films ahead of it to be turned into videos' if q else 'Waiting to be turned into a video')
 days = []
 for m in re.finditer(r'^## Running order: (\d+) (December|January)\n(.*?)(?=^## |\Z)', plan, re.M | re.S):
     d = datetime.date(2026 if m[2] == 'December' else 2027, 12 if m[2] == 'December' else 1, int(m[1]))
@@ -13,7 +25,7 @@ for m in re.finditer(r'^## Running order: (\d+) (December|January)\n(.*?)(?=^## 
         i = int(r[1]) - 1; n = f'{base + i:03d}'; f = glob.glob(f'videos/{n}-*'); f = f[0] if f else ''
         st = 'posted' if n in posted else 'ready' if f and os.path.exists(f + '/video.mp4') else 'drawn' if f else 'planned'
         t = posted[n][11:16] if n in posted else f'{7 + i:02d}:20'
-        rows.append([t, r[3].strip(), r[4], 1 if r[2] else 0, st])
+        rows.append([t, r[3].strip(), r[4], 1 if r[2] else 0, st, f'v/{n}.mp4' if n in live else ''])
     k = (d - datetime.date(2026, 12, 30)).days + 1; s = glob.glob(f'videos/story-{k:02d}-*'); story = None
     if s:
         p = s[0] + '/post.md'; ti = re.search(r'^Title: (.*)', open(p).read(), re.M)[1] if os.path.exists(p) else now.get('story', {}).get(str(k), 'Next story'); th = ''
@@ -21,8 +33,23 @@ for m in re.finditer(r'^## Running order: (\d+) (December|January)\n(.*?)(?=^## 
             th = 'data:image/jpeg;base64,' + base64.b64encode(subprocess.run(['ffmpeg', '-v', 'error', '-i', s[0] + '/thumbnail.png', '-vf', 'scale=560:-1', '-frames:v', '1', '-q:v', '5', '-f', 'mjpeg', '-'], capture_output=True).stdout).decode()
         story = [ti, 'posted' if d < datetime.date.fromisoformat(now['today']) or now.get('storyLive') else 'ready' if os.path.exists(s[0] + '/video.mp4') else 'drawn' if th else 'drawing', th]
         if d > datetime.date.fromisoformat(now['today']) and story[1] == 'posted': story[1] = 'ready' if os.path.exists(s[0] + '/video.mp4') else 'drawn' if th else 'drawing'
+    if story: story += [about(k, story[1]), f'v/s{k:02d}.mp4' if f's{k:02d}' in live else '']
     days.append({'d': d.isoformat(), 'v': rows, 's': story})
 data = {'at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'), 'days': days, **{k: now[k] for k in ('today', 'g', 'y', 'needs', 'steps')}}
+# Team page: what each Claude has next, the production line, and what has just been finished
+names = {re.search(r'/([^/]+)/$', d)[1]: (re.search(r'^Title: (.*)', q, re.M) or re.search(r'^# (.*)', q, re.M))[1] for d in glob.glob('videos/*/') if os.path.exists(d + 'post.md') and (q := open(d + 'post.md').read())}
+log = []; who = 'G'; at = 0
+for l in subprocess.run(['git', 'log', '--since=36 hours', '--no-merges', '--diff-filter=A', '--name-only', '--format=@%ct %(trailers:key=Claude-Session,valueonly,separator=%x20)', '--', 'videos/*/video.mp4'], capture_output=True, text=True).stdout.split('\n'):
+    if l.startswith('@'): at, _, u = l[1:].partition(' '); who = 'G' if 'session_01N1CWbdgU8zp14icwDA1Tyu' in u else 'Y'
+    elif l: n = l.split('/')[1]; log.append([int(at), who, 'Finished', names.get(n, n)])
+for n, t in posted.items():
+    f = glob.glob(f'videos/{n}-*')
+    try: log.append([int(datetime.datetime.fromisoformat(t[:16].replace(' ', 'T') + '+00:00').timestamp()), 'G', 'Posted on TikTok', names[os.path.basename(f[0])]])
+    except (ValueError, IndexError, KeyError): pass
+nd = datetime.datetime.now(datetime.timezone.utc).date().isoformat(); day0 = datetime.datetime.fromisoformat(nd + 'T00:00:00+00:00').timestamp()
+log.sort(key=lambda x: -x[0]); fin = {w: sum(x[1] == w and x[2] == 'Finished' and x[0] >= day0 for x in log) for w in 'GY'}
+cnt = {s: sum(r[4] == s for x in days for r in x['v']) for s in ('planned', 'drawn', 'ready', 'posted')}
+data['team'] = {'gn': now.get('gn', []), 'yn': now.get('yn', []), 'fin': fin, 'cnt': cnt, 'log': log[:14]}
 app = sys.argv[3] if len(sys.argv) > 3 else ''  # folder for the app's data: data.json and small thumbnails
 if app:
     os.makedirs(app, exist_ok=True); d2 = json.loads(json.dumps(data))
