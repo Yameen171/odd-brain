@@ -9,3 +9,5 @@ Sources:
 - https://www.scientificamerican.com/article/why-does-time-fly-as-we-get-older/
 
 Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.
+
+TikTok (31 December, 07:20): https://www.tiktok.com/@a4xdxc/video/7725364574295215393
