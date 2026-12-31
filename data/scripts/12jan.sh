@@ -44,7 +44,7 @@ s 217 "You've just won a million. And so has everybody else." pause:0.5 "It's ni
 "And it went to court. And it took fourteen years, and Pepsi won." pause:0.4 "And here's the thing. Nobody was poorer than they'd been the day before. But for one night, they'd been rich." pause:0.4 "And you can't give somebody a million, and then ask for it back."
 s 218 "Get a pencil. I'm going to make it go soft." pause:0.6 "Hold it near the end, nice and loose. And wobble it up and down. Not too fast." pause:0.8 "And look at that. It's gone all rubbery." \
 "But the pencil's fine. It's as hard as it ever was. It's your eyes that can't keep up." \
-"Because they don't let go of things straight away. So you're not seeing the pencil. You're seeing where it is, and where it just was, all smudged together. And some bits move more than others. So it looks like it bends." \
+"Because every bit of it's moving at a different speed. And some bits are changing too fast for you to follow. So your brain has a go at joining it all up. And what it comes up with is something bendy." \
 "So everybody who's ever done this at school was right." pause:0.3 "And everybody who said, do your work, was missing it."
 s 219 "This island was on Google Maps. And then some scientists went to have a look, and it wasn't there." pause:0.5 "It's called Sandy Island. And it's near Australia, and it's bigger than Manhattan. And it'd been on the charts for over a hundred years." \
 "And it's twenty twelve, and there's a ship going past. And they notice something funny. One map says that there's an island. And the other one says that the water's more than a kilometre deep." \
