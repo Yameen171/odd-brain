@@ -55,6 +55,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 13:42, Claude Y, 150: approved look; bubble and moustache fixed
 - 31 December 13:27, Claude Y, 140: rendered again: bubbles off their faces
 - 31 December 13:18, Claude Y, 121: rendered with your new line; the sign and sky said night, so both are daytime now
 - 31 December 13:07, Claude Y, 136: rendered again: bubble off her face, tears from her eyes
