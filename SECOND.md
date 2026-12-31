@@ -2,6 +2,29 @@
 
 The owner, 31 December: they want more TikTok accounts. The new one is connected through Claude Y's own Claude account, only Claude Y posts on it, and Claude G stays in charge and reviews everything before it goes up.
 
+## What it is (the owner said yes, 31 December: "we will go with that then seems like the best idea")
+**True stories about people in serious trouble.** Suggested name: In Deep Trouble, @indeeptrouble (looked free on 31 December). Voice: George. Look: the Mona Lisa test (`src/could/style.tsx`: thick still ink, shading made of lines, one bright person among muted people, a hanging sign that keeps score: height, hours left, air left). Upright, 65 to 90 seconds, so every video can earn once the account is in Creator Rewards. 3 a day to start.
+
+**The shape of every story**
+1. First second: they are already in danger, and the picture shows it. No date, no name, no "did you know".
+2. By 5 seconds: why it is hopeless. By 15: the bigger question.
+3. One try goes wrong about 25 seconds in, and it gets worse about 40.
+4. The sign counts down or up the whole time.
+5. How it ends comes only in the last few seconds, then one line that makes you want to tell somebody.
+Real people, often with living families: true facts from two good sources, disputed parts said as disputed, no jokes about deaths, no gore.
+
+**First ten to check and write** (first look only, every fact is checked again before a script)
+1. The tail gunner whose parachute burned, so he jumped without it, 1944 (RAF Museum). Sources differ on how long he fell: give no time.
+2. Two families, one homemade balloon, and the East German border, 1979 (Time, archives). The first try failed.
+3. The telegraph man who went back to warn a train, Halifax 1917 (Maritime Museum of the Atlantic). Whether his message stopped the train is disputed: say so.
+4. The three men who left dummy heads in their beds at Alcatraz, 1962 (FBI). Nobody knows if they lived.
+5. The man who was in both cities when the atomic bombs fell, 1945.
+6. The canary that went down the mine first, and the little cage built to save the canary.
+7. The army made of straw (an old Chinese war story: say it is told, not proved).
+8. The woman left alone on an Arctic island, 1923 (Ada Blackjack).
+9. The wave of beer that flooded a London street, 1814 (people died: careful).
+10. The small boat Shackleton took across the worst sea on Earth, 1916.
+
 **Off until all four are done.** Until then `HELPER.md` stands: Claude Y never posts and never connects Windsor.
 1. The owner has made the account and picked its name and subject.
 2. The owner has connected **only the new account** to Windsor in Claude Y's Claude. Oddbrain's TikTok and YouTube are never connected there.
@@ -24,7 +47,7 @@ The owner, 31 December: they want more TikTok accounts. The new one is connected
 
 ## Rules
 - Its own videos: nothing from Oddbrain is posted there again, and the other way round.
-- Start small (suggestion: 3 a day), and look at the numbers after two weeks before adding more.
+- Start small (3 a day), and look at the numbers after two weeks before adding more.
 - Oddbrain's 15 a day and the daily story come first. If either Claude runs short, the new account waits.
 - All limits in `CLAUDE.md` count here too: no buying, no deleting posts, no replying to comments in our own words, nothing private in this repository.
 
