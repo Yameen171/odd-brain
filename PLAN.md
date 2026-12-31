@@ -396,7 +396,7 @@ Facts to keep to on 13 January:
 
 ## 5. Your body fooled you
 - [x] You can't tickle yourself | self-prediction | brain cancels the tickle with a stamp
-- [ ] A fake hand can feel like yours | rubber hand illusion | rubber hand gets high-fived
+- [x] A fake hand can feel like yours | rubber hand illusion | rubber hand gets high-fived
 - [x] Your phone didn't buzz | phantom vibrations | pocket ghost
 - [ ] The dot that is also a rabbit | cutaneous rabbit illusion | tiny rabbit hops up an arm
 - [ ] Holding your nose changes the flavour | smell and taste | apple and onion swap costumes

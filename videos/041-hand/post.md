@@ -10,3 +10,7 @@ Sources:
 - https://neurophilosophy.wordpress.com/2008/12/16/rubber_hand_feels_real_for_amputees/
 
 Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.
+
+Last check 31 December 17:52: length, sound, frames, words, captions. Fine.
+
+Posted 31 December 17:55 UK: https://www.tiktok.com/@a4xdxc/video/7725528510927850785
