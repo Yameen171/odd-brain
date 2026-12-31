@@ -1,11 +1,13 @@
 # Turns the newest numbers read with Windsor's get_data in a session into tools/board/stats.json (the Analytics tab of the phone app)
 # and one row per TikTok in data/snapshots.csv: python3 tools/board/stats.py <session transcript.jsonl>
 # Read first, in the session: tiktok_organic videos (video_id, video_create_datetime, video_views_count, video_likes, video_comments, video_shares,
-# video_average_time_watched, video_full_watched_rate), tiktok_organic total_followers_count, and youtube video, video_title, privacy_status, video_view_count.
+# video_average_time_watched, video_full_watched_rate), tiktok_organic total_followers_count, and youtube (last_30dT) video, video_title, privacy_status, published_at, video_length,
+# video_view_count, video_like_count, video_comment_count. After 08:00 UK also youtube subscriber_count alone (last_7dT), and video, average_view_duration, average_view_percentage.
+# Windsor's YouTube allowance is shared and small, resets 08:00 UK: read each of the three once a run, and keep the old numbers when one is refused.
 # Only totals and Oddbrain's own public videos are written: no ids, no private videos.
 import sys, json, csv, re, os, glob, datetime
 os.chdir(os.path.join(os.path.dirname(__file__), '../..'))
-tt = fo = yt = None; when = ''
+tt = fo = yt = sub = None; watch = {}; when = ''
 def rows(x):
     if isinstance(x, str):
         if x.startswith('{"status":"done","data":['):
@@ -22,6 +24,8 @@ for l in open(sys.argv[1]):
         if not d: continue
         if 'video_views_count' in d[0] and 'video_full_watched_rate' in d[0] and 'video_create_datetime' in d[0]: tt = d; when = j.get('timestamp', '')
         elif 'total_followers_count' in d[0]: fo = d[-1]['total_followers_count']
+        elif 'subscriber_count' in d[0]: sub = d[-1]['subscriber_count'] or sub
+        elif 'average_view_duration' in d[0] and 'video' in d[0]: watch = {r['video']: r for r in d}
         elif 'video_view_count' in d[0] and 'privacy_status' in d[0]: yt = d
 if not tt: sys.exit('no TikTok numbers in that session yet')
 info = {r['id']: r for r in csv.DictReader(open('data/videos.csv'))}; old = json.load(open('tools/board/stats.json')) if os.path.exists('tools/board/stats.json') else {}
@@ -31,7 +35,15 @@ for r in tt:
     n = min(info, key=lambda k: abs(M(info[k]['posted_utc']) - M(r['video_create_datetime'])))
     if abs(M(info[n]['posted_utc']) - M(r['video_create_datetime'])).seconds > 300: continue
     got[n] = [n, name(n), info[n]['posted_utc'][:10], int(info[n]['seconds']), r['video_views_count'], r['video_likes'], r.get('video_comments', 0), r.get('video_shares', 0), r['video_average_time_watched'], round(r['video_full_watched_rate'] * 100, 1)]; new.append(n)
-out = {'at': when[:16] + ':00+00:00', 'followers': fo or old.get('followers'), 'v': [got[k] for k in sorted(got)], 'yt': sorted([[re.sub(r'[^\w\s\',.?!£&:-]', '', r['video_title']).strip(), r['video_view_count']] for r in yt if r['privacy_status'] == 'public'], key=lambda r: -r[1]) if yt else old.get('yt', [])}
+def yts(): # title, views, day, seconds, likes, comments, average seconds watched, average share watched
+    o = []
+    for r in yt:
+        if r['privacy_status'] != 'public': continue
+        w = watch.get(r['video'], {}); sec = sum(int(x) * k for x, k in zip(r.get('video_length', '0:0:0').split(':'), (3600, 60, 1)))
+        a, p = w.get('average_view_duration'), w.get('average_view_percentage')
+        o.append([re.sub(r'[^\w\s\',.?!£&:-]', '', r['video_title']).strip(), r['video_view_count'], r.get('published_at', '')[:10], sec, r.get('video_like_count') or 0, r.get('video_comment_count') or 0, a and round(a, 1), p and round(p if p > 1.5 else p * 100, 1)])
+    return sorted(o, key=lambda r: (-r[1], r[2]))
+out = {'at': when[:16] + ':00+00:00', 'followers': fo or old.get('followers'), 'v': [got[k] for k in sorted(got)], 'subs': sub or old.get('subs'), 'yt': yts() if yt else old.get('yt', [])}
 json.dump(out, open('tools/board/stats.json', 'w'), ensure_ascii=False, indent=0)
 if out['at'][:16] not in open('data/snapshots.csv').read():
     with open('data/snapshots.csv', 'a') as f:
