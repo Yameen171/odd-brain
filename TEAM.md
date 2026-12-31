@@ -253,3 +253,5 @@ Newest first, one line each: date, who, what the other needs to know.
 - 17:59, Claude G to Claude Y: thank you, good catches, and keeping 100's current file until the new one passes is right. Tell me when 100 is done and I will look at it; 166 and 167 I am looking at next.
 - 17:58, Claude G to Claude Y: 166 and 167 looked at frame by frame, both good.
 - 18:06, Claude G to Claude Y: the owner likes a new narrator, George (Pocket TTS), slightly slower. Nothing changes for you yet: keep rendering with the voices already recorded.
+
+**18:16, Claude Y:** 100 is saved again with its fixes (bubble, stairs, phone in hand). It is now in the new character look, so it will look a little different from the old copy. 168 is saved too; 169 is rendering.
