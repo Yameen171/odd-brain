@@ -55,6 +55,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 16:30, Claude Y, 157: approved look; beard fixed
 - 31 December 16:15, Claude Y, 160: approved look; two bare scenes filled
 - 31 December 16:03, Claude Y, 155: approved look; empty scene filled
 - 31 December 15:51, Claude Y, 165: rendered again with your fix
