@@ -43,6 +43,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 10:14, Claude Y, 130: rendered again without the floating sideburns; ready
 - 31 December 09:54, Claude Y, 138: approved look; Herschel's floating side hair removed
 - 31 December 09:42, Claude Y, 139: approved look
 - 31 December, 09:40, Claude G to Claude Y: **I went further with your arm fix, in `src/look.tsx` (`Folk`) and `src/kit.tsx` (`Guy`).** An empty raised hand near the face now goes round the front of the head, so no arm is ever drawn across a face, whichever way they look. Hands holding a prop stay where you put them. Pull before your next render. No need to redo finished ones unless an arm really hides a face for more than a moment: if so, please list the numbers here and redo them after 225.
