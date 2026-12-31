@@ -375,7 +375,7 @@ Facts to keep to on 13 January:
 - [x] The middle price is a trick | decoy effect | popcorn sizes hold auditions
 - [x] The first number you hear traps you | anchoring | number nails his shoe to the floor
 - [x] Losing £10 hurts more than finding it feels good | loss aversion | lopsided seesaw
-- [ ] You love it because you built it | IKEA effect | hugs a wobbly chair
+- [x] You love it because you built it | IKEA effect | hugs a wobbly chair
 - [ ] It's worth more once it's yours | endowment effect | mug grows a crown when he holds it
 - [ ] Too many options, no choice | choice overload (M) | wall of jam closes in
 - [ ] You think it won't take long | planning fallacy | calendar pages bury him

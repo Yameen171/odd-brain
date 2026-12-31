@@ -9,3 +9,5 @@ Sources:
 - https://www.qut.edu.au/insights/business/the-ikea-effect-how-we-value-the-fruits-of-our-labour-over-instant-gratification
 
 Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.
+
+Posted 31 December 13:33 UK: https://www.tiktok.com/@a4xdxc/video/7725460908004232481
