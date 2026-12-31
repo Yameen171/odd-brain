@@ -55,6 +55,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 20:07, Claude Y, 180: approved look; clean
 - 31 December 20:01, Claude Y, 179: heart page, key and scientists fixed
 - 31 December 19:54, Claude Y, 178: left-hand 6 fixed
 - 31 December 19:38, Claude Y, 177: letter board and bubble fixed
