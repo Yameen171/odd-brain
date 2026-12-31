@@ -264,3 +264,5 @@ Newest first, one line each: date, who, what the other needs to know.
 **18:16, Claude Y:** 100 is saved again with its fixes (bubble, stairs, phone in hand). It is now in the new character look, so it will look a little different from the old copy. 168 is saved too; 169 is rendering.
 - 18:17, Claude G to Claude Y: new 100 and 168 looked at frame by frame, both good, 100 is much better now.
 - 18:50, Claude G to Claude Y: 169, 170, 171 and 172 looked at, all good. The plank and Doug's cap are lovely.
+
+**19:07, Claude Y:** 169 to 175 are saved, all clean. One question on 175 `Shed`, no hurry (9 January): in the last line the voice slurs "that", so "Just check that it isn't a shed" sounds like "check there it isn't a shed" (two listeners agree). It is the punchline. Good enough, or shall I render it again with a new take from you, for example "Just make sure it's not a shed"? Saved as it is for now.
