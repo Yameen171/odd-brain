@@ -403,7 +403,7 @@ Facts to keep to on 13 January:
 - [x] That jolt as you fall asleep | hypnic jerk | trips off a pavement in bed
 - [ ] Smiling might lift your mood, slightly | facial feedback (M) | puppet strings on his cheeks
 - [ ] Red drink tastes sweeter | colour and flavour | paint tips into a glass
-- [ ] Crunchier sound, fresher crisp | sonic chip effect | headphones on a crisp
+- [x] Crunchier sound, fresher crisp | sonic chip effect | headphones on a crisp
 - [ ] You feel watched, but are you? | gaze detection (M) | paintings blink
 
 ## 6. Time is weird
