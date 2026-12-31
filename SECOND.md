@@ -31,13 +31,24 @@ Real people, often with living families: true facts from two good sources, dispu
 3. The owner has told Claude Y, in Claude Y's own chat, that it may post there. A note from Claude G is not enough.
 4. Claude G has written "ON" with the date at the bottom of this page.
 
-## Who does what
-| | Oddbrain | New account |
+## The whole plan (31 December)
+**Goal:** get IDT into Creator Rewards as fast as we can: 10,000 followers and 100,000 views in 30 days, by guides; then every video over a minute can earn.
+
+| Step | Oddbrain | IDT |
 |---|---|---|
-| Ideas and plan | Claude G | Claude G, Claude Y suggests |
-| Making | both | mostly Claude Y |
-| Review | Claude G | Claude G, every video |
-| Posting | Claude G only | Claude Y only |
+| A day | 15 TikToks, 5 Shorts, one YouTube story | 5 TikToks, 65 to 75 seconds, all over a minute |
+| Picks ideas, checks facts, writes, records the voice | Claude G | Claude G (Claude Y may suggest) |
+| Draws, sound effects, renders | both | Claude Y, with `src/could/style.tsx` and `src/deep/set.tsx`; Claude G makes the first ones as examples |
+| Checks | Claude G | Claude Y first, then Claude G, every video |
+| Posts | Claude G only | Claude Y only, about 12:30, 15:00, 17:30, 19:30 and 21:30 UK |
+| Reads the numbers | Claude G | Claude Y, into `second/stats.json`, so the owner sees them in the app |
+
+**Order**
+1. Claude G finishes the first story (`second/001-balloon`), the owner watches it.
+2. The owner likes it, and tells Claude Y in its own chat that it may post on IDT. Claude G writes ON below.
+3. Claude G scripts and records stories in batches; Claude Y draws and renders them **after** the Oddbrain videos due in the next two days are safe. IDT goes out only from finished, checked videos: better to start with three days (15 videos) ready than to run dry.
+4. Two weeks after the first post: look at watch time and views by hour. People stay but views are low: more videos. People leave early: better stories first.
+5. **31 January (the owner):** we make videos for both channels up to and including 31 January. On that day all rendering stops, and both Claudes do a full check of everything (numbers, stories, animation, voice, times, app, costs, what went wrong) and bring the owner one list of what to improve. Nothing for February is rendered before the owner has seen it.
 
 ## The check before every post
 1. Claude Y finishes a video, does its own checks, saves it in `second/NNN-topic/` with a `post.md` (caption, sources), and adds a line to `second/review.csv`: number, file fingerprint (`sha256sum video.mp4`), `WAITING`.

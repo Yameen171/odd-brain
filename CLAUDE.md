@@ -77,7 +77,7 @@ Before recording any script, check it three ways: is every fact right, would a b
 
 **Length (the owner, 30 December): 10 of the 15 run over a minute (62 to 80 seconds) and 5 are short, starting that day.** They want to go for the money now. Put the extra effort into the openings and stories of the long ones. Tell the owner straight if views per video or followers fall. On Tuesday 5 January report long against short; if the long ones hold people better by then, suggest all 15.
 
-**Second account and the look (the owner, 31 December):** Oddbrain carries on exactly as it is, with the new voice. A second TikTok account was agreed: true stories about people in serious trouble (`SECOND.md`; no posting there until every step on that page is done).
+**Second account and the look (the owner, 31 December):** Oddbrain carries on exactly as it is, with the new voice. A second TikTok account was agreed: true stories about people in serious trouble (`SECOND.md`, called IDT, 5 a day; no posting there until every step on that page is done). **31 January (the owner, 31 December):** make videos for both channels up to and including that day, then stop all rendering and do a full check of everything together, to see what we can improve; render nothing for February before the owner has seen the result.
 
 ## Style test: 29 December to 4 January (the owner's plan; overrides other style shares below and above)
 - Three styles: `character` (our normal one, with the sharper look), `cinematic` (cinematic opening and twist) and `clean`. From 30 December: 5 of each a day, with the 10 long ones shared as evenly as possible (3, 3 and 4, a different style getting the 4 each day).
