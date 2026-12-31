@@ -456,7 +456,7 @@ Facts to keep to on 13 January:
 
 ## 10. Confidence tricks
 - [x] You don't know how a zip works | illusion of explanatory depth | tries to draw a bike
-- [ ] Knowing it makes you bad at explaining it | curse of knowledge | taps a tune nobody hears
+- [x] Knowing it makes you bad at explaining it | curse of knowledge | taps a tune nobody hears
 - [ ] Most people think they're better than average | better-than-average effect | crowded top step
 - [ ] The least skilled can feel most sure | Dunning-Kruger (M) | tiny hill, huge flag
 - [ ] You knew it all along, didn't you? | hindsight bias | rewrites his own prediction
