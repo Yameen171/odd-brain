@@ -420,7 +420,7 @@ Facts to keep to on 13 January:
 
 ## 7. Sleep and dreams
 - [ ] Your brain cleans up at night | sleep and waste clearance (M) | tiny night cleaners
-- [ ] You forget most dreams by breakfast | dream forgetting | sandcastle and tide
+- [x] You forget most dreams by breakfast | dream forgetting | sandcastle and tide
 - [x] The first night somewhere new is bad | first-night effect | half his brain stands guard
 - [ ] Learning continues while you sleep | memory consolidation | librarian on night shift
 - [ ] Why naps make you groggy | sleep inertia | brain boots up at 3%
