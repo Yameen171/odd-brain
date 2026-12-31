@@ -1,0 +1,6 @@
+// Claude Y's videos for 12 January. Add <Jan12Compositions /> to Root.tsx, or render from here: npx remotion render src/jan12.tsx Bottletop out.mp4
+import {registerRoot} from "remotion";
+import {BottletopComposition} from "./Bottletop";
+import {WobblyComposition} from "./Wobbly";
+
+registerRoot(() => <><BottletopComposition /><WobblyComposition /></>);

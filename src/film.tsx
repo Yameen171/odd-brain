@@ -1,0 +1,45 @@
+// Shared film set for 217 to 225: shots with joins, rooms, lamps and small props, all in the approved simple look.
+import {AbsoluteFill, Audio, Composition, staticFile, useCurrentFrame} from "remotion";
+import {Captions, FPS, Txt, Voice, cue, pop, ramp, useFont} from "./kit";
+import {track} from "./Flow";
+import {glide} from "./Cinema";
+import {RND} from "./parts";
+import {Ink, InkProps} from "./ink";
+
+export const N = "#14122b", L = {stroke: N, strokeWidth: 5.5, ...RND}, SH = "#2a1440", sn = Math.sin;
+export const tr = (t: number, k: [number, number][], f = 1.3) => track(t, k, f, 0.8);
+export const cam = (z: number, x: number, y: number, k: React.ReactNode) => <g transform={`translate(${x} ${y}) scale(${z}) translate(${-x} ${-y})`}>{k}</g>;
+export const go = (t: number, a: number, z: number, f = 0.07) => 1 + f * Math.max(0, (t - a) / (z - a));
+export const words = (v: Voice) => ({S: v.lines.map((l) => l.start), c: (i: number, w: string, d = 0.3) => cue(v, i, w) - d});
+// a shot starts at its time. join: cut (default), slide (the camera whips on to the next set) or iris (opens from x, y)
+export type Shot = [at: number, draw: (t: number, z: number) => React.ReactNode, join?: "slide" | "iris" | "up", x?: number, y?: number];
+export const film = (id: string, v: Voice, sound: string, shots: Shot[], tail = 0.5): React.FC => {
+  const END = v.total + tail, W = 0.42;
+  const Vid: React.FC = () => {
+    const t = useCurrentFrame() / FPS; useFont();
+    let i = 0; shots.forEach((s, k) => { if (t >= s[0]) i = k; });
+    const end = (k: number) => shots[k + 1]?.[0] ?? END, d = (k: number) => shots[k][1](t, end(k));
+    let body: React.ReactNode = d(i);
+    const nx = shots[i + 1];
+    const mix = (a: number, b: number, s: Shot) => { const u = glide(t, s[0] - W / 2, s[0] + W / 2); if (s[2] === "iris") return <g>{d(a)}<clipPath id={`${id}i`}><circle cx={s[3] ?? 540} cy={s[4] ?? 860} r={1900 * u} /></clipPath><circle cx={s[3] ?? 540} cy={s[4] ?? 860} r={1900 * u + 14} fill={N} /><g clipPath={`url(#${id}i)`}>{d(b)}</g></g>; const q = s[2] === "up" ? [0, 1960] : [1100, 0]; return <g><g transform={`translate(${-q[0] * u} ${-q[1] * u})`}>{d(a)}</g><g transform={`translate(${q[0] * (1 - u)} ${q[1] * (1 - u)})`}>{d(b)}</g></g>; };
+    if (nx?.[2] && t > nx[0] - W / 2) body = mix(i, i + 1, nx);
+    else if (shots[i][2] && i > 0 && t < shots[i][0] + W / 2) body = mix(i - 1, i, shots[i]);
+    return <AbsoluteFill style={{background: N}}><Audio src={staticFile(sound)} /><svg viewBox="0 0 1080 1920" width="100%" height="100%">{body}</svg><Captions t={t} voice={v} /></AbsoluteFill>;
+  };
+  return () => <Composition id={id} component={Vid} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(END * FPS)} />;
+};
+// ---- light
+export const Dark: React.FC<{o?: number; c?: string; y?: number}> = ({o = 0.55, c = "#080618", y = 0.45}) => { const id = `fv${Math.round(y * 100)}${c.slice(1)}${Math.round(o * 100)}`; return <g><defs><radialGradient id={id} cx="0.5" cy={y} r="0.8"><stop offset="0.45" stopColor={c} stopOpacity={0} /><stop offset="1" stopColor={c} stopOpacity={o} /></radialGradient></defs><rect x={-400} y={-400} width={1880} height={2720} fill={`url(#${id})`} /></g>; };
+export const Glow: React.FC<{x: number; y: number; r: number; c?: string; o?: number}> = ({x, y, r, c = "#ffd890", o = 0.6}) => <g><defs><radialGradient id={`gl${c.slice(1)}`}><stop offset="0" stopColor={c} stopOpacity={0.95} /><stop offset="0.35" stopColor={c} stopOpacity={0.4} /><stop offset="1" stopColor={c} stopOpacity={0} /></radialGradient></defs><circle cx={x} cy={y} r={r} fill={`url(#gl${c.slice(1)})`} opacity={o} /></g>;
+export const Lamp: React.FC<{t: number; x?: number; y?: number; on?: number; c?: string; h?: number}> = ({t, x = 540, y = 400, on = 1, c = "#3f4a52", h = 1500}) => <g transform={`rotate(${sn(t * 0.9) * 1.4} ${x} 0)`}><path d={`M${x - 74} ${y + 76}L${x - 74 - h * 0.28} ${y + h}H${x + 74 + h * 0.28}L${x + 74} ${y + 76}Z`} fill="#ffe9b8" opacity={0.13 * on} /><path d={`M${x - 60} ${y + 76}L${x - 60 - h * 0.17} ${y + h}H${x + 60 + h * 0.17}L${x + 60} ${y + 76}Z`} fill="#ffe9b8" opacity={0.12 * on} /><path d={`M${x} -400V${y + 6}`} stroke={N} strokeWidth={7} /><ellipse cx={x} cy={y + 78} rx={50} ry={20} fill={on > 0.3 ? "#fff3cf" : "#8a8570"} /><g transform={`translate(${x} ${y})`} {...L}><path d="M-104 80Q-92 2 0 -2Q92 2 104 80Q0 104 -104 80Z" fill={c} /><path d="M20 0Q92 6 104 80Q70 90 40 92Q60 36 20 0Z" fill={N} opacity={0.32} stroke="none" /></g></g>;
+// ---- a room in perspective. Back wall from y 260 to `y`
+export const Set: React.FC<{wall?: string; side?: string; floor?: string; y?: number; paper?: string; rail?: string; children?: React.ReactNode}> = ({wall = "#3d3a5c", side = "#312e4d", floor = "#3a2836", y = 1180, paper, rail, children}) => <g><rect x={-300} y={-300} width={1680} height={2520} fill={wall} />{paper && [0, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M${222 + i * 128} 200V${y}`} stroke={paper} strokeWidth={34} />)}<path d={`M-300 -460L170 260V${y}L-300 ${y + 660}ZM1380 -460L910 260V${y}L1380 ${y + 660}Z`} fill={side} /><path d={`M-300 ${y + 660}L170 ${y}H910L1380 ${y + 660}V2300H-300Z`} fill={floor} />{[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M${540 + (i - 2) * 160} ${y}L${540 + (i - 2) * 520} 2200`} stroke={N} strokeWidth={3.4} opacity={0.35} />)}{rail && <path d={`M170 ${y - 34}H910V${y}H170ZM170 ${y - 34}L-300 ${y + 600}V${y + 660}L170 ${y}M910 ${y - 34}L1380 ${y + 600}V${y + 660}L910 ${y}`} fill={rail} {...L} strokeWidth={4} />}<path d={`M170 260H910V${y}H170ZM170 260L-300 -460M910 260L1380 -460M170 ${y}L-300 ${y + 660}M910 ${y}L1380 ${y + 660}`} fill="none" {...L} strokeWidth={5} />{children}</g>;
+export const Table: React.FC<{y: number; c?: string; front?: string; x0?: number; x1?: number}> = ({y, c = "#7a5138", front = "#4c2f22", x0 = 90, x1 = 990}) => <g {...L}><path d={`M${x0} ${y}H${x1}L${x1 + 170} ${y + 170}H${x0 - 170}Z`} fill={c} /><path d={`M${x0 - 170} ${y + 170}H${x1 + 170}V2100H${x0 - 170}Z`} fill={front} /><path d={`M${(x0 + x1) / 2} ${y}H${x1}L${x1 + 170} ${y + 170}H${(x0 + x1) / 2 + 140}Z`} fill={SH} opacity={0.16} stroke="none" />{[0, 1].map((i) => <path key={i} d={`M${x0 + 110 + i * 350} ${y + 40 + i * 50}h220`} stroke="#fff" opacity={0.14} strokeWidth={4} />)}</g>;
+export const Win: React.FC<{x: number; y: number; w?: number; h?: number; sky?: string; id: string; children?: React.ReactNode; frame?: string}> = ({x, y, w = 260, h = 320, sky = "#1c2450", id, children, frame = "#5a4a5c"}) => <g transform={`translate(${x} ${y})`}><clipPath id={id}><rect width={w} height={h} /></clipPath><rect width={w} height={h} fill={sky} /><g clipPath={`url(#${id})`}>{children}</g><path d={`M${w / 2} 0V${h}M0 ${h * 0.45}H${w}`} {...L} strokeWidth={13} /><path d={`M${w / 2} 0V${h}M0 ${h * 0.45}H${w}`} stroke={frame} strokeWidth={5} /><rect width={w} height={h} fill="none" stroke={N} strokeWidth={24} /><rect width={w} height={h} fill="none" stroke={frame} strokeWidth={13} /><path d={`M-24 ${h + 12}H${w + 24}V${h + 34}H-24Z`} fill={frame} {...L} strokeWidth={4.6} /></g>;
+export const Stars: React.FC<{t: number; n?: number; h?: number; o?: number}> = ({t, n = 46, h = 900, o = 1}) => <g opacity={o}>{Array.from({length: n}, (_, i) => <circle key={i} cx={(i * 397) % 1080} cy={(i * 173) % h} r={1.8 + (i % 3)} fill="white" opacity={0.35 + 0.4 * Math.abs(sn(t * 0.8 + i))} />)}</g>;
+// speech bubble that fits its own words (white, short tail pointing down at tx)
+export const Say: React.FC<{x: number; y: number; k: number; tx?: number; size?: number; up?: boolean; children: string}> = ({x, y, k, tx = 0, size = 58, up, children}) => { if (k < 0.01) return null; const w = [...children].reduce((q, l) => q + ("WM".includes(l) ? 0.98 : "I.,'!".includes(l) ? 0.36 : l === " " ? 0.27 : 0.73), 0) * size + 84, h = size + 60, m = up ? -1 : 1; return <g transform={`translate(${x} ${y}) scale(${k})`} {...L}><path d={`M${tx - 18} ${m * (h / 2 - 10)}L${tx - 6} ${m * (h / 2 + 46)}L${tx + 28} ${m * (h / 2 - 10)}Z`} fill="white" /><rect x={-w / 2} y={-h / 2} width={w} height={h} rx={34} fill="white" /><path d={`M${tx - 14} ${m * (h / 2 - 5)}L${tx + 23} ${m * (h / 2 - 5)}`} stroke="white" strokeWidth={11} /><Txt y={size * 0.36} size={size} fill={N}>{children}</Txt></g>; };
+// a plain dark card: words appear as they are spoken
+export const Plain: React.FC<{t: number; rows: [at: number, text: string, c?: string][]; size?: number; y?: number}> = ({t, rows, size = 120, y = 760}) => <g><rect x={-300} y={-300} width={1680} height={2520} fill="#17152c" /><Glow x={540} y={y} r={760} c="#4a4590" o={0.5} />{rows.map(([a, s, c = "white"], i) => { const w = [...s].reduce((q, l) => q + ("WM".includes(l) ? 0.98 : "I.,'!".includes(l) ? 0.36 : l === " " ? 0.27 : 0.73), 0); return <g key={i} transform={`translate(540 ${y + i * size * 1.25 + 26 * (1 - ramp(t, a, a + 0.3))})`} opacity={ramp(t, a, a + 0.22)}><Txt size={Math.min(size, 920 / w)} fill={c}>{s}</Txt></g>; })}</g>;
+export const Act: React.FC<InkProps> = (p) => <Ink {...p} />;
+export {Ink, Txt, glide, pop, ramp};
