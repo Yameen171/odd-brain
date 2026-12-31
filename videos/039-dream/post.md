@@ -9,3 +9,4 @@ Sources:
 - https://www.sciencedaily.com/releases/2019/09/190919142225.htm
 
 Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.
+Last check 31 December 15:19: length, sound, frames, words, captions. Fine.

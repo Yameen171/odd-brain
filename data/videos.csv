@@ -36,3 +36,4 @@ id,topic,posted_utc,seconds,hook_type,viewer_does,ending,style
 035,baby,2026-12-31T12:46,67,question,remembers their first memory,ring someone,cinematic
 036,frog,2026-12-31T13:33,39,A or B,picks a frog,question,character
 037,room,2026-12-31T14:27,62,test,spots what changes,question,clean
+038,flip,2026-12-31T15:18,67,story,guesses the next flip,joke,character

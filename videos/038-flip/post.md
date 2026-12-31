@@ -9,3 +9,5 @@ Sources:
 - https://gizmodo.com/the-night-the-gamblers-fallacy-lost-people-millions-1496890660
 
 Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.
+
+Posted 31 December 15:18 UK: https://www.tiktok.com/@a4xdxc/video/7725487948191272225

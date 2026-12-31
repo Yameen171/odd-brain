@@ -379,7 +379,7 @@ Facts to keep to on 13 January:
 - [ ] It's worth more once it's yours | endowment effect | mug grows a crown when he holds it
 - [ ] Too many options, no choice | choice overload (M) | wall of jam closes in
 - [ ] You think it won't take long | planning fallacy | calendar pages bury him
-- [ ] A coin doesn't remember | gambler's fallacy | coin shrugs
+- [x] A coin doesn't remember | gambler's fallacy | coin shrugs
 - [ ] Why you picked the easy default | default effect | conveyor belt carries him along
 
 ## 4. Other people
