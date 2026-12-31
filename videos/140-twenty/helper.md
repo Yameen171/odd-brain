@@ -4,3 +4,4 @@
 - Words heard back match the script: 92%. Almost every difference is a number written as a figure; "Shubik" is heard as "Schubert" and "bust" as "bus" by the checker; the captions show both correctly.
 - Fixed: the professor's glasses sat round his mouth, raised arms crossed faces, and two heads covered the ends of "...and gets nothing" on the board.
 - Looked at 24 frames, first to last: clean.
+- 31 December, second render: near the end two speech bubbles were on their faces; now they sit above their heads. All checks passed again.
