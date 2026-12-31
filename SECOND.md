@@ -20,7 +20,8 @@ Real people, often with living families: true facts from two good sources, dispu
 - TikTok does not allow promoting people who cause serial violence, nor very gory or disturbing content, and keeps graphic videos off the For You page (its guidelines, read 31 December). So: no killing on screen, no bodies, no blood beyond a small stain, no method that could be copied, no killer made to look cool, no jokes about victims. Show shadows, footprints, a lamp, a door, a letter, a face.
 - Real victims, some with living families: name them with respect or not at all, no invented words for real people, no children as the subject.
 - Only solved cases name a killer. Unsolved ones say so, and accuse nobody. Legends are called legends.
-- Darker light than before (one lamp, fog, long shadows), same ink look, George, captions.
+- **Look (the owner, 31 December, after seeing the first Ripper video: story and voice good, but "the whole art style itself I don't like", "make it scary", "actual animations"): the thick-ink cartoon look is finished for this channel.** The new one being tried is in `src/deep/noir.tsx` (the moving person) and `src/deep/Scare.tsx` (one shot): tall real people, near-black, lit only by a light you can see, planted footsteps, coat and lantern swinging by their own weight, fog, something out of focus close to the lens. Not approved yet: make no IDT video before the owner has said yes to the moving test.
+- **Eerie background sound** (the owner: "not too much and not too loud"): `tools/eerie.py`, about 17 dB under the voice, one or two louder moments at the turns. Always listen back that every word is clear. George and the captions stay.
 
 **First eleven** (first check done 31 December with a web search; every fact again, two sources, before a script)
 - 002 Jack the Ripper: the chalk writing above the apron, wiped off before a photograph. Who wrote it is unknown.
