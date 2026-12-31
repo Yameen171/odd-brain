@@ -10,3 +10,5 @@ Sources:
 - https://www.simplypsychology.org/stroop-effect.html
 
 TikTok: https://www.tiktok.com/@a4xdxc/video/7724993218521173287
+
+YouTube Short: scheduled with Buffer, 31 December 2026, 21:30 UK.

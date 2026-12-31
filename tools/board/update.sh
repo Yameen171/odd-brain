@@ -1,5 +1,6 @@
 #!/bin/bash
 # rebuild the phone page and the app's live numbers: board.sh "what Claude G is doing" ["what Claude Y is doing"]
+exec 7>/tmp/oddbrain-update.lock; flock -w 60 7  # one at a time
 cd /home/user/odd-brain; S=/tmp/claude-0/s/237804757908/scratchpad
 G="$1" Y="$2" python3 -c "
 import json,os
