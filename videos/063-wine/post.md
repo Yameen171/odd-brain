@@ -8,3 +8,5 @@ Sources:
 - https://pubmed.ncbi.nlm.nih.gov/11712849/
 
 Sound effects: yes. Checked 30 December: frames, words, sound.
+
+Voice put right on 31 December: one word was said wrong (tools/resay.py), picture unchanged.

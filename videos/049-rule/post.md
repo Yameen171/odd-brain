@@ -7,3 +7,5 @@ Notes: Peter Wason, 1960: people were told 2, 4, 6 fits a rule and had to find i
 Sources:
 - https://en.wikipedia.org/wiki/Peter_Wason
 - https://en.wikipedia.org/wiki/Confirmation_bias
+
+Voice put right on 31 December: one word was said wrong (tools/resay.py), picture unchanged.
