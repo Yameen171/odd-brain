@@ -2,6 +2,10 @@
 
 A hint is not a rule: call it a pattern only after 3 or more videos show it.
 
+## The two big problems (31 December, 08:15)
+- **TikTok:** 29 of the 30 videos from two days sit between 570 and 830 views, whatever the topic, style or length. That looks like the first test audience, and none has been sent wider. Views alone cannot rank our videos yet; second-by-second watch time can. Leaving in the first 3 seconds is the likeliest reason.
+- **YouTube:** the first 6 uploads have 0, 0, 31, 2, 0 and 4 views after 15 to 48 hours. The channel was quiet since 2023 with different content, so YouTube may not know who to show it to yet. Not enough to judge a video by.
+
 ## 30 December, second by second (read 07:25 on 31 December, numbers from about 05:00)
 Share still watching, average of all 15: 69% at 1 second, 41% at 3 seconds. **No better than 29 December (71% and 44%)**, so the opening is still the biggest thing to fix.
 

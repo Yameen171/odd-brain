@@ -38,3 +38,5 @@ New true story every day.
 #history #skyscraper #truestory
 
 Settings: YouTube only, private with publish_at 17:00 UK on 31 December, not made for kids.
+
+YouTube (uploaded 31 December 08:15, public at 17:00 UK): https://www.youtube.com/watch?v=oJM_5tW-IsI
