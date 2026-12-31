@@ -4,9 +4,11 @@
   "13": "He Hid a Spire Inside His Skyscraper",
   "14": "He Wished for the Worst Storm Ever"
  },
- "g": "Adding videos you can watch, story swiping and this Team page to the app.",
+ "g": "Designed three new character looks. Waiting for you to pick one in the chat.",
  "y": "Turning drawn TikToks into finished videos: up to number 113 done.",
- "needs": [],
+ "needs": [
+  "Which character look do you want: 1, 2 or 3? The picture is in the Claude G chat."
+ ],
  "steps": [
   [
    "Done",
@@ -70,8 +72,8 @@
   ]
  ],
  "gn": [
+  "Move every video not made yet to the look you pick",
   "Draw the 15 TikToks for Tuesday 12 January",
-  "Check Claude Y's newest videos",
   "Post the first TikTok at 07:20"
  ],
  "yn": [
