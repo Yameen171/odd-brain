@@ -7,3 +7,5 @@ Notes: Saccadic suppression, first described by Erdmann and Dodge in 1898. Phone
 Sources:
 - https://en.wikipedia.org/wiki/Saccadic_masking
 - https://michaelbach.de/ot/lum-saccadicSuppression/
+
+Sound effects: yes. Checked 31 December: frames, words, sound.
