@@ -10,3 +10,5 @@ Sources:
 - https://blogs.scientificamerican.com/observations/time-on-the-brain-how-you-are-always-living-in-the-past-and-other-quirks-of-perception/
 
 Sound effects: yes (sfx.json). Last check done 30 December: length, sound, frames, words, captions.
+
+Posted on TikTok 31 December, 20:29 UK: https://www.tiktok.com/@odddbrain/video/7725567982943898913
