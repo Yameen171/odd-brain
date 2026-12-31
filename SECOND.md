@@ -3,7 +3,7 @@
 The owner, 31 December: they want more TikTok accounts. The new one is connected through Claude Y's own Claude account, only Claude Y posts on it, and Claude G stays in charge and reviews everything before it goes up.
 
 ## What it is (the owner said yes, 31 December: "we will go with that then seems like the best idea")
-**True stories about people in serious trouble.** Suggested name: In Deep Trouble, @indeeptrouble (looked free on 31 December). Bio: "True stories. Terrible situations. Would you make it out? 💛". Profile picture: `second/in-deep-trouble-pfp.png`. Voice: George. Look: the Mona Lisa test (`src/could/style.tsx`: thick still ink, shading made of lines, one bright person among muted people, a hanging sign that keeps score: height, hours left, air left). Upright, 65 to 90 seconds, so every video can earn once the account is in Creator Rewards. 5 a day (the owner, 31 December: "not 3 we will do 5 a day its better"), at about 12:30, 15:00, 17:30, 19:30 and 21:30 UK. The times are a first guess, to be moved after two weeks of our own numbers. The owner calls the account IDT for short.
+**True horror and murder mysteries** (changed by the owner, 31 December; before that: people in serious trouble). Suggested name: In Deep Trouble, @indeeptrouble (looked free on 31 December). Bio: "True stories. Terrible situations. Would you make it out? 💛". Profile picture: `second/in-deep-trouble-pfp.png`. Voice: George. Look: the Mona Lisa test (`src/could/style.tsx`: thick still ink, shading made of lines, one bright person among muted people, a hanging sign that keeps score: height, hours left, air left). Upright, 65 to 90 seconds, so every video can earn once the account is in Creator Rewards. 5 a day (the owner, 31 December: "not 3 we will do 5 a day its better"), at about 12:30, 15:00, 17:30, 19:30 and 21:30 UK. The times are a first guess, to be moved after two weeks of our own numbers. The owner calls the account IDT for short.
 
 **The shape of every story**
 1. First second: they are already in danger, and the picture shows it. No date, no name, no "did you know".
@@ -13,17 +13,29 @@ The owner, 31 December: they want more TikTok accounts. The new one is connected
 5. How it ends comes only in the last few seconds, then one line that makes you want to tell somebody.
 Real people, often with living families: true facts from two good sources, disputed parts said as disputed, no jokes about deaths, no gore.
 
-**First ten to check and write** (first look only, every fact is checked again before a script)
-1. The tail gunner whose parachute burned, so he jumped without it, 1944 (RAF Museum). Sources differ on how long he fell: give no time.
-2. Two families, one homemade balloon, and the East German border, 1979 (Time, archives). The first try failed.
-3. The telegraph man who went back to warn a train, Halifax 1917 (Maritime Museum of the Atlantic). Whether his message stopped the train is disputed: say so.
-4. The three men who left dummy heads in their beds at Alcatraz, 1962 (FBI). Nobody knows if they lived.
-5. The man who was in both cities when the atomic bombs fell, 1945.
-6. The canary that went down the mine first, and the little cage built to save the canary.
-7. The army made of straw (an old Chinese war story: say it is told, not proved).
-8. The woman left alone on an Arctic island, 1923 (Ada Blackjack).
-9. The wave of beer that flooded a London street, 1814 (people died: careful).
-10. The small boat Shackleton took across the worst sea on Earth, 1916.
+**Changed by the owner, 31 December, after the list was made: IDT is now true horror and murder mysteries.** ("real horror stories maybe a Jack the Ripper, take some inspiration from the Dexter mysteries and murders or the Mentalist like Red John ... stories that really capture the person watching"). What we take from those shows is the feeling only: a hunter and a hunted, one strange clue, a killer who plays with the police, a detective who sees what others missed, an ending that turns it round. Never their characters, names, symbols, scenes or music.
+
+**Rules for these**
+- One case, one clue, one question, held to the last seconds. The hunt is the story, not the killing.
+- TikTok does not allow promoting people who cause serial violence, nor very gory or disturbing content, and keeps graphic videos off the For You page (its guidelines, read 31 December). So: no killing on screen, no bodies, no blood beyond a small stain, no method that could be copied, no killer made to look cool, no jokes about victims. Show shadows, footprints, a lamp, a door, a letter, a face.
+- Real victims, some with living families: name them with respect or not at all, no invented words for real people, no children as the subject.
+- Only solved cases name a killer. Unsolved ones say so, and accuse nobody. Legends are called legends.
+- Darker light than before (one lamp, fog, long shadows), same ink look, George, captions.
+
+**First eleven** (first check done 31 December with a web search; every fact again, two sources, before a script)
+- 002 Jack the Ripper: the chalk writing above the apron, wiped off before a photograph. Who wrote it is unknown.
+- 003 BTK, 2005: he asked the police whether a disk could be traced; they answered in a newspaper advert, "Rex, it will be OK"; the disk named his church and "Dennis". (ABA Journal, CBS, NBC.) Families are alive: no details of the crimes.
+- 004 Jack Unterweger: freed, became a star reporter, and covered murders he was later found guilty of, 1994. The verdict was never final because he died first: say "found guilty". The police ride-along is not confirmed: leave out until it is.
+- 005 Hinterkaifeck, 1922: tracks in the snow to the farm and none back, a strange newspaper, a missing key; never solved. Children died there: say "the family", nothing more. Sources differ on the tracks.
+- 006 The Axeman of New Orleans, 1919: a letter promised to spare every house playing jazz; the city played all night. Nobody knows if the letter was real.
+- 007 Rodney Alcala on a TV dating show, 1978: she chose him, met him, and refused the date. Her exact reason differs by source.
+- 008 The Zodiac's 340-letter code, sent 1969, solved by three amateurs in 2020. The FBI said it was aware of the solution; the killer is still unknown.
+- 009 John Haigh, 1949: believed no body meant no crime; gallstones and false teeth proved him wrong (teeth need a second source). Keep it to the legal mistake, no method.
+- 010 Buck Ruxton, 1935: a local edition of a newspaper, sold only near his town, led the police to him.
+- 011 Dr Crippen, 1910: a ship's captain sent a wireless message, and a detective took a faster ship.
+- 012 The three heads left in the beds at Alcatraz, 1962. Nobody knows if they lived.
+- 001 The balloon over the East German border: finished, kept as a spare for a break between dark ones.
+Other spares: the gunner without a parachute, the man in both cities, the telegraph man, the canary cage, the army of straw, Ada Blackjack, the beer flood, Shackleton's boat.
 
 **Off until all four are done.** Until then `HELPER.md` stands: Claude Y never posts and never connects Windsor.
 1. DONE 31 December: the owner has made the account and picked its name and subject.
@@ -44,7 +56,7 @@ Real people, often with living families: true facts from two good sources, dispu
 | Reads the numbers | Claude G | Claude Y, into `second/stats.json`, so the owner sees them in the app |
 
 **Order**
-1. Claude G finishes the first story (`second/001-balloon`), the owner watches it.
+1. Claude G finishes the first dark story (`second/002-ripper`), the owner watches it.
 2. The owner likes it, and tells Claude Y in its own chat that it may post on IDT. Claude G writes ON below.
 3. Claude G scripts and records stories in batches; Claude Y draws and renders them **after** the Oddbrain videos due in the next two days are safe. IDT goes out only from finished, checked videos: better to start with three days (15 videos) ready than to run dry.
 4. Two weeks after the first post: look at watch time and views by hour. People stay but views are low: more videos. People leave early: better stories first.
