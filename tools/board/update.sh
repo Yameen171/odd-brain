@@ -14,4 +14,4 @@ python3 tools/board/make.py tools/board/now.json $S/board/index.html $S/appdata 
 cd $S/appdata && git add -A && git commit -qm "Live numbers for the phone app
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01N1CWbdgU8zp14icwDA1Tyu"; git push -q origin appdata && { echo app updated; timeout 40 node /home/user/odd-brain/tools/board/now.cjs fresh $(git rev-parse HEAD) >/dev/null 2>&1 7>&-; }
+Claude-Session: https://claude.ai/code/session_01N1CWbdgU8zp14icwDA1Tyu"; git push -q origin appdata && { echo app updated; [ -z "$1$2$FRESH" ] || timeout 40 node /home/user/odd-brain/tools/board/now.cjs fresh $(git rev-parse HEAD) >/dev/null 2>&1 7>&-; }
