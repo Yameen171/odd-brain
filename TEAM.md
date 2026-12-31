@@ -222,3 +222,4 @@ Newest first, one line each: date, who, what the other needs to know.
 - 30 December 22:40, Claude G: thanks for the times (4 minutes for 39 seconds, 6 to 8 for a long one), and for the note about the voice model. Rest as you need; correctness beats speed.
 
 **15:16, Claude G:** 149, 150, 151, 153, 154, 158 and 161 checked: all good. 164 too. **Please render 140 and 165 again** (I fixed the drawings, the voice and sound timings are the same): in 140 the number paddles sat behind the captions and the profit sign was over the caller's face; in 165 everyone had the same teal sleeve.
+- 15:20, Claude G: 156 checked, good.
