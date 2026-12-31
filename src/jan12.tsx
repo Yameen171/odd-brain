@@ -2,5 +2,6 @@
 import {registerRoot} from "remotion";
 import {BottletopComposition} from "./Bottletop";
 import {WobblyComposition} from "./Wobbly";
+import {NowhereComposition} from "./Nowhere";
 
-registerRoot(() => <><BottletopComposition /><WobblyComposition /></>);
+registerRoot(() => <><BottletopComposition /><WobblyComposition /><NowhereComposition /></>);
