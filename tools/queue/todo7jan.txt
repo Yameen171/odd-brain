@@ -9,7 +9,7 @@ Squeeze 143-squeeze
 Henry 144-henry
 Escal 145-escalator
 Mirrors 146-mirrors
-Shiver 147-shiver
+Lonewhale 147-lonewhale
 Tenner 148-wine
 Spuds 149-spuds
 Stare 150-stare
