@@ -385,7 +385,7 @@ Facts to keep to on 13 January:
 ## 4. Other people
 - [x] Nobody noticed your stain | spotlight effect | spotlight clicks off, crowd on phones
 - [ ] More people, less help | bystander effect (M) | everyone looks at everyone else
-- [ ] Yawning is contagious | contagious yawning | yawn hops from head to head
+- [x] Yawning is contagious | contagious yawning | yawn hops from head to head
 - [ ] You copy people without knowing | chameleon effect (M) | mirror-image café scene
 - [ ] One mistake can make you more likeable | pratfall effect (M) | perfect statue trips, crowd warms
 - [ ] You like it because you've seen it before | mere exposure effect | shy creature moves closer daily
