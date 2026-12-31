@@ -6,3 +6,5 @@ Notes: Killingsworth and Gilbert 2010 (Science): 2,250 people; minds wandering i
 
 Sources:
 - https://news.harvard.edu/gazette/story/2010/11/wandering-mind-not-a-happy-mind/
+
+Sound effects: yes. Checked 31 December: frames, words, sound.
