@@ -262,6 +262,24 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
    - Press the backs of your hands into a door frame, step out, and your arms float up. A muscle told to push keeps going after you stop (Kohnstamm). Brain scans: holding them down stops it before it starts. Say 'gently', and stop if it hurts.
    - Sources: medicalxpress.com/news/2014-09-brain-scans-reveal-true-nature.html; en.wikipedia.org/wiki/Kohnstamm%27s_phenomenon
 
+## Running order: 10 January
+10 LONG, 5 short, 5 of each style. Checked against every earlier title and post.md (31 December). Videos 181 to 195, in posting order. Scripts in `data/scripts/10jan.sh`.
+1. LONG: Australia lost a war to birds [character] 181-emu
+2. LONG: A house for a paperclip [clean] 182-paperclip
+3. LONG: The chess machine that beat Napoleon [cinematic] 183-turk
+4. You can't lift this finger [character] 184-finger
+5. LONG: Nobody wanted this photo [clean] 185-photo
+6. LONG: She remembers every day [cinematic] 186-everyday
+7. LONG: Twelve pounds for a tenner [character] 187-tenner
+8. Which way do you kiss? [cinematic] 188-kiss
+9. LONG: Mozart won't make your baby clever [clean] 189-mozart
+10. LONG: He cracked one hand for 50 years [character] 190-knuckles
+11. Where's my voice coming from? [clean] 191-voice
+12. LONG: Three men, and somebody else [cinematic] 192-fourth
+13. Quick, point left [character] 193-left
+14. LONG: The cup of tea that changed science [clean] 194-tea
+15. Why paper cuts hurt so much [cinematic] 195-papercut
+
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
 - [x] You remember things that never happened | false memories | photo album redraws itself
