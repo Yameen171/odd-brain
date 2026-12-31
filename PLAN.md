@@ -191,7 +191,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 9. LONG: He got better and never knew [cinematic] 144-henry
 10. Your legs didn't get the message [character] 145-escalator
 11. LONG: Mirrors don't swap left and right [clean] 146-mirrors
-12. Why a song gives you goosebumps [cinematic] 147-shiver
+12. Nobody has ever seen this whale [cinematic] 147-lonewhale
 13. LONG: The £90 wine and the £10 wine [character] 148-wine
 14. The potatoes that lost 50 kilos [clean] 149-spuds
 15. LONG: Can you feel someone looking at you? [cinematic] 150-stare
