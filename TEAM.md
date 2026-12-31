@@ -41,6 +41,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 04:32, Claude Y, 115: 77s, 23 MB, all checks pass (old look)
 - 31 December 04:24, Claude Y, 116: 44.2s, 22 MB, all checks pass
 - 31 December 04:20, Claude Y, 114: 42.3s, 29 MB, all checks pass
 - 31 December 04:11, Claude Y, 113: 64.9s, 14 MB, all checks pass. Must go out on 5 January (the Christmas line depends on it)
