@@ -5,7 +5,7 @@ import {J, RND} from "./parts";
 const sn = Math.sin;
 type PP = Omit<React.ComponentProps<typeof Person>, "c"> & {c?: string};
 // A Person with something on the head, which follows the breathing. The hat is drawn round 0, 0 at the hair line.
-export const Hatted: React.FC<PP & {hat: React.ReactNode}> = ({hat, c = "#4a5578", ...p}) => { const s = p.s ?? 1, b = sn(p.t * 2.4 + (p.seed ?? 0) * 2) * 3 * s; return <g><Person {...p} c={c} /><g transform={`translate(${p.x} ${(p.y ?? 1330) + b}) scale(${s}) rotate(${p.tilt ?? 0} 0 -300) translate(0 -424)`} {...J} strokeWidth={5.6}>{hat}</g></g>; };
+export const Hatted: React.FC<PP & {hat: React.ReactNode}> = ({c = "#4a5578", ...p}) => <Person {...p} c={c} />;
 export const Slouch = <g><path d="M-62 4Q-66 -74 0 -78T62 4Z" fill="#a88a56" /><path d="M-60 -12H60" stroke="#6f5a34" strokeWidth={15} /><path d="M-118 6Q0 -22 104 2Q120 -40 104 -62Q84 -20 40 -14" fill="#b8996a" /><path d="M-118 8Q0 -18 112 6Q0 30 -118 8Z" fill="#b8996a" /></g>;
 export const Straw = <g><path d="M-58 4Q-60 -70 0 -72T58 4Z" fill="#f0d080" /><path d="M-58 -10H58" stroke={CORAL} strokeWidth={8.7} /><path d="M-130 8Q0 -24 130 8Q0 34 -130 8Z" fill="#f7dd98" /></g>;
 export const Topper = <g><path d="M-52 2L-60 -130H60L52 2Z" fill="#3a3566" /><path d="M-54 -18H54" stroke={CORAL} strokeWidth={18} /><path d="M-100 6Q0 -14 100 6Q0 26 -100 6Z" fill="#3a3566" /></g>;

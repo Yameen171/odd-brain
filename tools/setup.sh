@@ -27,6 +27,9 @@ get alchaincyf/huashu-art-motion c55891be984aed48fa687809f2e3859382e2cf8d &
 get alchaincyf/huashu-motion eae3d7ff7195b03eba2c386e9c5f163696abc28e &
 get lottiefiles/motion-design-skill d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb &
 get DietrichGebert/ponytail c01848810e995f356b91dfcf5d1d24fa8c5dda67 &
+get remotion-dev/skills 82b4a2d87e24bab5384976b91a8aa2ed3da4162a &
 wait
+# Remotion's own skills, so both Claudes have the same ones whatever is installed on their account
+for k in best-practices captions docs elements markup multimedia render; do cp -r "$R/skills/skills/remotion-$k" "$HOME/.claude/skills/"; done
 cp -r "$R/ponytail/skills/ponytail" "$HOME/.claude/skills/"
 echo ready
