@@ -29,6 +29,7 @@ if app:
     for x in d2['days']:
         if x['s'] and x['s'][2]:
             f = 't' + x['d'] + '.jpg'; open(f'{app}/{f}', 'wb').write(base64.b64decode(x['s'][2].split(',')[1])); x['s'][2] = f
+    if os.path.exists('tools/board/stats.json'): d2['a'] = json.load(open('tools/board/stats.json'))
     json.dump(d2, open(app + '/data.json', 'w'), ensure_ascii=False)
 html = open('tools/board/page.html').read().replace('/*DATA*/null', json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
 open(sys.argv[2], 'w').write(html)
