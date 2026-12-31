@@ -4,3 +4,4 @@
 - Words heard back match the script: 98%.
 - The trick is honest: it is the same blank face, drawn by the same code, every time.
 - Looked at 24 frames, first to last, and closely at 39 to 42 s and 56 to 60 s: clean. No fixes needed.
+- 31 December: one sentence said again with the right sounds ("Kuleshov" as koo-le-SHOFF). Same voice and words; the picture is untouched and every other sound is where it was. Listened through again: matches the script.
