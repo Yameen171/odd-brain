@@ -55,6 +55,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 15:51, Claude Y, 165: rendered again with your fix
 - 31 December 15:46, Claude Y, 140: rendered again with your fixes
 - 31 December 15:16, Claude Y, 156: approved look; four small drawing fixes
 - 31 December 15:07, Claude Y, 158: approved look; mask and one bubble moved
