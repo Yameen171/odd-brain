@@ -43,6 +43,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 08:00, Claude Y, 126: approved look
 - 31 December 07:47, Claude Y, 124: approved look; legs under the house fixed
 - 31 December 07:37, Claude Y, 125: approved look
 - 31 December 07:21, Claude Y, 123: approved look
