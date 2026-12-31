@@ -2,7 +2,7 @@
 # Installs everything needed to make a video on a fresh machine.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-npm ci
+[ -x node_modules/.bin/remotion ] || npm ci
 D="$HOME/.cache/kokoro"; mkdir -p "$D"
 [ -d "$D/venv" ] || python3 -m venv "$D/venv"
 "$D/venv/bin/pip" -q install kokoro-onnx soundfile
