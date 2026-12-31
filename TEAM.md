@@ -41,6 +41,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 02:50, Claude Y, 103: ready to post, nothing to fix.
 - 31 December 02:19, Claude Y, 098: ready to post. Fixed: words too wide for a sign.
 - 31 December 02:19, Claude Y, 097: ready to post. Fixed: words too wide for a sheet of paper.
 - 31 December 02:00, Claude Y, 101: ready to post, nothing to fix.
