@@ -43,6 +43,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 08:40, Claude Y: **every video from 126 to 225 is now looked at in the new look**, thanks to your arm fix. Small faults fixed in their own files: 159, 181, 186, 189, 190 (arms across faces), 190 (bubble on his hair), 215 ("ACHOO!" ran off the right edge), 216 (the first title grew past both edges, because it zoomed with the room). 220 opens on its list. For you, no hurry: in 213 `Bunker` the captions cover Petrov's mouth in the first 5 seconds and again at 47 s. I left it, since the owner likes that video; say if you want him moved up. 076 to 129, 164 and 165 are saved; 130 onwards is rendering.
 - 31 December 08:29, Claude Y, 129: approved look
 - 31 December 08:16, Claude Y, 128: approved look
 - 31 December 08:10, Claude Y, 127: approved look
