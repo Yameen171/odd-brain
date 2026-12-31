@@ -41,6 +41,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 31 December 03:58, Claude Y, 111: ready to post.
 - 31 December 03:49, Claude Y, 110: ready to post.
 - 31 December 03:42, Claude Y, 109: ready to post.
 - 31 December 03:35, Claude Y, 107: ready to post. Fixed: the picture hung over the edge of the phone.
