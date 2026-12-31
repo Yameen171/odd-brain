@@ -1,0 +1,316 @@
+{
+"durasi": 79.4,
+"master": 20,
+"cue": [
+{
+"t": 0,
+"suara": "angin",
+"db": -32.0
+},
+{
+"t": 0.25,
+"suara": "tetes",
+"db": -26.0
+},
+{
+"t": 2.72,
+"suara": "desir",
+"db": -28.0
+},
+{
+"t": 3.96,
+"suara": "tetes",
+"db": -25.0
+},
+{
+"t": 4.9,
+"suara": "naik",
+"db": -31.0
+},
+{
+"t": 5.3,
+"suara": "angin",
+"db": -30.0
+},
+{
+"t": 10.17,
+"suara": "hirup",
+"db": -27.0
+},
+{
+"t": 10.47,
+"suara": "hirup",
+"db": -26.0
+},
+{
+"t": 12.96,
+"suara": "langkah",
+"db": -28.0
+},
+{
+"t": 13.68,
+"suara": "langkah",
+"db": -28.0
+},
+{
+"t": 14.4,
+"suara": "langkah",
+"db": -28.0
+},
+{
+"t": 15.12,
+"suara": "langkah",
+"db": -28.0
+},
+{
+"t": 15.74,
+"suara": "swell",
+"db": -30.0
+},
+{
+"t": 15.84,
+"suara": "langkah",
+"db": -28.0
+},
+{
+"t": 16.56,
+"suara": "langkah",
+"db": -28.0
+},
+{
+"t": 18.02,
+"suara": "langkah",
+"db": -28.0
+},
+{
+"t": 18.62,
+"suara": "langkah",
+"db": -28.0
+},
+{
+"t": 20.76,
+"suara": "desir",
+"db": -28.0
+},
+{
+"t": 21.46,
+"suara": "tik",
+"db": -28.0
+},
+{
+"t": 22.91,
+"suara": "kunyah",
+"db": -36.0
+},
+{
+"t": 28.29,
+"suara": "whoosh-pendek",
+"db": -31.0
+},
+{
+"t": 28.59,
+"suara": "langkah",
+"db": -27.0
+},
+{
+"t": 29.19,
+"suara": "langkah",
+"db": -28.0
+},
+{
+"t": 30.88,
+"suara": "naik",
+"db": -30.0
+},
+{
+"t": 32.56,
+"suara": "hantam",
+"db": -29.0
+},
+{
+"t": 37.79,
+"suara": "whoosh-pendek",
+"db": -30.0
+},
+{
+"t": 38.14,
+"suara": "ketuk",
+"db": -34.0
+},
+{
+"t": 38.36,
+"suara": "ketuk",
+"db": -34.0
+},
+{
+"t": 38.58,
+"suara": "ketuk",
+"db": -34.0
+},
+{
+"t": 38.98,
+"suara": "whoosh-pendek",
+"db": -30.0
+},
+{
+"t": 41.14,
+"suara": "kayu",
+"db": -28.0
+},
+{
+"t": 43.84,
+"suara": "tik",
+"db": -27.0
+},
+{
+"t": 44.24,
+"suara": "burung",
+"db": -30.0
+},
+{
+"t": 44.44,
+"suara": "tik",
+"db": -27.0
+},
+{
+"t": 45.04,
+"suara": "tik",
+"db": -27.0
+},
+{
+"t": 45.57,
+"suara": "langkah",
+"db": -29.0
+},
+{
+"t": 46.17,
+"suara": "langkah",
+"db": -29.0
+},
+{
+"t": 48.58,
+"suara": "swell",
+"db": -29.0
+},
+{
+"t": 50.89,
+"suara": "langkah",
+"db": -26.0
+},
+{
+"t": 51.31,
+"suara": "langkah",
+"db": -26.0
+},
+{
+"t": 51.73,
+"suara": "langkah",
+"db": -26.0
+},
+{
+"t": 53.34,
+"suara": "whoosh-pendek",
+"db": -29.0
+},
+{
+"t": 55.2,
+"suara": "pop",
+"db": -28.0
+},
+{
+"t": 56.9,
+"suara": "pop",
+"db": -28.0
+},
+{
+"t": 59.3,
+"suara": "hantam",
+"db": -24.0
+},
+{
+"t": 60.72,
+"suara": "desis",
+"db": -29.0
+},
+{
+"t": 61.52,
+"suara": "desis",
+"db": -30.0
+},
+{
+"t": 62.12,
+"suara": "tetes",
+"db": -26.0
+},
+{
+"t": 62.59,
+"suara": "ding",
+"db": -30.0
+},
+{
+"t": 63.84,
+"suara": "genggam",
+"db": -30.0
+},
+{
+"t": 66.5,
+"suara": "bip",
+"db": -34.0
+},
+{
+"t": 68.42,
+"suara": "kayu",
+"db": -29.0
+},
+{
+"t": 70.43,
+"suara": "whoosh",
+"db": -30.0
+},
+{
+"t": 70.88,
+"suara": "angin",
+"db": -31.0
+},
+{
+"t": 70.98,
+"suara": "langkah",
+"db": -29.0
+},
+{
+"t": 71.58,
+"suara": "langkah",
+"db": -30.0
+},
+{
+"t": 72.18,
+"suara": "langkah",
+"db": -31.0
+},
+{
+"t": 72.78,
+"suara": "langkah",
+"db": -32.0
+},
+{
+"t": 73.57,
+"suara": "naik",
+"db": -31.0
+},
+{
+"t": 76.7,
+"suara": "desir",
+"db": -28.0
+},
+{
+"t": 77.5,
+"suara": "hantam",
+"db": -26.0
+},
+{
+"t": 78.2,
+"suara": "tetes",
+"db": -24.0
+}
+]
+}
