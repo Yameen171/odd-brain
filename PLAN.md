@@ -355,7 +355,7 @@ Facts to keep to on 13 January:
 - [ ] Googling it makes you forget it | digital amnesia (M) | brain hands boxes to a phone
 - [x] A smell just threw you back ten years | odour and memory | scent trail pulls him through a time tunnel
 - [ ] Your brain edits a memory each time you open it | reconsolidation | video editor cutting old film
-- [ ] Why you can't remember being a baby | childhood amnesia | library with an empty first shelf
+- [x] Why you can't remember being a baby | childhood amnesia | library with an empty first shelf
 - [ ] Cramming feels like it works | spacing effect | bucket with a hole vs slow drip
 
 ## 2. Your eyes are lying

@@ -33,3 +33,4 @@ id,topic,posted_utc,seconds,hook_type,viewer_does,ending,style
 032,the,2026-12-31T10:15,31,A or B,picks a sign,pick one,clean
 033,yawn,2026-12-31T11:07,31,dare,tries not to yawn,question,character
 034,clock,2026-12-31T11:56,64,test,looks at a clock and a mirror,question,clean
+035,baby,2026-12-31T12:46,67,question,remembers their first memory,ring someone,cinematic
