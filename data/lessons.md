@@ -39,3 +39,9 @@ Share still watching, average of all 15: 71% at 1 second, 44% at 3 seconds. **Mo
 1. The puzzle, choice or strange picture is on screen and moving in the first frame. No "I'm going to", no greeting, no rules first.
 2. Say the hook in under 2 seconds, and change the picture before second 3.
 3. Long ones: open a second, bigger question before answering the first, by second 15, and add a fresh twist around 25 and 40 seconds.
+
+## 31 December, 10:25: who actually sees the TikToks
+- The 15 of 29 December were shown almost only on For You (93 to 100%), and 0 to 2% of viewers were followers. The followers are mostly in Pakistan (43%) and South Africa (10%); 0.3% are in the UK. So the 44,000 followers give us nothing, and "followers most active 13:00 to 17:00" says little about our real viewers.
+- The biggest viewer country was Bulgaria (6% to 77% a video), then small EU countries; the UK was mostly under 10%. Only 001, posted at 03:50, was mainly UK and Ireland. English stories to people who mostly do not speak English at home would explain part of the early leaving. Not proven: country data for 30 December arrives late, so check again tomorrow.
+- Likely causes to test, one at a time: the account's region, the posts coming through Windsor's servers, no UK signal in the caption. First test: the owner posts one finished video from their own phone in the UK; compare its countries at 48 hours.
+- 031 (New Year) had 1,047 views after 3 hours, the best so far, with 4% from search: a story tied to the day. Try one timely idea a day.
