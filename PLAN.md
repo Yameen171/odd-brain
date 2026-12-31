@@ -361,7 +361,7 @@ Facts to keep to on 13 January:
 ## 2. Your eyes are lying
 - [x] You have a hole in your vision right now | blind spot | viewer test with a dot that vanishes
 - [x] You can miss a gorilla | inattentional blindness | huge odd thing strolls behind the action
-- [ ] The whole room changed and you didn't notice | change blindness | background swaps, then a reveal
+- [x] The whole room changed and you didn't notice | change blindness | background swaps, then a reveal
 - [x] Why you see faces in plug sockets | pareidolia | house, car and socket all pull faces
 - [x] The first tick of a clock lasts too long | stopped-clock illusion | second hand freezes and sweats
 - [x] These two greys are the same | brightness contrast | strip slides across to prove it
