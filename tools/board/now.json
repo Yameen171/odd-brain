@@ -4,8 +4,8 @@
   "13": "He Hid a Spire Inside His Skyscraper",
   "14": "He Wished for the Worst Storm Ever"
  },
- "g": "Story 15 is drawn (a 2,000-year-old computer, for 13 January). Next: the 15 TikToks for Tuesday 12 January.",
- "y": "Turning drawn videos into finished ones: 104 to 111 done, carrying on up to 210.",
+ "g": "Adding videos you can watch, story swiping and this Team page to the app.",
+ "y": "Turning drawn TikToks into finished videos: up to number 113 done.",
  "needs": [],
  "steps": [
   [
@@ -68,5 +68,14 @@
    "Reminder before the Windsor trial ends",
    0
   ]
+ ],
+ "gn": [
+  "Draw the 15 TikToks for Tuesday 12 January",
+  "Check Claude Y's newest videos",
+  "Post the first TikTok at 07:20"
+ ],
+ "yn": [
+  "Number 114 onwards, in posting order",
+  "Then every drawn TikTok up to 11 January"
  ]
 }
