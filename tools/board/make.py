@@ -78,6 +78,7 @@ for r in csv.DictReader(open('second/plan.csv')):
     st = 'posted' if z.get('status', '').startswith('POSTED') else 'ready' if f and os.path.exists(f + '/video.mp4') else 'drawn' if f and os.path.exists(f + '/voice.wav') else 'planned'
     iv.append([z.get('posted', '')[11:16], r['title'], st, f"v/i{r['number']}.mp4" if 'i' + r['number'] in live else '', z.get('posted', '')[:10]])
 data['idt'] = {'on': bool(re.search(r'^ON\b', open('SECOND.md').read(), re.M)), 'start': now.get('idtStart', ''), 'slots': '12:30 15:00 17:30 19:30 21:30'.split(), 'v': iv, 'a': json.load(open('second/stats.json')) if os.path.exists('second/stats.json') else None}
+lv = os.path.expanduser('~/.config/oddbrain/live.json'); data['live'] = json.load(open(lv)) if os.path.exists(lv) else None  # the live line (now.cjs), for a phone that has only just opened
 app = sys.argv[3] if len(sys.argv) > 3 else ''  # folder for the app's data: data.json and small thumbnails
 if app:
     os.makedirs(app, exist_ok=True); d2 = json.loads(json.dumps(data))
