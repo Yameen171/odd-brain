@@ -49,3 +49,6 @@ Share still watching, average of all 15: 71% at 1 second, 44% at 3 seconds. **Mo
 ## 31 December, 14:40: three hooks per script (from the owner's video)
 - From the next new scripts (14 January on): write three different first lines with a first picture each, note all three in `post.md`, record the strongest. Judge it by the share still watching at 3 seconds.
 - When looking for topics, look for outliers: videos at least twice their own channel's usual views. A big channel's normal video proves nothing.
+
+## 31 December, 15:11: first breakout list (`data/outliers.csv`)
+595 videos found, 233 at least 3 times their channel's usual. Short "why does your body do this" questions and odd true history in cartoon form come up most. To check for 14 January on (facts and repeats first): why there is always room for pudding, what happens to swallowed gum, the metal gaps in bridges, the rat that kept pressing the button, the canary that saved miners, the bear in the Polish army, Switzerland walking into Liechtenstein by mistake, the day Pepsi got warships, where the & sign came from.
