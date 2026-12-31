@@ -336,13 +336,13 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 
 Facts to keep to on 13 January:
 - 226 Reg Spiers, javelin thrower, October 1964, Heathrow to Perth, about 63 hours; his friend John McSorley built the crate. Brian Robson copied him from Australia in 1965. Leave out the exact date and the label (sources clash).
-- 228 Hiroo Onoda, Lubang, until March 1974; Norio Suzuki went looking for "Lieutenant Onoda, a panda and the abominable snowman"; his old commander, now a bookseller, flew out to read him the order. Do not make him a hero: local people were killed. Find a solid source for the number or say "local people died".
-- 229 Charles Millar's will, Toronto, 1926 to 1936; four families tied with nine children each. The payout is given as 100,000 or 110,000 dollars: say "over 100,000" only if a solid source agrees. Be kind to the families.
+- 228 Hiroo Onoda, Lubang, until March 1974; Norio Suzuki went looking for "Lieutenant Onoda, a panda and the abominable snowman"; his old commander, now a bookseller, flew out to read him the order. Do not make him a hero: local people were killed. Time and SBS: he and his men are suspected of killing about 30 local people. Say it plainly.
+- 229 Charles Millar's will, Toronto, 1926 to 1936; four families tied with nine children each. Payout: 125,000 dollars each (Snopes, Spacing Toronto); others say 100,000 or 110,000, so say "a fortune, around 125,000 dollars by most accounts". Be kind to the families.
 - 231 Poon Lim, SS Benlomond, 23 November 1942 to 5 April 1943, rescued off Brazil. Check the shark in a solid source or leave it out.
 - 232 Larry Walters, 2 July 1982, 42 balloons, about 16,000 feet, power lines, 1,500 dollar fine. Flight time is disputed: leave it out.
 - 234 Juliane Koepcke, 17, 24 December 1971, about 3,000 metres, 91 of 92 died, her mother among them: gentle, no jokes. Say "about 11 days". Lightning as the cause is not certain.
 - 235 Mariner 1, July 1962: a missing overbar, not a hyphen (NASA), and it only mattered because the radar link also failed. Mariner 2 reached Venus.
-- 237 Mehran Karimi Nasseri, Terminal 1, August 1988 to July 2006, died at the airport in November 2022. "He refused to sign his papers" needs a source first. Kind, never mocking.
+- 237 Mehran Karimi Nasseri, Terminal 1, August 1988 to July 2006, died at the airport in November 2022. Cabinet magazine and Snopes: his airport name "Sir, Alfred" came from the first line of a letter (great twist). "He refused to sign his papers" still needs a solid source. Kind, never mocking.
 - 238 Roy Sullivan, 1942 to 1977, Guinness record; the strikes were not independently seen, so say "he was recorded as". Do not mention how he died.
 - 240 Wow! signal, August 1977, 72 seconds, never heard again; the hydrogen cloud idea (2024) is a possibility, not an answer.
 
