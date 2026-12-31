@@ -1,0 +1,2 @@
+# Test: "Could You Steal the Mona Lisa?" (31 December, 32 s, not posted)
+New look (src/could/style.tsx): thick uneven ink, shading made of lines, a yellow-raincoat hero among muted people, a score sign in the corner. Voice: George, tempo 0.88 (tools/george.py). Facts as in videos/story-03-monalisa/post.md. Shown to the owner; nothing changes until they say so. Took about 25 minutes to write and draw and 12 minutes to render while busy.
