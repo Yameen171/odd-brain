@@ -291,12 +291,30 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 7. LONG: The girls who fooled Conan Doyle [cinematic] 202-fairies
 8. Stand on one leg [character] 203-oneleg
 9. LONG: Britain lost eleven days [clean] 204-elevendays
-10. The light that's never gone out [cinematic] 205-bulb
+10. The light bulb from 1901 [cinematic] 205-bulb
 11. LONG: Who told you carrots help you see? [character] 206-carrots
 12. LONG: The rubbish glue [clean] 207-postit
 13. LONG: They dreamt a game they'd forgotten [cinematic] 208-blocks
 14. LONG: The army made of balloons [character] 209-balloon
 15. Why wheels spin backwards [clean] 210-wheels
+
+## Running order: 12 January
+10 LONG, 5 short, 5 of each style. Scripts in `data/scripts/12jan.sh`, posting order. 211 to 216 Claude G, 217 to 225 Claude Y.
+1. LONG: The day Sweden changed sides [character] 211-sweden
+2. Can you see 12 dots? [clean] 212-dots
+3. LONG: The man who didn't press the button [cinematic] 213-petrov
+4. LONG: Nobody's ever held these cards [clean] 214-shuffle
+5. Why the sun makes you sneeze [character] 215-achoo
+6. LONG: The man who broke into your TV [cinematic] 216-hijack
+7. LONG: Everybody won a million [character] 217-bottletop
+8. Make your pencil go soft [clean] 218-wobbly
+9. LONG: The island that wasn't there [cinematic] 219-nowhere
+10. LONG: How they catch made-up numbers [clean] 220-firstdigit
+11. Which eye's the boss? [character] 221-bosseye
+12. LONG: She was on all three ships [cinematic] 222-jessop
+13. LONG: The chicken with no head [character] 223-headless
+14. You've never seen black [cinematic] 224-darkgrey
+15. LONG: The new road that made it worse [clean] 225-shortcut
 
 ## 1. Memory glitches
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble

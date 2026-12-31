@@ -7,11 +7,11 @@
 # Only totals and Oddbrain's own public videos are written: no ids, no private videos.
 import sys, json, csv, re, os, glob, datetime
 os.chdir(os.path.join(os.path.dirname(__file__), '../..'))
-tt = fo = yt = sub = None; watch = {}; when = ''
+tt = fo = yt = sub = None; watch = {}; when = ''; age = [0]
 def rows(x):
     if isinstance(x, str):
         if x.startswith('{"status":"done","data":['):
-            try: yield json.loads(x)['data']
+            try: r = json.loads(x); age.append(max([0, *(r.get('cache_age') or {}).values()])); yield r['data']
             except ValueError: pass
     elif isinstance(x, dict):
         for v in x.values(): yield from rows(v)
@@ -22,13 +22,14 @@ for l in open(sys.argv[1]):
     j = json.loads(l)
     for d in rows(j.get('message', j)):
         if not d: continue
-        if 'video_views_count' in d[0] and 'video_full_watched_rate' in d[0] and 'video_create_datetime' in d[0]: tt = d; when = j.get('timestamp', '')
+        if 'video_views_count' in d[0] and 'video_full_watched_rate' in d[0] and 'video_create_datetime' in d[0]: tt = d; when = (datetime.datetime.fromisoformat(j['timestamp'][:19]) - datetime.timedelta(seconds=age[-1])).isoformat()
         elif 'total_followers_count' in d[0]: fo = d[-1]['total_followers_count']
         elif 'subscriber_count' in d[0]: sub = d[-1]['subscriber_count'] or sub
         elif 'average_view_duration' in d[0] and 'video' in d[0]: watch = {r['video']: r for r in d}
         elif 'video_view_count' in d[0] and 'privacy_status' in d[0]: yt = d
 if not tt: sys.exit('no TikTok numbers in that session yet')
 info = {r['id']: r for r in csv.DictReader(open('data/videos.csv'))}; old = json.load(open('tools/board/stats.json')) if os.path.exists('tools/board/stats.json') else {}
+if when[:16] < old.get('at', '')[:16]: sys.exit('Windsor only had an older copy, from ' + when[:16] + ': kept the numbers from ' + old['at'][:16])
 name = lambda n: re.sub(r'\s*\([^)]*\)$', '', open(glob.glob(f'videos/{n}-*/post.md')[0]).readline().lstrip('# ').strip())
 M = lambda s: datetime.datetime.fromisoformat(s[:16]); got = {v[0]: v for v in old.get('v', [])}; new = []
 for r in tt:
