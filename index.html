@@ -44,7 +44,7 @@ ol,ul{list-style:none;margin:0;padding:0}
 nav{position:fixed;inset:auto 0 0;background:var(--card);border-top:2px solid var(--line);padding:0 0 env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(4,1fr);z-index:5}
 nav button{border:0;background:none;color:var(--soft);font:700 14px/1.2 Poppins,system-ui,sans-serif;min-height:62px;display:grid;place-items:center;align-content:center;gap:3px;cursor:pointer}nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 nav button[aria-current=page]{color:var(--ink)}nav button[aria-current=page] svg{fill:var(--yel);stroke:#1d1238}
-#get{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px 16px;margin-top:20px}#get b{font-weight:800;font-size:18px}#get p{margin:4px 0 0}#get button{margin-top:10px;min-height:46px;padding:0 20px;border:0;border-radius:14px;background:var(--yel);color:#1d1238;font:700 16px Poppins,system-ui,sans-serif;cursor:pointer}
+#get,#bell{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px 16px;margin-top:20px}#get b,#bell b{font-weight:800;font-size:18px}#get p,#bell p{margin:4px 0 0}#bell textarea{display:block;width:100%;height:84px;margin-top:10px;padding:8px 10px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--soft);font:13px/1.4 ui-monospace,monospace;resize:none}#get button,#bell button{margin-top:10px;min-height:46px;padding:0 20px;border:0;border-radius:14px;background:var(--yel);color:#1d1238;font:700 16px Poppins,system-ui,sans-serif;cursor:pointer}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}@media(min-width:640px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .tiles div{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px 14px}.tiles b{display:block;font-size:26px;line-height:1.15;font-weight:800}.tiles span{font-size:14px;color:var(--soft);line-height:1.35;display:block}
 .note{font-size:14px;color:var(--soft);margin:-6px 0 12px}
@@ -62,6 +62,7 @@ header.sm #big,header.sm #say{display:none}header.sm{padding-bottom:18px}
 <main><div class="w">
 <section id="p-today"><div id="need" class="need"></div>
 <div id="get" hidden><b>Put Oddbrain on your home screen</b><p id="how"></p><button type="button" id="inst" hidden>Install</button></div>
+<div id="bell" hidden><b id="bt"></b><p id="bp" role="status"></p><textarea id="bc" readonly aria-label="Your notification code" hidden></textarea><button type="button" id="bb"></button></div>
 <h2>Working on now</h2><div class="two" id="who"></div>
 <h2>Next up</h2><ol class="list" id="next"></ol></section>
 <section id="p-plan" hidden><h2>Day by day</h2><div id="days"></div>
@@ -118,5 +119,18 @@ document.querySelector('nav').addEventListener('click',v=>{const b=v.target.clos
 const app=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
 if(!app){const ios=/iPhone|iPad/.test(navigator.userAgent);$('how').textContent=ios?'Tap the Share button, then "Add to Home Screen".':'Open your browser menu, then tap "Add to Home screen" or "Install app".';$('get').hidden=false;
 addEventListener('beforeinstallprompt',v=>{v.preventDefault();$('inst').hidden=false;$('how').textContent='It opens full screen, like any other app.';$('inst').onclick=async()=>{await v.prompt();$('inst').hidden=true}});addEventListener('appinstalled',()=>{$('get').hidden=true})}
-if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
+// notifications: the phone gives a code, which the owner pastes to Claude G once
+const KEY='BCx0yIne4-drQbLFJlS_OcaaAF8hDrjG9rmN5Qb71z8cM4XgS1rJLdGnvEIYR3dtuGnb7KOEGUQkOGiicryjArE',bell=(t,p,b,f,c)=>{$('bell').hidden=false;$('bt').textContent=t;$('bp').textContent=p;$('bb').hidden=!b;$('bb').textContent=b||'';$('bb').onclick=f||null;$('bc').hidden=!c;$('bc').value=c||''};
+const keep=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch{return null}};
+const code=s=>{const c='OB1.'+btoa(JSON.stringify(s)).replace(/=+$/,'');bell('One last step','Copy this code and send it to Claude G in your chat. You only do this once.','Copy code',async()=>{try{await navigator.clipboard.writeText(c)}catch{$('bc').focus();$('bc').select();document.execCommand('copy')}$('bb').textContent='Copied. Now paste it to Claude G'},c)};
+const ask=async R=>{try{if(await Notification.requestPermission()!=='granted'){no();return}bell('Turning on...','This takes a few seconds.');const k=Uint8Array.from(atob(KEY.replace(/-/g,'+').replace(/_/g,'/')),x=>x.charCodeAt(0));code(await R.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:k}))}catch(x){bell('That did not work','Check your connection and try again. If it keeps happening, tell Claude G: '+(x&&x.name||'error')+'.','Try again',()=>ask(R))}};
+const no=()=>bell('Notifications are blocked','Open your phone settings, find Oddbrain, allow notifications, then open this app again.');
+const bells=async R=>{if(!('Notification'in window)||!R.pushManager){if(app)bell('Notifications need a newer phone version','Update your phone software, then open this app again.');return}
+if(Notification.permission==='denied')return no();const s=await R.pushManager.getSubscription();
+if(s&&keep('obp')===s.endpoint){$('bell').hidden=true;return}if(s&&Notification.permission==='granted')return code(s);
+bell('Get notifications from Oddbrain','When a video goes up, and when Claude needs you.','Turn on notifications',()=>ask(R))};
+if('serviceWorker'in navigator){navigator.serviceWorker.register('sw.js');navigator.serviceWorker.ready.then(R=>{const go=()=>bells(R).catch(()=>{});if(app||!/iPhone|iPad/.test(navigator.userAgent))go();
+// the first notification that arrives proves the code was received, so the card goes away
+navigator.serviceWorker.addEventListener('message',async v=>{if(v.data==='got'){const s=await R.pushManager.getSubscription();if(s)keep('obp',s.endpoint);go();load()}});
+caches.match('got').then(async g=>{if(g){const s=await R.pushManager.getSubscription();if(s&&await g.text()===s.endpoint){keep('obp',s.endpoint);go()}}}).catch(()=>{})})}
 }</script></body></html>
