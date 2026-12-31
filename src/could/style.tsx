@@ -4,16 +4,16 @@ import {P, ik, pop} from "../kit";
 // among muted people. Our own hero: a kid in a yellow raincoat. Everything is drawn here, wide 1920x1080.
 export const K = "#15121f", YEL = "#ffc52e", SKIN = "#e9b48c", R = {strokeLinecap: "round", strokeLinejoin: "round"} as const, sn = Math.sin;
 export const O = (w = 9) => ({stroke: K, strokeWidth: w, ...R});
-// Hand-drawn edges. b redraws the line a few times a second, so it lives like ink on paper.
-export const Inks: React.FC<{t: number}> = ({t}) => { const b = Math.floor(t * 6) % 3; return <defs>
-  <filter id="wob" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves={3} seed={4 + b} result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale={11} xChannelSelector="R" yChannelSelector="G" /></filter>
+// Hand-drawn edges. The line never redraws itself (the owner, 31 December: "why is the character vibrating"): only the acting moves.
+export const Inks: React.FC = () => <defs>
+  <filter id="wob" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves={3} seed={4} result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale={11} xChannelSelector="R" yChannelSelector="G" /></filter>
   <filter id="wob2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves={3} seed={9} result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale={13} xChannelSelector="R" yChannelSelector="G" /></filter>
   <pattern id="ha" width={13} height={13} patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><path d="M0 4H13" stroke={K} strokeWidth={4} /></pattern>
   <pattern id="hb" width={17} height={17} patternUnits="userSpaceOnUse" patternTransform="rotate(-8)"><path d="M0 6H17" stroke={K} strokeWidth={3.4} /></pattern>
   <pattern id="en" width={400} height={11} patternUnits="userSpaceOnUse"><path d="M0 5Q100 2 200 5T400 5" stroke={K} strokeWidth={2.2} fill="none" /></pattern>
   <pattern id="wd" width={300} height={26} patternUnits="userSpaceOnUse"><path d="M0 4Q80 0 150 5T300 4M40 17Q120 13 230 18" stroke={K} strokeWidth={2.6} fill="none" /></pattern>
   <radialGradient id="vg" cx="0.5" cy="0.45" r="0.75"><stop offset="0.55" stopColor="#0c0718" stopOpacity={0} /><stop offset="1" stopColor="#0c0718" stopOpacity={0.62} /></radialGradient>
-  <radialGradient id="wm"><stop offset="0" stopColor="#ffe6a8" stopOpacity={0.75} /><stop offset="1" stopColor="#ffd27a" stopOpacity={0} /></radialGradient></defs>; };
+  <radialGradient id="wm"><stop offset="0" stopColor="#ffe6a8" stopOpacity={0.75} /><stop offset="1" stopColor="#ffd27a" stopOpacity={0} /></radialGradient></defs>;
 export const Vig: React.FC = () => <rect width={1920} height={1080} fill="url(#vg)" />;
 export const Eng: React.FC<{o?: number; y?: number; h?: number}> = ({o = 0.16, y = -200, h = 1500}) => <rect x={-400} y={y} width={2800} height={h} fill="url(#en)" opacity={o} />;
 export type Mood = {smile?: number; open?: number; brow?: number; angry?: number; lids?: number; wide?: number; teeth?: number};
