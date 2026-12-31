@@ -7,3 +7,4 @@ Notes: Fisher, Muriel Bristol and William Roach, about 1920. 1 in 70 is right fo
 Sources:
 - https://en.wikipedia.org/wiki/Muriel_Bristol
 - https://en.wikipedia.org/wiki/Lady_tasting_tea
+- https://www.sciencehistory.org/stories/magazine/ronald-fisher-a-bad-cup-of-tea-and-the-birth-of-modern-statistics/
