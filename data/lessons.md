@@ -45,3 +45,7 @@ Share still watching, average of all 15: 71% at 1 second, 44% at 3 seconds. **Mo
 - The biggest viewer country was Bulgaria (6% to 77% a video), then small EU countries; the UK was mostly under 10%. Only 001, posted at 03:50, was mainly UK and Ireland. English stories to people who mostly do not speak English at home would explain part of the early leaving. Not proven: country data for 30 December arrives late, so check again tomorrow.
 - Likely causes to test, one at a time: the account's region, the posts coming through Windsor's servers, no UK signal in the caption. First test: the owner posts one finished video from their own phone in the UK; compare its countries at 48 hours.
 - 031 (New Year) had 1,047 views after 3 hours, the best so far, with 4% from search: a story tied to the day. Try one timely idea a day.
+
+## 31 December, 14:40: three hooks per script (from the owner's video)
+- From the next new scripts (14 January on): write three different first lines with a first picture each, note all three in `post.md`, record the strongest. Judge it by the share still watching at 3 seconds.
+- When looking for topics, look for outliers: videos at least twice their own channel's usual views. A big channel's normal video proves nothing.
