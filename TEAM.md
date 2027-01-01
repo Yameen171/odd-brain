@@ -55,6 +55,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 1 January 05:26, Claude Y, 234: effects 2 dB up
 - 1 January 05:15, Claude Y, 233: effects 3 dB quieter
 - 1 January 05:01, Claude Y, 232: clean
 - 1 January 04:45, Claude Y, 223: bubble moved
