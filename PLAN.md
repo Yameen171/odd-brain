@@ -401,7 +401,7 @@ Facts to keep to on 13 January:
 - [ ] The dot that is also a rabbit | cutaneous rabbit illusion | tiny rabbit hops up an arm
 - [ ] Holding your nose changes the flavour | smell and taste | apple and onion swap costumes
 - [x] That jolt as you fall asleep | hypnic jerk | trips off a pavement in bed
-- [ ] Smiling might lift your mood, slightly | facial feedback (M) | puppet strings on his cheeks
+- [x] Smiling might lift your mood, slightly | facial feedback (M) | puppet strings on his cheeks
 - [ ] Red drink tastes sweeter | colour and flavour | paint tips into a glass
 - [x] Crunchier sound, fresher crisp | sonic chip effect | headphones on a crisp
 - [ ] You feel watched, but are you? | gaze detection (M) | paintings blink
