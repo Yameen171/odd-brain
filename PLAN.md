@@ -350,7 +350,7 @@ Facts to keep to on 13 January:
 - [x] You walk into a room and forget why | doorway effect (M) | key falls out of a thought bubble
 - [x] You remember things that never happened | false memories | photo album redraws itself
 - [ ] Why you can't forget unfinished tasks | Zeigarnik effect (M) | sticky notes chase him down the street
-- [ ] The word is on the tip of your tongue | tip-of-the-tongue state | fishing for a word that keeps slipping the hook
+- [x] The word is on the tip of your tongue | tip-of-the-tongue state | fishing for a word that keeps slipping the hook
 - [ ] You only remember the start and the end | serial position effect | train whose middle carriages fade
 - [ ] Googling it makes you forget it | digital amnesia (M) | brain hands boxes to a phone
 - [x] A smell just threw you back ten years | odour and memory | scent trail pulls him through a time tunnel
