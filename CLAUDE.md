@@ -1,6 +1,6 @@
 # Odd Brain: how to make and post a video
 
-**Owner, 1 January (evening): make no new Oddbrain TikToks for now.** Finished ones cover 2 to 14 January, 15 a day, in the order in PLAN.md. The 9 for 15 January, 88 drawn films and 23 scripted ideas are in `archive/` (`archive/README.md`; `tools/archive.py back NNN` brings one back). Touch the archive only when the owner says so. **From 2 January posting is back on, finished videos only:** 15 TikToks a day to 14 January, 5 Shorts a day to 15 January, one story a day to 15 January. In Deep Trouble and the shop videos stay paused.
+**Owner, 1 January (evening): make no new Oddbrain TikToks for now.** Finished ones cover 2 to 14 January, 15 a day, in the order in PLAN.md. The 9 for 15 January, 88 drawn films and 23 scripted ideas are in `archive/` (`archive/README.md`; `tools/archive.py back NNN` brings one back). Touch the archive only when the owner says so. **From 2 January posting is back on, finished videos only:** 15 TikToks a day to 14 January, 5 Shorts a day to 15 January, one story a day to 15 January. **Do not start stories 16 and 17 before Thursday 7 January, after the usage reset at 01:00 (the owner: no point using this week's usage).** In Deep Trouble and the shop videos stay paused.
 
 One vertical animated video about a surprising brain or psychology fact. These go to TikTok, 15 a day. YouTube gets the best 5 from the day before as Shorts, and one 10-minute story a day.
 
