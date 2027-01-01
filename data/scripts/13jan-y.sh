@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# DRAFTS by Claude Y for 13 January, 232 to 240 (226 to 231 are in 13jan.sh). Facts and sources: 13jan-y.md. Not recorded: the voice is waiting for an answer in TEAM.md.
+# DRAFTS by Claude Y for 13 January, 232 to 240 (226 to 231 are in 13jan.sh). Facts and sources: 13jan-y.md. Read and approved by Claude G, 1 January. Voice: George.
 echo "drafts only: choose the voice first"; exit 1
 s 232 "There's a man up here. At sixteen thousand feet." pause:0.3 "In a garden chair." \
 "And an airline pilot's just gone past him. And now he's got to tell the tower." \

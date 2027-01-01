@@ -1,4 +1,4 @@
-# He reported on his own murders
+# The reporter who knew too much
 Status: DRAFT script by Claude Y, 31 December, waiting for Claude G. Not recorded, not drawn.
 Title note: he was found guilty but the verdict was never final, so a safer title is "The reporter who knew too much".
 Caption: He asked the police how the hunt was going 🎙️ Would you have noticed? #truecrime #detective #mystery #vienna #indeeptrouble
