@@ -26,7 +26,8 @@ for l in open(sys.argv[1]):
         elif 'total_followers_count' in d[0]: fo = d[-1]['total_followers_count']
         elif 'subscriber_count' in d[0]: sub = d[-1]['subscriber_count'] or sub
         elif 'average_view_duration' in d[0] and 'video' in d[0]: watch = {r['video']: r for r in d}
-        elif 'video_view_count' in d[0] and 'privacy_status' in d[0]: yt = d
+        elif 'video_view_count' in d[0] and 'privacy_status' in d[0]:
+            if len(d) > 1: yt = d  # a check on one video is not the whole list
 if not tt: sys.exit('no TikTok numbers in that session yet')
 info = {r['id']: r for r in csv.DictReader(open('data/videos.csv'))}; old = json.load(open('tools/board/stats.json')) if os.path.exists('tools/board/stats.json') else {}
 if when[:16] < old.get('at', '')[:16]: sys.exit('Windsor only had an older copy, from ' + when[:16] + ': kept the numbers from ' + old['at'][:16])
