@@ -7,3 +7,5 @@ Notes: Kahneman, Knetsch and Thaler 1990: people given a mug wanted roughly $7 t
 Sources:
 - https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_et_al_1990_Experimental_tests.pdf
 - https://en.wikipedia.org/wiki/Endowment_effect
+
+Posted: 1 January 2027, 15:22 UK. https://www.tiktok.com/@odddbrain/video/7725859947845520679
