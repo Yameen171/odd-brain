@@ -1,4 +1,5 @@
 # The captain who spotted him
+Status: drawn by Claude Y, 1 January, with its eerie sound (`night.json`); waiting to render, then for Claude G to review.
 Caption: The whole world knew, except him 🚢 Would you have kept quiet? #truecrime #crippen #history #detective #indeeptrouble
 
 Hooks: (1, used) "There is a wanted man on this ship. The captain knows it. And for more than a week, he has to pretend that he doesn't." (2) "A safety pin gave them away." (3) "He was the first killer caught through the air."

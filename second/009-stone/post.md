@@ -1,4 +1,5 @@
 # It was not a stone
+Status: drawn by Claude Y, 1 January, with its eerie sound (`night.json`); waiting to render, then for Claude G to review.
 Caption: He said they'd never find a trace 🔍 What would you have missed? #truecrime #detective #forensics #history #indeeptrouble
 
 Hooks: (1, used) "This man has just told the police that a woman is gone forever. And he isn't worried. He thinks they can never charge him." (2) "The whole case came down to something smaller than a marble." (3) "He went with her friend to the police. He was the killer."

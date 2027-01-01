@@ -1,4 +1,5 @@
 # The secret pocket
+Status: drawn by Claude Y, 1 January, with its eerie sound (`night.json`); waiting to render, then for Claude G to review.
 Caption: Two words, rolled up in a hidden pocket 📖 Spy, or something sadder? #truecrime #unsolved #tamamshud #mystery #indeeptrouble
 
 Hooks: (1, used) "This dead man has a secret pocket. And inside it are two words that nobody can explain." (2) "Somebody cut out his name." (3) "It took 73 years and one hair to say who he might be."
