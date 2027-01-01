@@ -550,6 +550,23 @@ Voice George. Scripts `data/scripts/16jan.sh` and `17jan.sh`, facts and hooks in
 - [ ] 329 Y (s) Nobody else has your fingers
 - [ ] 330 Y The war everybody forgot
 
+## 20 January
+- [ ] 331 G They bought land in a country that wasn't real
+- [ ] 332 G They built a cell just for him
+- [ ] 333 G (s) You've gone red
+- [ ] 334 G The raccoon who came for dinner
+- [ ] 335 G (s) You can hear if it's hot
+- [ ] 336 G He got rich on terrible advice
+- [ ] 337 G Two months without a clock
+- [ ] 338 Y He told them to cut the rope
+- [ ] 339 Y (s) Stars don't twinkle
+- [ ] 340 Y Her heart stopped for hours
+- [ ] 341 Y (s) Nobody knows what a stitch is
+- [ ] 342 Y You could hire a pineapple
+- [ ] 343 Y The oldest bad review in the world
+- [ ] 344 Y (s) Why geese fly in a V
+- [ ] 345 Y The princess from nowhere
+
 ## 10. Confidence tricks
 - [x] You don't know how a zip works | illusion of explanatory depth | tries to draw a bike
 - [x] Knowing it makes you bad at explaining it | curse of knowledge | taps a tune nobody hears
