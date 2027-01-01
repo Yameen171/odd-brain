@@ -42,6 +42,7 @@ import {FunnyboneComposition} from "./Funnybone";
 import {CardiffComposition} from "./Cardiff";
 import {TogoComposition} from "./Togo";
 import {MintComposition} from "./Mint";
+import {WhaleboomComposition} from "./Whaleboom";
 import {DeepReporterComposition} from "./deep/Reporter";
 import {DeepFacesComposition} from "./deep/Faces";
 import {DeepScareComposition} from "./deep/Scare";
@@ -586,6 +587,7 @@ export const RemotionRoot: React.FC = () => (
     <CardiffComposition />
     <TogoComposition />
     <MintComposition />
+    <WhaleboomComposition />
     <DeepReporterComposition />
     <LawnchairComposition />
     <SidecolourComposition />
