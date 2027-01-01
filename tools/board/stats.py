@@ -35,6 +35,8 @@ M = lambda s: datetime.datetime.fromisoformat(s[:16]); got = {v[0]: v for v in o
 for r in tt:
     n = min(info, key=lambda k: abs(M(info[k]['posted_utc']) - M(r['video_create_datetime'])))
     if abs(M(info[n]['posted_utc']) - M(r['video_create_datetime'])).seconds > 300: continue
+    p = got.get(n) # Windsor sometimes sends 0 for a video that is fine (1 January, 13:13): a view count only goes up, so keep the last good row
+    if p and r['video_views_count'] < p[4] * 0.9: new.append(n); continue
     got[n] = [n, name(n), info[n]['posted_utc'][:10], int(info[n]['seconds']), r['video_views_count'], r['video_likes'], r.get('video_comments', 0), r.get('video_shares', 0), r['video_average_time_watched'], round(r['video_full_watched_rate'] * 100, 1)]; new.append(n)
 def yts(): # title, views, day, seconds, likes, comments, average seconds watched, average share watched
     o = []
