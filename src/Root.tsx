@@ -6,55 +6,6 @@ import {SamefaceComposition} from "./Sameface";
 import {BrollyComposition} from "./Brolly";
 import {DeadpillowComposition} from "./Deadpillow";
 import {GreenlightComposition} from "./Greenlight";
-import {SiffreComposition} from "./Siffre";
-import {DexterComposition} from "./Dexter";
-import {PourComposition} from "./Pour";
-import {RebeccaComposition} from "./Rebecca";
-import {BlushComposition} from "./Blush";
-import {MoondyneComposition} from "./Moondyne";
-import {PoyaisComposition} from "./Poyais";
-import {GoatComposition} from "./Goat";
-import {WayneComposition} from "./Wayne";
-import {CurtainComposition} from "./Curtain";
-import {ChevalComposition} from "./Cheval";
-import {CoconutComposition} from "./Coconut";
-import {ScabComposition} from "./Scab";
-import {LionComposition} from "./Lion";
-import {HippoComposition} from "./Hippo";
-import {HiccupsComposition} from "./Hiccups";
-import {TummyComposition} from "./Tummy";
-import {SealandComposition} from "./Sealand";
-import {ScarlettComposition} from "./Scarlett";
-import {PlugholeComposition} from "./Plughole";
-import {OkeneComposition} from "./Okene";
-import {NanaComposition} from "./Nana";
-import {CorriganComposition} from "./Corrigan";
-import {BlinkyComposition} from "./Blinky";
-import {MarshallComposition} from "./Marshall";
-import {RjukanComposition} from "./Rjukan";
-import {ChilliBComposition} from "./ChilliB";
-import {SandwichComposition} from "./Sandwich";
-import {MeatRainComposition} from "./MeatRain";
-import {NortonComposition} from "./Norton";
-import {PlaneHoleComposition} from "./PlaneHole";
-import {BobbieComposition} from "./Bobbie";
-import {GarboComposition} from "./Garbo";
-import {NostrilComposition} from "./Nostril";
-import {PeigneurComposition} from "./Peigneur";
-import {NilsolavComposition} from "./Nilsolav";
-import {BaychimoComposition} from "./Baychimo";
-import {EyebrowsComposition} from "./Eyebrows";
-import {CarringtonComposition} from "./Carrington";
-import {OwntreeComposition} from "./Owntree";
-import {RatbuttonComposition} from "./Ratbutton";
-import {GoddardComposition} from "./Goddard";
-import {PuddingComposition} from "./Pudding";
-import {PopnavyComposition} from "./Popnavy";
-import {InvadedComposition} from "./Invaded";
-import {StrawarmyComposition} from "./Strawarmy";
-import {GumComposition} from "./Gum";
-import {WhiterailsComposition} from "./Whiterails";
-import {WojtekComposition} from "./Wojtek";
 import {DeepBalloonComposition} from "./deep/Balloon";
 import {DeepNightComposition} from "./deep/Night";
 import {DeepQuestionComposition} from "./deep/Question";
@@ -80,27 +31,8 @@ import {InchesComposition} from "./Inches";
 import {PlaneeaterComposition} from "./Planeeater";
 import {RoomspinComposition} from "./Roomspin";
 import {CentraliaComposition} from "./Centralia";
-import {TichborneComposition} from "./Tichborne";
-import {SixtyComposition} from "./Sixty";
-import {PigwarComposition} from "./Pigwar";
-import {FatgoneComposition} from "./Fatgone";
-import {MandelComposition} from "./Mandel";
-import {HodgesComposition} from "./Hodges";
-import {EarpopComposition} from "./Earpop";
-import {SpoonthiefComposition} from "./Spoonthief";
-import {PetomaneComposition} from "./Petomane";
-import {BlackjackComposition} from "./Blackjack";
-import {BonnetComposition} from "./Bonnet";
-import {AsparagusComposition} from "./Asparagus";
-import {FugateComposition} from "./Fugate";
-import {PercyComposition} from "./Percy";
-import {QuarterComposition} from "./Quarter";
-import {TashComposition} from "./Tash";
-import {SwirlComposition} from "./Swirl";
 import {DeepAxemanComposition} from "./deep/Axeman";
 import {DeepCodeComposition} from "./deep/Code";
-import {LongwarComposition} from "./Longwar";
-import {OtisComposition} from "./Otis";
 import {DeepNewsComposition} from "./deep/News";
 import {DeepHeadsComposition} from "./deep/Heads";
 import {DeepThumbComposition} from "./deep/Thumb";
@@ -131,12 +63,6 @@ import {DeepFacesComposition} from "./deep/Faces";
 import {DeepScareComposition} from "./deep/Scare";
 import {DeepRipperComposition} from "./deep/Ripper";
 import {LonewhaleComposition} from "./Lonewhale";
-import {PoonlimComposition} from "./Poonlim";
-import {StorkraceComposition} from "./Storkrace";
-import {OnodaComposition} from "./Onoda";
-import {BowlsComposition} from "./Bowls";
-import {HandholeComposition} from "./Handhole";
-import {CratedComposition} from "./Crated";
 import {BottletopComposition} from "./Bottletop";
 import {WobblyComposition} from "./Wobbly";
 import {NowhereComposition} from "./Nowhere";
@@ -468,67 +394,12 @@ export const RemotionRoot: React.FC = () => (
     <BrollyComposition />
     <DeadpillowComposition />
     <GreenlightComposition />
-    <SiffreComposition />
-    <DexterComposition />
-    <PourComposition />
-    <RebeccaComposition />
-    <BlushComposition />
-    <MoondyneComposition />
-    <PoyaisComposition />
-    <GoatComposition />
-    <WayneComposition />
-    <CurtainComposition />
-    <ChevalComposition />
-    <CoconutComposition />
-    <ScabComposition />
-    <LionComposition />
-    <HippoComposition />
-    <HiccupsComposition />
-    <TummyComposition />
-    <SealandComposition />
-    <ScarlettComposition />
-    <PlugholeComposition />
-    <OkeneComposition />
-    <NanaComposition />
-    <CorriganComposition />
-    <BlinkyComposition />
-    <MarshallComposition />
-    <RjukanComposition />
-    <ChilliBComposition />
-    <SandwichComposition />
-    <MeatRainComposition />
-    <NortonComposition />
-    <PlaneHoleComposition />
-    <BobbieComposition />
-    <GarboComposition />
-    <NostrilComposition />
-    <PeigneurComposition />
-    <NilsolavComposition />
-    <BaychimoComposition />
-    <EyebrowsComposition />
-    <CarringtonComposition />
-    <OwntreeComposition />
-    <RatbuttonComposition />
-    <GoddardComposition />
-    <PuddingComposition />
-    <PopnavyComposition />
-    <InvadedComposition />
-    <StrawarmyComposition />
-    <GumComposition />
-    <WhiterailsComposition />
-    <WojtekComposition />
     <DeepBalloonComposition />
     <DeepRipperComposition />
     <DeepScareComposition />
     <DeepFacesComposition />
     <DeepNightComposition />
     <LonewhaleComposition />
-    <PoonlimComposition />
-    <StorkraceComposition />
-    <OnodaComposition />
-    <BowlsComposition />
-    <HandholeComposition />
-    <CratedComposition />
     <InkTestComposition />
     <CouldCompositions />
     <HijackComposition />
@@ -708,25 +579,6 @@ export const RemotionRoot: React.FC = () => (
     <PlaneeaterComposition />
     <RoomspinComposition />
     <CentraliaComposition />
-    <TichborneComposition />
-    <SixtyComposition />
-    <PigwarComposition />
-    <FatgoneComposition />
-    <MandelComposition />
-    <HodgesComposition />
-    <EarpopComposition />
-    <SpoonthiefComposition />
-    <PetomaneComposition />
-    <BlackjackComposition />
-    <BonnetComposition />
-    <AsparagusComposition />
-    <FugateComposition />
-    <PercyComposition />
-    <QuarterComposition />
-    <TashComposition />
-    <SwirlComposition />
-    <LongwarComposition />
-    <OtisComposition />
     <DeepReporterComposition />
     <DeepWatcherComposition />
     <DeepBomberComposition />

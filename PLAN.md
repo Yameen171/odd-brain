@@ -317,22 +317,40 @@ Same mix: 10 LONG, 5 short, 5 of each style. All new topics. It is a Monday, so 
 15. LONG: The new road that made it worse [clean] 225-shortcut
 
 ## Running order: 13 January
-10 LONG, 5 short, 5 of each style, all ten long ones true stories (first fact check done 31 December; check again when writing). Scripts go in `data/scripts/13jan.sh`. 226 to 231 Claude G, 232 to 240 Claude Y.
-1. LONG: He posted himself home [character] 226-crated
-2. See through your own hand [clean] 227-handhole
-3. LONG: Nobody told him the war was over [cinematic] 228-onoda
-4. LONG: The race to have the most babies [clean] 229-storkrace
-5. One bowl, hot and cold at once [character] 230-bowls
-6. LONG: 133 days alone on a raft [cinematic] 231-poonlim
-7. LONG: The garden chair that flew [character] 232-lawnchair
-8. You're colour blind at the edges [clean] 233-sidecolour
-9. LONG: She fell two miles and walked out [cinematic] 234-koepcke
-10. LONG: The tiny line that lost a rocket [clean] 235-overbar
+Finished videos only (the owner, 1 January: no new Oddbrain TikToks for now; the rest is in `archive/`).
+1. LONG: She bought a castle with one cow skin [character] 249-dido
+2. The letter they dropped from the alphabet [character] 248-ampersand
+3. LONG: The dead man who fooled Hitler [cinematic] 250-mincemeat
+4. You're missing most of the colour [clean] 233-sidecolour
+5. LONG: The flood everybody laughs about [cinematic] 251-beerflood
+6. LONG: Her dad told her one thing, and it got her home [cinematic] 234-koepcke
+7. Why this bridge has teeth [clean] 252-bridgeteeth
+8. LONG: The little line that blew up a rocket [clean] 235-overbar
+9. LONG: The man who flew in a garden chair [character] 232-lawnchair
+10. LONG: The man who lived in an airport [cinematic] 237-terminal
 11. Why spoons turn you upside down [character] 236-spoonflip
-12. LONG: The man who lived in an airport [cinematic] 237-terminal
-13. LONG: Struck by lightning seven times [character] 238-sevenstrikes
+12. LONG: The cat phones that kept washing up [cinematic] 253-catphones
+13. LONG: The man lightning wouldn't leave alone [character] 238-sevenstrikes
 14. The mask that follows you [cinematic] 239-hollowmask
-15. LONG: 72 seconds from space [clean] 240-wow
+15. LONG: Somebody said hello, and nobody was listening [clean] 240-wow
+
+## Running order: 14 January
+The last finished day before the archive.
+1. LONG: They put a dead pope on trial [cinematic] 264-deadpope
+2. LONG: The cat who wrote a physics paper [character] 254-willard
+3. There's a building site in your finger [clean] 255-cut
+4. LONG: The day Agatha Christie went missing [character] 265-christie
+5. Nobody can agree why ice is slippery [character] 263-ice
+6. LONG: The land that nobody wants [character] 267-nowants
+7. LONG: The film that found a secret [cinematic] 268-fogfilm
+8. Rivers put salt in the sea. So why aren't they salty? [clean] 266-seasalt
+9. LONG: They sewed a balloon to get over the border [cinematic] 270-overwall
+10. LONG: 28,000 rubber ducks got lost at sea [character] 278-bathducks
+11. Your tummy isn't hungry. It's hoovering [character] 269-rumble
+12. LONG: The fake giant that got its own fake [character] 280-cardiff
+13. Your funny bone isn't funny, and it isn't a bone [clean] 279-funnybone
+14. LONG: The dog in the statue didn't run the hardest bit [character] 281-togo
+15. Mint isn't cold. It just has the key [clean] 282-mint
 
 Facts to keep to on 13 January:
 - 226 Reg Spiers, javelin thrower, October 1964, Heathrow to Perth, about 63 hours; his friend John McSorley built the crate. Brian Robson copied him from Australia in 1965. Leave out the exact date and the label (sources clash).
@@ -453,6 +471,8 @@ Facts to keep to on 13 January:
 - [ ] Mondays make you want a fresh start | fresh start effect | sweeps last week off a cliff
 - [ ] The reward is in the wanting | anticipation | parcel better before opening
 - [ ] Just start for five minutes | task starting (M) | boulder that rolls once nudged
+
+**Archived on 1 January (the owner): everything from here to the 22 January list that is not in the running orders above is in `archive/`. Make nothing from it until the owner says so.**
 
 ## 14 January (241 to 255) and 15 January (256 to 270): chosen 1 January by Claude G
 Voice George. Long ones 62 to 80 seconds, short ones 20 to 40. Three hooks each, two sources each. Long ones are true stories that start at their strangest moment. "(s)" is short, the rest are long. G = Claude G, Y = Claude Y.
