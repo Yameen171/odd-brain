@@ -37,6 +37,22 @@ Before rendering, read the script as a bored stranger: at each line, is there a 
 | 238 LONG | This man's hair's on fire, and he's not surprised | Number two, three, four... a bear steals his fish | The one that got his wife missed him |
 | 239 | This face is going to follow you, and it's hollow | It turns the wrong way | You know now, and it's still doing it |
 | 240 LONG | Somebody might have said hello, and we found out days late | Going down the page: one, two, one, one. And he stops | Nobody was listening. It was just the printer |
+| 248 | There used to be another letter after Z | X, Y, Z, and, and? | Its name is a class of bored children, mumbling |
+| 249 LONG | As much land as one cow's skin can cover | She cuts it into string: now what shape do you make? | It wasn't Dido's problem. It was his |
+| 250 LONG | This man's about to fool Hitler, and he's already dead | They invent his whole life, down to a letter from the bank | He was a real man, and now you know his name |
+| 251 LONG | There's a wave coming down this street, and it's beer | The hoop slips, somebody writes a note, an hour goes by | We kept the joke and forgot the people |
+| 252 | Why's this bridge got teeth? | It grows by a school ruler in the heat | You've just driven over the weather |
+| 253 LONG | Garfield's washed up again, for the 35th year | The farmer reads the news: oh, I know where that is | They'd all got out |
+| 254 LONG | A physics paper by two authors, and one's a cat | He typed "we", and he's not typing it again | The next paper has one name on it, and it isn't Jack's |
+| 255 | You've just cut your finger: massive pile up | The blood makes its own net | All you said was ow |
+| 263 | Why's ice slippery? They're still arguing | The top of the ice isn't really ice | You're doing research |
+| 264 LONG | This man's on trial and not saying anything | Everybody looks at Formosus. Everybody looks at the deacon | They had to write a rule about it |
+| 265 LONG | 15,000 people are looking for her, and she's reading about it | The banjo player looks at her, then at the paper | She wrote her life story and left it out |
+| 266 | Rivers put salt in the sea, so why aren't they salty? | There's nowhere else to go | It's what's left in the pan |
+| 267 LONG | This land belongs to nobody, and two countries make sure of it | Pick either line and you lose the seaside | Unless you ask the people who use it |
+| 268 LONG | Spots on unopened film, and an atom bomb did it | It's in the cardboard. It's in the water | They told the film. They didn't tell the people |
+| 269 | That noise, in the quietest room in the world | You can't hoover when there's people round | It's saying, lift your feet up |
+| 270 LONG | Eight people up here, in a balloon made at home | The police have found the last one | They're the right policemen |
 
 ## Long videos (over a minute): the money plan
 - The owner is already in TikTok Creator Rewards, so original videos over a minute can earn now.
