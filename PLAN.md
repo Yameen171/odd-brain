@@ -612,3 +612,4 @@ Voice George. Scripts `data/scripts/16jan.sh` and `17jan.sh`, facts and hooks in
 - [ ] You trust one good trait too far | halo effect | halo polishes everything
 - [ ] Bad news sticks harder | negativity bias | velcro and teflon
 - [ ] You can spot everyone's bias but yours | bias blind spot | mirror goes foggy
+- [ ] You only use 10% of your brain? | illusory truth effect (M) | the same lie said again and again
