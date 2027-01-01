@@ -1,6 +1,6 @@
 # Turns the newest numbers read with Windsor's get_data in a session into tools/board/stats.json (the Analytics tab of the phone app)
 # and one row per TikTok in data/snapshots.csv: python3 tools/board/stats.py <session transcript.jsonl>
-# Read first, in the session: tiktok_organic videos (video_id, video_create_datetime, video_views_count, video_likes, video_comments, video_shares,
+# Read first, in the session: tiktok_organic videos (video_id, video_create_datetime, video_views_count, video_likes, video_comments, video_shares, video_favorites (saves),
 # video_average_time_watched, video_full_watched_rate), tiktok_organic total_followers_count, and youtube (last_30dT) video, video_title, privacy_status, published_at, video_length,
 # video_view_count, video_like_count, video_comment_count. After 08:00 UK also youtube subscriber_count alone (last_7dT), and video, average_view_duration, average_view_percentage.
 # Windsor's YouTube allowance is shared and small, resets 08:00 UK: read each of the three once a run, and keep the old numbers when one is refused.
@@ -38,7 +38,7 @@ for r in tt:
     if abs(M(info[n]['posted_utc']) - M(r['video_create_datetime'])).seconds > 300: continue
     p = got.get(n) # Windsor sometimes sends 0 for a video that is fine (1 January, 13:13): a view count only goes up, so keep the last good row
     if p and r['video_views_count'] < p[4] * 0.9: new.append(n); continue
-    got[n] = [n, name(n), info[n]['posted_utc'][:10], int(info[n]['seconds']), r['video_views_count'], r['video_likes'], r.get('video_comments', 0), r.get('video_shares', 0), r['video_average_time_watched'], round(r['video_full_watched_rate'] * 100, 1)]; new.append(n)
+    got[n] = [n, name(n), info[n]['posted_utc'][:10], int(info[n]['seconds']), r['video_views_count'], r['video_likes'], r.get('video_comments', 0), r.get('video_shares', 0), r['video_average_time_watched'], round(r['video_full_watched_rate'] * 100, 1), r['video_favorites'] if 'video_favorites' in r else (p[10] if p and len(p) > 10 else 0)]; new.append(n)
 def yts(): # title, views, day, seconds, likes, comments, average seconds watched, average share watched
     o = []
     for r in yt:
