@@ -68,3 +68,25 @@ Before rendering, read the script as a bored stranger: at each line, is there a 
 - 18:30 on 29 December, first 14 videos: about half the viewers have gone by 3 seconds, on every video. Kept most at 3s: 008 blind spot 63%, 006 bouba 60%, 010 lines 51%, 013 way home 50%. Kept fewest: 012 phone buzz 29%, 014 describes you 33%, 007 earworm 37%. The best ones show the thing to judge straight away and ask for a choice; the weak ones are a voice telling you something while little happens. So on 30 December: **the choice or test is on screen in the first second, and the first line is under 2 seconds.** Early hint from one day, to be tested.
 - 008 kept the most at the start but only 2% to the end: a slow test loses people. Keep any test under 8 seconds.
 - Comments are rare (7 in total). Captions that ask "be honest" are not enough: give people an A or B to answer.
+
+## The detail problem: our ring video (907) against crayon_capital (studied 1 January, 5 videos)
+The owner: ours have "no detail at all". Nothing new is drawn until they approve the new look on the ring video.
+- Their people are simpler than ours (round head, dot eyes, thin arms). The detail is in the PLACE and the OBJECTS: desk with phone, papers, lamp, chair; monitor with keyboard, mouse, cable and tower; crowd silhouettes; cracked walls.
+- Front, middle and back in most scenes: a chair back or heads close to the lens, the person, then a window, clock, sign or skyline.
+- Objects are drawn at an angle with a light side and a dark side, thick outlines, shine marks.
+- One or two strong colours a scene, and the colour changes with the mood (grey for the crash, warm for money).
+- The picture changes about every 4 to 7 seconds: full scene, close-up of an object, three panels side by side, map, crowd, one line of text.
+- Small jokes inside the scene (signs, calendars, speech bubbles).
+- Ours: the same empty striped room three times, people standing in the middle facing us, one skin diagram held for about 15 seconds, plain gradient behind single objects.
+
+How they write (the owner likes it: "they add in facts and details"), from two transcripts:
+- Every 15 to 25 seconds opens with a marker (a year, a name, "but there's one huge problem") and a new picture.
+- A fact in nearly every line, and it is a thing you can draw: Nevada, Kentucky, Ohio; conveyor belts, barcode scanners; two-day shipping; Netflix, NASA, the CIA.
+- Two sides on the same fact ("to customers it felt like convenience, to competitors like suicide"), then the turn: "it wasn't a perk, it was a trap".
+- One silly comparison per section ("a calculator that had married a notepad"), and people speak in short bubbles.
+- Ends on a fight about to start, or a last line that turns the story over.
+
+Skills read on 1 January (code read, nothing run, all free):
+- **doorlessai/explainer-video** (MIT, 8,500 stars): best find. 2D styles with simple faces in full places, all drawn in code: `oversimplified-history-stage`, `stick-qa-history`, `nation-animated-chronicle`. Learn how they draw wood, barrels, crowds, skies, light; about 700 lines for 24 seconds. Styles imitate real channels: take the craft, never the characters or look.
+- **upbrew-tech/svg-creator-skill** (Apache 2.0): light side, dark side, coloured shadows, glow, texture; draw, look, fix, look again.
+- **SyedBahjat/claude-stickman-shorts** (MIT): vertical, Remotion; light pools, dark corners, blurred room behind close-ups, a cut every 2 to 6 seconds.
