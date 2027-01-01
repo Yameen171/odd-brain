@@ -60,3 +60,8 @@ Share still watching, average of all 15: 71% at 1 second, 44% at 3 seconds. **Mo
 - Held best (15 to 21 s): first baby memory, the year flying, slow-motion fear, frog or shop, coin flips, tapping songs, the rubber hand. They are about the viewer's own life, or a funny story with a question in it.
 - Held worst (5 to 8 s): stare at this dot, compare these greys, the angry face, count, moon through your legs, anchor number, horoscope letter. Tests that ask for effort before giving anything. Use far fewer, and never as a long one.
 - Breakout check on YouTube, last 30 days (only shows already popular videos, so a hint): short animated true history did best of the searches tried (middle video 1.3 million views, about 200 times the channel's usual). "What if you woke up in..." did worst (about 12 times). So a true story with a person in trouble beats a plain "what if".
+
+## YouTube Shorts, from the owner's own Studio screenshots (1 January; figures to 30 December)
+- 33 Shorts views, 97% from the Shorts feed, so the feed is open to us. 51.8% stayed, 48.2% swiped away (about 30 people: a hint only). 31 of the 33 were the tickle Short; the rest were hardly shown. All public, no notices.
+- The channel was quiet before, with motivation clips, so YouTube may not know yet who these are for.
+- Change: when picking the daily five, put most weight on the share still watching at 3 seconds on TikTok. Look again on Saturday 2 January; still near 0 means one Short uploaded by hand as a test.
