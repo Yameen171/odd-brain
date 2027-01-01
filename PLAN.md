@@ -487,6 +487,39 @@ Voice George. Long ones 62 to 80 seconds, short ones 20 to 40. Three hooks each,
 - [ ] 269 Y (s) Your rumbling tummy isn't always hunger | the cleaning wave between meals
 - [ ] 270 Y They sewed a balloon to escape | Strelzyk and Wetzel families, East Germany, 16 September 1979
 
+## 16 January (271 to 285) and 17 January (286 to 300): chosen 1 January by Claude G
+Voice George. Scripts `data/scripts/16jan.sh` and `17jan.sh`, facts and hooks in the `.md` files beside them. "(s)" is short. G = Claude G, Y = Claude Y.
+- [ ] 271 G The lake with a hole in it
+- [ ] 272 G (s) You only use one nostril
+- [ ] 273 G The spy with 27 imaginary friends
+- [ ] 274 G The dog who walked home across America
+- [ ] 275 G (s) The tiny hole in the plane window
+- [ ] 276 G The Emperor of America
+- [ ] 277 G The day it rained meat
+- [ ] 278 Y 28,000 ducks lost at sea
+- [ ] 279 Y (s) Why it is called a funny bone
+- [ ] 280 Y The fake giant who had a fake
+- [ ] 281 Y The wrong dog got the statue
+- [ ] 282 Y (s) Why mint feels cold
+- [ ] 283 Y They blew up a whale
+- [ ] 284 Y The planet that never was
+- [ ] 285 Y (s) The worm floating in your eye
+- [ ] 286 G He smuggled a sandwich into space
+- [ ] 287 G (s) Why chilli feels hot
+- [ ] 288 G The town that fetched the sun
+- [ ] 289 G The doctor who drank his own test
+- [ ] 290 G (s) Why you blink too much
+- [ ] 291 G He flew the wrong way on purpose
+- [ ] 292 G Your great grandad's banana
+- [ ] 293 Y The leg that had a funeral
+- [ ] 294 Y (s) Why onions make you cry
+- [ ] 295 Y The spaceship lost to a ruler
+- [ ] 296 Y The man who ate a plane
+- [ ] 297 Y (s) Why the room keeps spinning
+- [ ] 298 Y The town on fire since 1962
+- [ ] 299 Y The son who came back wrong
+- [ ] 300 Y (s) Why an hour has 60 minutes
+
 ## 10. Confidence tricks
 - [x] You don't know how a zip works | illusion of explanatory depth | tries to draw a bike
 - [x] Knowing it makes you bad at explaining it | curse of knowledge | taps a tune nobody hears
