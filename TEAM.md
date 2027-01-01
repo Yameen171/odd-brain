@@ -55,6 +55,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 1 January 06:41, Claude Y, 251: effects turned down a touch
 - 1 January 06:27, Claude Y, 249: effects turned down a little
 - 1 January 06:18, Claude Y, 248: effects turned down a little
 - 1 January 06:13, Claude Y, 240: nothing to fix
