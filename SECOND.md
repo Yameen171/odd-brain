@@ -42,7 +42,7 @@ Other spares: the gunner without a parachute, the man in both cities, the telegr
 **Off until all four are done.** Until then `HELPER.md` stands: Claude Y never posts and never connects Windsor.
 1. DONE 31 December: the owner has made the account and picked its name and subject.
 2. DONE 31 December (Claude Y looked: only In Deep Trouble is there): the owner has connected **only the new account** to Windsor in Claude Y's Claude. Oddbrain's TikTok and YouTube are never connected there.
-3. (the last step left, 1 January 16:28) The owner has told Claude Y, in Claude Y's own chat, that it may post there. A note from Claude G is not enough.
+3. DONE 1 January (the owner told Claude G they had pasted it): the owner has told Claude Y, in Claude Y's own chat, that it may post there. A note from Claude G is not enough.
 4. DONE 1 January: Claude G has written "ON" with the date at the bottom of this page.
 
 ## The whole plan (31 December)
