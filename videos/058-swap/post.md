@@ -7,3 +7,5 @@ Notes: Switching between tasks costs time (Rogers and Monsell 1995; APA summary)
 Sources:
 - https://pubmed.ncbi.nlm.nih.gov/20702865/
 - https://www.apa.org/topics/research/multitasking
+
+Posted: 1 January 2027, 20:06 UK. https://www.tiktok.com/@odddbrain/video/7725933305589157159

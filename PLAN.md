@@ -443,7 +443,7 @@ Facts to keep to on 13 January:
 - [x] Your name cuts through any noise | cocktail party effect | name flies through a crowd
 
 ## 9. Focus and habits
-- [ ] You aren't multitasking | task switching | juggler swaps hats
+- [x] You aren't multitasking | task switching | juggler swaps hats
 - [x] A song is stuck in your head | earworms | tiny band moves in
 - [x] Don't think of a white bear | ironic process | bear refuses to leave
 - [ ] Your mind wanders a lot | mind wandering | balloon head drifts off
