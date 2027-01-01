@@ -29,4 +29,8 @@ Products (FastMoss, UK; sold on 31 December, after Christmas, all sellers togeth
 Spare: sacheu peel-off lip liner (14.00, 15%, 968 sold).
 Not chosen: party games and toys. Sorry What?! sold 921 on 15 December and 1 on 31 December.
 
-State: products chosen; needs their real pictures, then the first 8 films.
+The owner, 19:24: "educational ones with scientific facts that will make the brains think". So every shop video teaches one true fact, and the product is the answer at the end. Put #ad in the caption.
+
+Scripts 901 to 908: `data/scripts/shop1.sh`, facts in `shop1.md`. Real product pictures: `public/shop/`.
+
+Old state: products chosen; needs their real pictures, then the first 8 films.
