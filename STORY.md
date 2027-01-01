@@ -28,6 +28,15 @@ Before rendering, read the script as a bored stranger: at each line, is there a 
 | 13 | Why is the way home always shorter? | The obvious answer, knowing the road, is set up as true | It also happened on a different road back: expectations may explain it |
 | 14 LONG | I'm going to describe you. Tell me if I'm right. | Reads out an eerily good description | Every single door got the same letter |
 | 15 LONG | Count the bounces. Don't lose count. | Viewer counts for real | Did you see what walked past? Rewind. Never mention it in the title or caption |
+| 232 LONG | There's a man up here. In a garden chair. | 42 balloons, an air gun for getting down, and then he drops the gun | "A man can't just sit around." Larry, that's exactly what you did |
+| 233 | You think you can see all of this in colour | The colour was taken away and nearly one in three never noticed | Get a pen brought in from the side: you will not know its colour |
+| 234 LONG | She's just fallen out of a plane, and she's waking up | Nobody can see her, so she follows the one thing her dad told her | She went back and spent her life looking after that jungle |
+| 235 LONG | They're about to blow it up because of this little line | One missing line makes the computer panic at every wobble | The most expensive hyphen in history was not a hyphen |
+| 236 | Look in a spoon and you're upside down. What's it got against you? | The light crosses over in the bowl | The best pictures of space came out of a really posh spoon |
+| 237 LONG | He went to the airport in 1988 and left in 2006 | They finally give him his papers and he will not sign | Everybody else was passing through. He was home |
+| 238 LONG | This man's hair's on fire, and he's not surprised | Number two, three, four... a bear steals his fish | The one that got his wife missed him |
+| 239 | This face is going to follow you, and it's hollow | It turns the wrong way | You know now, and it's still doing it |
+| 240 LONG | Somebody might have said hello, and we found out days late | Going down the page: one, two, one, one. And he stops | Nobody was listening. It was just the printer |
 
 ## Long videos (over a minute): the money plan
 - The owner is already in TikTok Creator Rewards, so original videos over a minute can earn now.
