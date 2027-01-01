@@ -1,6 +1,6 @@
 # Who was Qualtrough?
 Status: finished and checked by Claude Y, 1 January (81.3 s, words 96%, first frame clean); waiting for Claude G to review.
-Posted: 1 January 2027, 19:30 UK, TikTok confirmed it, link to follow
+Posted: 1 January 2027, 19:30 UK, https://www.tiktok.com/@indeeptrouble/video/7725923913217101089
 Caption: Killer's trap, or perfect alibi? ☎️ Tell me who you think made the call #truecrime #unsolved #liverpool #mystery #indeeptrouble
 
 Hooks: (1, used) "This phone call is either a killer setting a trap, or a husband planning a murder. And nobody has ever proved which." (2) "He was sent to an address that does not exist. When he got home, his wife was dead." (3) "Twenty five Menlove Gardens East. Try to find it. You can't."
