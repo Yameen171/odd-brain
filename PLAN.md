@@ -567,6 +567,23 @@ Voice George. Scripts `data/scripts/16jan.sh` and `17jan.sh`, facts and hooks in
 - [ ] 344 Y (s) Why geese fly in a V
 - [ ] 345 Y The princess from nowhere
 
+## 21 January
+- [ ] 346 G The doctor who operated on himself
+- [ ] 347 G (s) Why your nose runs in the cold
+- [ ] 348 G The switch nobody had heard of
+- [ ] 349 G The church that went for a walk
+- [ ] 350 G (s) Why a mosquito bite itches
+- [ ] 351 G He bet on a 90 year old lady
+- [ ] 352 G New York to Paris, by car
+- [ ] 353 Y The cat who was a spy
+- [ ] 354 Y (s) What the tiny pocket is for
+- [ ] 355 Y The boss might come today
+- [ ] 356 Y (s) You can turn into a battery
+- [ ] 357 Y The ten year baby race
+- [ ] 358 Y (s) The mayor was a cat
+- [ ] 359 Y He went back for the train
+- [ ] 360 Y Why your keyboard is in a silly order
+
 ## 10. Confidence tricks
 - [x] You don't know how a zip works | illusion of explanatory depth | tries to draw a bike
 - [x] Knowing it makes you bad at explaining it | curse of knowledge | taps a tune nobody hears
