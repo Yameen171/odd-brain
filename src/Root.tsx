@@ -100,6 +100,7 @@ import {DeepWatcherComposition} from "./deep/Watcher";
 import {DeepReporterComposition} from "./deep/Reporter";
 import {DeepFootprintsComposition} from "./deep/Footprints";
 import {DeepDateComposition} from "./deep/Dating";
+import {DeepStoneComposition} from "./deep/Stone";
 import {DeepFacesComposition} from "./deep/Faces";
 import {DeepScareComposition} from "./deep/Scare";
 import {DeepRipperComposition} from "./deep/Ripper";
@@ -701,6 +702,7 @@ export const RemotionRoot: React.FC = () => (
     <DeepAxemanComposition />
     <DeepFootprintsComposition />
     <DeepDateComposition />
+    <DeepStoneComposition />
     <LawnchairComposition />
     <SidecolourComposition />
     <KoepckeComposition />
