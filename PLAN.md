@@ -411,7 +411,7 @@ Facts to keep to on 13 January:
 - [x] A new route home feels longer | return trip effect | road stretches, then snaps back
 - [ ] A watched kettle takes ages | attention and time | kettle naps
 - [x] Slow motion in a scare happens afterwards | memory density | falling clip expands in the edit
-- [ ] Future you is a stranger | future self (M) | pushes chores at an older him
+- [x] Future you is a stranger | future self (M) | pushes chores at an older him
 - [ ] Holidays end and feel short | holiday paradox | fast week, thick album
 - [ ] You live a moment in the past | processing delay | his reflection lags
 - [ ] Fun makes hours vanish | flow | clock hands spin off

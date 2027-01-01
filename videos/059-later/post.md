@@ -8,3 +8,5 @@ Sources:
 - https://newsroom.ucla.edu/stories/the-stranger-within-connecting-with-our-future-selves
 - https://www.stern.nyu.edu/experience-stern/faculty-research/hershfield-retirement-savings
 - https://www.npr.org/2012/04/11/150424912/your-virtual-future-self-wants-you-to-save-up
+
+Posted: 1 January 2027, 20:51 UK. https://www.tiktok.com/@odddbrain/video/7725944875081862433
