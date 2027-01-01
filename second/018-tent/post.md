@@ -1,5 +1,5 @@
 # Cut from the inside
-Status: written, 1 January; not drawn yet.
+Status: finished and checked by Claude Y, 1 January (78.7 s, words 98%, first frame clean); waiting for Claude G to review.
 Caption: Nine people, no boots, one question ❄️ What would make you run? #dyatlovpass #mystery #unsolved #scary #indeeptrouble
 
 Hooks: (1, used) "This tent was cut open from the inside. By nine people, who went out into the snow without their boots." (2) "Their boots were still in the tent. Their footprints went into the forest." (3) "Nine people chose the cold. Nobody knows what from."
