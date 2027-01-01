@@ -3,5 +3,6 @@
 import {registerRoot} from "remotion";
 import {DeepReporterComposition} from "./Reporter";
 import {DeepFootprintsComposition} from "./Footprints";
+import {DeepDateComposition} from "./Dating";
 
-registerRoot(() => <><DeepReporterComposition /><DeepFootprintsComposition /></>);
+registerRoot(() => <><DeepReporterComposition /><DeepFootprintsComposition /><DeepDateComposition /></>);
