@@ -7,3 +7,5 @@ Notes: Flavour is taste plus smell going up from the mouth to the nose (retronas
 Sources:
 - https://www.scientificamerican.com/article/bring-science-home-jelly-bean-taste-smell/
 - https://kids.frontiersin.org/articles/10.3389/frym.2024.1347445
+
+Posted: 1 January 2027, 19:21 UK. https://www.tiktok.com/@odddbrain/video/7725921491652562209

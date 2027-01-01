@@ -399,7 +399,7 @@ Facts to keep to on 13 January:
 - [x] A fake hand can feel like yours | rubber hand illusion | rubber hand gets high-fived
 - [x] Your phone didn't buzz | phantom vibrations | pocket ghost
 - [ ] The dot that is also a rabbit | cutaneous rabbit illusion | tiny rabbit hops up an arm
-- [ ] Holding your nose changes the flavour | smell and taste | apple and onion swap costumes
+- [x] Holding your nose changes the flavour | smell and taste | apple and onion swap costumes
 - [x] That jolt as you fall asleep | hypnic jerk | trips off a pavement in bed
 - [x] Smiling might lift your mood, slightly | facial feedback (M) | puppet strings on his cheeks
 - [ ] Red drink tastes sweeter | colour and flavour | paint tips into a glass
