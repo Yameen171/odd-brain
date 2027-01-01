@@ -6,11 +6,27 @@ What TikTok says (read 1 January; the UK seller pages were read through search o
 - Text-to-speech with nothing else of its own can count as low quality: a shop video has to be a real Oddbrain film with its own idea, never a slideshow.
 - Advertisements, paid promotions and sponsored content earn nothing from Creator Rewards (Creator Rewards terms).
 
-So the plan:
-1. Shop videos are SHORT ones only (under a minute). Those never earn Creator Rewards, so nothing is lost. Never on a video over a minute.
-2. One a day at most, inside the 15, never extra. It has to be a good Oddbrain video without the product.
-3. The product belongs to the idea: puzzles, brain games, illusion books, cards. No supplements, medicine, weight loss, beauty claims.
-4. The product link is added in the TikTok app when posting; our posting tool has no box for it. So the owner posts that one by hand: TikTok goes up as 14 by us and 1 by them.
-5. After 7 of them compare views and watch time with the other short ones. If they pull the account down, stop.
+The plan (the owner, 1 January 18:42: "make it 8 out of the 15 videos from now one"; "Pick the products that sell the best"; "try sell as much as possible"):
+1. 8 of the 15 a day are shop videos, 7 are normal. Still 15 in total, never extra. Starts as soon as the first ones are made and checked.
+2. Shop videos stay UNDER a minute and over 20 seconds (TikTok's own tip for "helpful" posts), with one clear takeaway. Never on a video over a minute.
+3. Each one is a real Oddbrain film with its own idea that is good without the product. No supplements, medicine or weight loss. Beauty: only what the product is and how it works, never a promised result.
+4. Never print a price, a discount or "only today" in the video: prices change. Never "I tried it". Show the product from its real pictures.
+5. AI label ON. Product link added in the TikTok app: our posting tool has no box for it, so the owner posts these by hand.
+6. Creator Rewards risk: TikTok says "If your account has 5 or more ineligible videos in the past 30 days, it may be disqualified", and adverts are not eligible. It does not say whether videos under a minute count. Tell the owner before the first post.
+7. After a week compare views, watch time and sales by product; drop the weak, make more of the strong.
 
-State: waiting for the owner's pick of products (names, prices, commission, pictures).
+Products (FastMoss, UK; sold on 31 December, after Christmas, all sellers together; check price and commission again before posting):
+| Product | Shop | Price | Commission | Per sale | Sold that day |
+|---|---|---|---|---|---|
+| P.Louise Beauty Saver | plmakeupacademy | 28.60 | 10% | 2.86 | 2,270 |
+| Zero Pore Blackhead Mud Mask | medicube UK | 14.44 | 12% | 1.73 | 1,110 |
+| Pack of 2 pillows | RABAE | 15.99 | 10% | 1.60 | 901 |
+| Lip liner | Laka UK | 22.00 | 20% | 4.40 | 878 |
+| Windproof umbrella | Dreibach | 14.99 | 10% | 1.50 | 351 |
+| 99 Dates to Remember | 99datestoremember | 14.99 | 12.5% | 1.87 | 147 |
+| Smart ring R09 | COLMI UK Shop | 48.98 | 10% | 4.90 | 133 |
+| 5 self-help books (Atomic Habits and more) | TrendNesta | 42.99 | 20% | 8.60 | 70 |
+Spare: sacheu peel-off lip liner (14.00, 15%, 968 sold).
+Not chosen: party games and toys. Sorry What?! sold 921 on 15 December and 1 on 31 December.
+
+State: products chosen; needs their real pictures, then the first 8 films.
