@@ -8,3 +8,5 @@ Notes: blood absorbs green light, so less comes back with every beat. It isn't a
 
 Sources:
 - https://edu.rsc.org/feature/the-science-of-smartwatches/4013008.article
+
+Sound effects: yes. Checked 31 December: frames, words, sound.
