@@ -1,6 +1,6 @@
 import React from "react";
 import v from "./v321.json";
-import {Glow, Ink, L, Lamp, N, Plain, Say, Set as Room, Table, Txt, Win, cam, film, glide, pop, ramp, sn, tr, words} from "./film";
+import {Glow, Ink, L, Lamp, N, Plain, Say, Set as Room, Txt, Win, cam, film, glide, pop, ramp, sn, tr, words} from "./film";
 import {InkProps} from "./ink";
 
 // Ronald Wayne, April 1976. Set piece: the tenth of a pie that grows until it fills the world, and the first logo drawn by hand.

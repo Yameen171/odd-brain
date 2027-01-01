@@ -1,6 +1,6 @@
 import React from "react";
 import v from "./v331.json";
-import {Glow, Ink, L, Lamp, N, Plain, Say, Set as Room, Table, Txt, cam, film, glide, pop, ramp, sn, tr, words} from "./film";
+import {Glow, Ink, L, Lamp, N, Say, Set as Room, Txt, cam, film, glide, pop, ramp, sn, tr, words} from "./film";
 import {InkProps} from "./ink";
 
 // Gregor MacGregor and Poyais, 1822. Set piece: a painted city on a canvas that gets pulled away, and there are only trees.
