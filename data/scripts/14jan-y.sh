@@ -5,7 +5,7 @@ s 248 "There used to be another letter, after Z." pause:0.4 "And you still use i
 "So children would stand up in school and say the alphabet. And they'd get to X, Y, Z. And then they'd say, and." pause:0.3 "Because the last one was this. The and sign." \
 "But that's a funny way to finish, isn't it? X, Y, Z, and, and. So they used to say, and, per se, and. And per se just means, by itself." \
 "And now say that quickly. You're seven, and you want to go home." pause:0.3 "And per se and. And per se and. Ampersand." \
-"So that's its name. It's not Latin, and it's not clever." pause:0.4 "It's a whole class of bored children, mumbling."
+"So that's its name." pause:0.3 "It's a whole class of bored children, mumbling."
 s 249 "You can have as much land as you can cover with one cow's skin." pause:0.4 "That's the offer." \
 "And it's a joke, really. He's a king, and she's a princess who's run away from home, and she's got nothing. And her name's Dido. And it's only a legend. But she looks at the cow skin, and she says," pause:0.3 "all right then." \
 "And she gets a knife, and she cuts it into strips. And they're as thin as a bootlace. And she ties them all together, and now she hasn't got a skin." pause:0.4 "She's got a very, very long piece of string." \

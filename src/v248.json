@@ -1,5 +1,5 @@
 {
- "total": 42.986,
+ "total": 41.006,
  "lines": [
   {
    "text": "There used to be another letter, after Z.",
@@ -148,36 +148,29 @@
    ]
   },
   {
-   "text": "So that's its name. It's not Latin, and it's not clever.",
+   "text": "So that's its name.",
    "start": 35.597,
-   "dur": 3.623,
+   "dur": 1.393,
    "words": [
     35.597,
     35.737,
     36.057,
-    36.177,
-    37.117,
-    37.297,
-    37.497,
-    38.337,
-    38.397,
-    38.577,
-    38.757
+    36.177
    ]
   },
   {
    "text": "It's a whole class of bored children, mumbling.",
-   "start": 40.05,
+   "start": 38.07,
    "dur": 2.507,
    "words": [
-    40.05,
-    40.25,
-    40.31,
-    40.53,
-    40.81,
-    41.05,
-    41.33,
-    42.01
+    38.07,
+    38.27,
+    38.33,
+    38.55,
+    38.83,
+    39.07,
+    39.35,
+    40.03
    ]
   }
  ]
