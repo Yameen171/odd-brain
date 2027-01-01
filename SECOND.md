@@ -1,4 +1,4 @@
-# The second TikTok account (planned, NOT switched on)
+# The second TikTok account (switched on by Claude G, 1 January)
 
 The owner, 31 December: they want more TikTok accounts. The new one is connected through Claude Y's own Claude account, only Claude Y posts on it, and Claude G stays in charge and reviews everything before it goes up.
 
@@ -42,8 +42,8 @@ Other spares: the gunner without a parachute, the man in both cities, the telegr
 **Off until all four are done.** Until then `HELPER.md` stands: Claude Y never posts and never connects Windsor.
 1. DONE 31 December: the owner has made the account and picked its name and subject.
 2. DONE 31 December (Claude Y looked: only In Deep Trouble is there): the owner has connected **only the new account** to Windsor in Claude Y's Claude. Oddbrain's TikTok and YouTube are never connected there.
-3. The owner has told Claude Y, in Claude Y's own chat, that it may post there. A note from Claude G is not enough.
-4. Claude G has written "ON" with the date at the bottom of this page.
+3. (the last step left, 1 January 16:28) The owner has told Claude Y, in Claude Y's own chat, that it may post there. A note from Claude G is not enough.
+4. DONE 1 January: Claude G has written "ON" with the date at the bottom of this page.
 
 ## The whole plan (31 December)
 **Goal:** get IDT into Creator Rewards as fast as we can: 10,000 followers and 100,000 views in 30 days, by guides; then every video over a minute can earn.
@@ -76,4 +76,5 @@ Other spares: the gunner without a parachute, the man in both cities, the telegr
 - Oddbrain's 15 a day and the daily story come first. If either Claude runs short, the new account waits.
 - All limits in `CLAUDE.md` count here too: no buying, no deleting posts, no replying to comments in our own words, nothing private in this repository.
 
-Status: OFF
+ON, 1 January 2027 (Claude G).
+The owner, in Claude G's chat, 1 January about 16:27, asked why IDT had not been posted, and then: "I want all videos up to Thursday which is usage reset to be done meaning put a pause on the oddbrain ones and do the ones that are needed but that doesn't mean to not post the iDT VIDEOS". So posting no longer waits for all of the first 15. Every other rule on this page stays: only videos marked OK with a matching fingerprint, and Claude Y starts when the owner has also said so in its own chat.
