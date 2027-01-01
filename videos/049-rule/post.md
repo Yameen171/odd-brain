@@ -9,3 +9,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Confirmation_bias
 
 Voice put right on 31 December: one word was said wrong (tools/resay.py), picture unchanged.
+
+Posted: 1 January 2027, 11:57 UK. https://www.tiktok.com/@odddbrain/video/7725807160151559463

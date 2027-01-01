@@ -607,7 +607,7 @@ Voice George. Scripts `data/scripts/16jan.sh` and `17jan.sh`, facts and hooks in
 - [ ] Most people think they're better than average | better-than-average effect | crowded top step
 - [ ] The least skilled can feel most sure | Dunning-Kruger (M) | tiny hill, huge flag
 - [ ] You knew it all along, didn't you? | hindsight bias | rewrites his own prediction
-- [ ] You look for proof you're right | confirmation bias | detective with one-colour glasses
+- [x] You look for proof you're right | confirmation bias | detective with one-colour glasses
 - [x] That horoscope is about everyone | Barnum effect | same letter to every door
 - [ ] You trust one good trait too far | halo effect | halo polishes everything
 - [ ] Bad news sticks harder | negativity bias | velcro and teflon
