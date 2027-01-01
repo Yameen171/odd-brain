@@ -1,5 +1,5 @@
 # The code that took 51 years
-Posted: 1 January 2027, 20:30 UK, TikTok confirmed it, link to follow
+Posted: 1 January 2027, 20:31 UK, https://www.tiktok.com/@indeeptrouble/video/7725939614254452007
 Caption: 51 years to read one letter 🔓 Would you have kept trying? #truecrime #zodiac #codebreaking #unsolved #indeeptrouble
 
 Hooks: (1, used) "This page is a message from a killer. And for fifty one years, nobody on earth could read it." (2) "Three strangers solved a killer's letter, for fun." (3) "He wrote a secret message. It took the world half a century to find out he was laughing."
