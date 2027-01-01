@@ -34,20 +34,20 @@ def light(q,c,en,r,name='l'):
     d=bpy.data.lights.new(name,'POINT'); d.color=c; d.energy=en; d.shadow_soft_size=r; o=bpy.data.objects.new(name,d); o.location=q; sc.collection.objects.link(o); return o
 # a far street lamp, soft in the mist
 gl=mat('glow',(1,.62,.25),1,emit=16)
-for x,y in((-1.15,4.9),(-3.1,9.2)):
+for x,y in((-1.15,4.9),(-5.6,9.4)):
     o=lathe('lamp',[(0,-.12),(.07,-.1),(.10,.1),(0,.14)],gl,12); o.location=(x,y,2.75); q=lathe('post',[(.035,0),(.03,2.6)],blk,8); q.location=(x,y,0); light((x,y-.3,2.7),(1,.6,.28),45,.1)
-light((-3,6,7),(.42,.55,1),420,.6,'moon'); light((1.5,1.6,2.5),(.42,.55,1),50,.4,'rim'); light((-1.5,1.0,2.3),(.42,.55,1),40,.4,'rim2'); light((1.0,-2.6,2.2),(.5,.6,1),9,.6,'fill')
+light((-3,6,7),(.42,.55,1),420,.6,'moon'); light((1.5,1.6,2.5),(.42,.55,1),26,.4,'rim'); light((-1.5,1.0,2.3),(.42,.55,1),40,.4,'rim2'); light((1.0,-2.6,2.2),(.5,.6,1),5,.6,'fill')
 # the man in the mist
 def figure():
     prof=[(.15,0),(.16,.02),(.15,.4),(.19,.75),(.235,1.0),(.215,1.2),(.25,1.40),(.20,1.50),(.13,1.56),(.10,1.62),(.10,1.70),(.10,1.76),(.095,1.80),(.175,1.805),(.175,1.82),(.112,1.825),(.120,2.10),(0,2.105)]
-    o=lathe('him',prof,mat('blackest',(.002,.002,.004),1),28,1,.75); return o
+    o=lathe('him',prof,mat('blackest',(.001,.001,.002),1),28,1,.75); return o
 him=figure()
 for i in range(0,70):
     t=28.05+i*.035; u=(t-28.05)/2.1
     if u>1: break
-    him.location=(.05-u*2.4,4.3,abs(math.sin(t*5.2))*.03-.01); him.rotation_euler=(0,math.sin(t*5.2)*.025,0); him.keyframe_insert('location',frame=fr(t)); him.keyframe_insert('rotation_euler',frame=fr(t))
+    him.location=(.25-1.0*(1-(1-u)**2)+0*(u*2.4),2.75,abs(math.sin(t*5.2))*.03-.01); him.rotation_euler=(0,math.sin(t*5.2)*.025,0); him.keyframe_insert('location',frame=fr(t)); him.keyframe_insert('rotation_euler',frame=fr(t))
 # mist in layers, drifting
-for k,(y,al) in enumerate(((1.6,.16),(3.0,.28),(5.6,.42),(8.2,.5))):
+for k,(y,al) in enumerate(((1.6,.08),(3.0,.34),(5.6,.42),(8.2,.5))):
     o=plane((-9,y,-.2),(7,y,-.2),(7,y,5),(-9,y,5),[(0,0),(1,0),(1,1),(0,1)]); m=bpy.data.materials.new('mist'); m.use_nodes=True; q=m.node_tree; q.nodes.clear(); N=q.nodes.new; K=q.links.new; tc=N('ShaderNodeTexCoord'); mp=N('ShaderNodeMapping'); mp.inputs['Scale'].default_value=(.35,1,1); mp.inputs['Location'].default_value=(k*3.1,0,0); mp.inputs['Location'].keyframe_insert('default_value',frame=1); mp.inputs['Location'].default_value=(k*3.1+.5+.1*k,.3,0); mp.inputs['Location'].keyframe_insert('default_value',frame=230); nz=N('ShaderNodeTexNoise'); nz.inputs['Scale'].default_value=1.1; nz.inputs['Detail'].default_value=4; sp=N('ShaderNodeSeparateXYZ'); mr=N('ShaderNodeMapRange'); mr.inputs[1].default_value=.9; mr.inputs[2].default_value=.1; m1=N('ShaderNodeMapRange'); m1.inputs[1].default_value=.3; m1.inputs[2].default_value=.72; mu=N('ShaderNodeMath'); mu.operation='MULTIPLY'; m3=N('ShaderNodeMath'); m3.operation='MULTIPLY'; m3.inputs[1].default_value=al; mx=N('ShaderNodeMixShader'); tr=N('ShaderNodeBsdfTransparent'); em=N('ShaderNodeEmission'); em.inputs[0].default_value=(.10,.135,.23,1) if k!=2 else (.17,.15,.17,1); em.inputs[1].default_value=.9; ou=N('ShaderNodeOutputMaterial')
     K(tc.outputs['Object'],mp.inputs[0]); K(mp.outputs[0],nz.inputs['Vector']); K(nz.outputs['Fac'],m1.inputs[0]); K(tc.outputs['UV'],sp.inputs[0]); K(sp.outputs[1],mr.inputs[0]); K(m1.outputs[0],mu.inputs[0]); K(mr.outputs[0],mu.inputs[1]); K(mu.outputs[0],m3.inputs[0]); K(m3.outputs[0],mx.inputs[0]); K(tr.outputs[0],mx.inputs[1]); K(em.outputs[0],mx.inputs[2]); K(mx.outputs[0],ou.inputs[0]); o.data.materials.append(m); o.visible_shadow=False; o.visible_diffuse=False; o.visible_glossy=False
 # ---- lantern
@@ -67,8 +67,8 @@ hand={}
 for sd,sx in(('L',1),('R',-1)):
     e=bpy.data.objects.new('ik'+sd,None); sc.collection.objects.link(e); pl=bpy.data.objects.new('pole'+sd,None); sc.collection.objects.link(pl); pl.location=(sx*.75,.45,1.0); c=p.rig.pose.bones[f'lowerarm02.{sd}'].constraints.new('IK'); c.target=e; c.chain_count=4; hand[sd]=e
 E_=lambda o,t,q: (setattr(o,'location',V(q)),o.keyframe_insert('location',frame=fr(t)))
-low=(.27,-.44,h-.44); mid=(.25,-.47,h-.36); up=(.33,-.52,h-.02)
-for t,q in((A-.5,low),(27.9,(.265,-.45,h-.43)),(28.3,(.265,-.44,h-.43)),(28.95,(.30,-.36,h-.36)),(30.0,(.30,-.37,h-.37)),(30.75,mid),(31.4,up),(Z,(.335,-.525,h-.01))): E_(hand['L'],t,q)
+low=(.24,-.46,h-.33); mid=(.25,-.47,h-.33); up=(.33,-.52,h-.02)
+for t,q in((A-.5,low),(27.2,(.20,-.47,h-.31)),(27.9,(.25,-.45,h-.34)),(28.3,(.25,-.44,h-.34)),(28.95,(.30,-.36,h-.36)),(30.0,(.30,-.37,h-.37)),(30.75,mid),(31.4,up),(32.3,(.28,-.56,h+.03)),(33.2,(.40,-.57,h+.05)),(Z,(.41,-.57,h+.05))): E_(hand['L'],t,q)
 E_(hand['R'],A,(-.30,-.10,.95))
 for sd in 'L':
     for f in range(2,6):
@@ -83,7 +83,7 @@ B=lambda n,ks: [p.bone(n,t-A,e) for t,e in ks]
 def turn(ks):  # (t, side, down): side + = towards his left
     for t,sd,dn in ks:
         for n_,w,lag in(('head',.45,0),('neck02',.3,.05),('neck01',.25,.08)): p.bone(n_,t+lag-A,(dn*w,sd*w,0))
-turn([(A-.3,10,27),(27.5,7,29),(28.42,7,28),(28.95,62,2),(29.5,60,1),(30.25,58,2),(30.85,4,10),(31.45,6,-9),(Z,8,-12)])
+turn([(A-.3,16,13),(27.5,8,17),(28.42,8,16),(28.95,62,2),(29.5,60,1),(30.25,58,2),(30.85,4,10),(31.45,6,-9),(Z,8,-12)])
 B('spine01',[(A-.3,(5,0,0)),(28.5,(5,0,0)),(29.15,(1,12,0)),(30.35,(1,12,0)),(31.0,(3,0,0)),(31.6,(-2,0,0)),(Z,(-3,0,0))])
 for sd in 'LR': B('eye.'+sd,[(A-.3,(10,2,0)),(27.0,(11,-5,0)),(27.9,(10,2,0)),(28.16,(9,2,0)),(28.26,(-2,26,0)),(28.6,(-2,26,0)),(28.95,(0,6,0)),(29.4,(0,10,0)),(29.9,(0,-4,0)),(30.42,(0,-22,0)),(30.9,(4,0,0)),(31.15,(-12,0,0)),(Z,(-9,0,0))])
 # face
@@ -93,7 +93,7 @@ F(A-.3,**base); F(28.1,**base); F(28.35,**{**base,'eye_closure':0,'eye_opened_up
 for t in(26.75,30.55): F(t-.07,eye_closure=.1); F(t,eye_closure=1); F(t+.05,eye_closure=1); F(t+.14,eye_closure=.05)
 # ---- cameras
 cam=[]
-for nme,lens,fs in(('c1',58,2.0),('c2',34,3.2)):
+for nme,lens,fs in(('c1',50,2.0),('c2',34,3.2)):
     c=bpy.data.cameras.new(nme); c.lens=lens; c.sensor_fit='VERTICAL'; c.sensor_height=36; c.dof.use_dof=True; c.dof.aperture_fstop=fs; o=bpy.data.objects.new(nme,c); sc.collection.objects.link(o); cam.append(o)
 def look(o,t,frm,to,foc=None):
     o.location=V(frm); d=V(to)-V(frm); o.rotation_mode='QUATERNION'; o.rotation_quaternion=d.to_track_quat('-Z','Y'); o.keyframe_insert('location',frame=fr(t)); o.keyframe_insert('rotation_quaternion',frame=fr(t)); o.data.dof.focus_distance=foc or d.length; o.data.dof.keyframe_insert('focus_distance',frame=fr(t))
@@ -101,8 +101,8 @@ hd=V((0,-.10,h+.03))
 N_=lambda t,k: (math.sin(t*1.3+k)+math.sin(t*2.9+k*2)*.4)*.0035
 t=A
 while t<=Z+.05:
-    u=(t-A)/(CUT-A); s=u*u*(3-2*u) if u<1 else 1; o=V((.50-s*.10+N_(t,0),-1.50+s*.34+N_(t,2),h-.10+N_(t,4))); look(cam[0],t,o,hd+V((.045,0,-.035)),(hd-o).length-.02)
-    w=(t-CUT)/(Z-CUT); o=V((.40-w*.05+N_(t,1),.98-w*.16,h+.14+N_(t,3))); look(cam[1],t,o,V((.52,-1.55,h+.10)),None); t+=.1
+    u=(t-A)/(CUT-A); s=u*u*(3-2*u) if u<1 else 1; o=V((.58-s*.18+N_(t,0),-1.50+s*.34+N_(t,2),h-.30+s*.20+N_(t,4))); look(cam[0],t,o,hd+V((.06-s*.015,0,-.13+s*.095)),(hd-o).length-.02)
+    w=(t-CUT)/(Z-CUT); o=V((.22+w*.10+N_(t,1)*1.6,1.02-w*.42,h+.12+N_(t,3)*1.6)); look(cam[1],t,o,V((.52,-1.55,h+.10)),None); t+=.1
 mk=sc.timeline_markers; a=mk.new('a',frame=1); a.camera=cam[0]; a=mk.new('b',frame=round(fr(CUT))); a.camera=cam[1]; sc.camera=cam[0]
 # lantern physics from the moving hand
 sc.render.fps=FPS; sc.frame_start=1; sc.frame_end=NF-1; PB=p.rig.pose.bones; pos=[]
@@ -112,7 +112,7 @@ for f in range(NF):
     v=(pos[f]-pv)*FPS; ac=(v-lv)*FPS if f>1 else V((0,0,0)); pv=pos[f]; lv=v
     for _ in range(4): 
         for k in(0,1): ve[k]+=(-46*an[k]-max(-9,min(9,ac[k]))*2.2-1.6*ve[k])/FPS/4; an[k]+=ve[k]/FPS/4
-    lan.rotation_euler=(-an[1],an[0],.3); R=Euler(lan.rotation_euler).to_matrix(); lan.location=pos[f]-R@V((0,0,.150)); lan.keyframe_insert('location',frame=f+1); lan.keyframe_insert('rotation_euler',frame=f+1); fl.data.energy=15*(1+.05*math.sin(f*.9)+.04*math.sin(f*2.1)); fl.data.keyframe_insert('energy',frame=f+1)
+    lan.rotation_euler=(-an[1],an[0],.3); R=Euler(lan.rotation_euler).to_matrix(); lan.location=pos[f]-R@V((0,0,.150)); lan.keyframe_insert('location',frame=f+1); lan.keyframe_insert('rotation_euler',frame=f+1); fl.data.energy=(15 if f<160 else 26)*(1+.05*math.sin(f*.9)+.04*math.sin(f*2.1)); fl.data.keyframe_insert('energy',frame=f+1)
 w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True; w.node_tree.nodes['Background'].inputs[0].default_value=(.02,.03,.07,1); w.node_tree.nodes['Background'].inputs[1].default_value=.22
 sc.render.engine='CYCLES'; sc.cycles.samples=16; sc.cycles.use_denoising=True; sc.cycles.max_bounces=4; sc.cycles.caustics_reflective=False; sc.cycles.caustics_refractive=False; sc.render.use_persistent_data=True; sc.view_settings.view_transform='AgX'; sc.view_settings.look='AgX - Medium High Contrast'; sc.render.use_motion_blur=False
 sc.render.resolution_x=720; sc.render.resolution_y=1280

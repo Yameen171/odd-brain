@@ -1,5 +1,5 @@
 # Real 3D people for In Deep Trouble (Blender + MPFB, free; people, skins and clothes are CC0). Run with the bpy python; needs setup.py run first (M, L, H, T).
-import math, glob, random
+import math, glob, random, re
 from mathutils import Vector as V, kdtree
 U = L.get_user_data(); TR = L.get_mpfb_data('targets')
 def one(p): return sorted(glob.glob(p))[0]
@@ -98,9 +98,10 @@ class Person:
         m = bpy.data.materials.new('hair'); m.use_nodes = True; p = m.node_tree.nodes['Principled BSDF']; p.inputs['Base Color'].default_value = (*col, 1); p.inputs['Roughness'].default_value = .45
         o = mesh('moustache', v, f, m); s.hang(o); s.follow(o, roots); return o
     def coat(s, col=(.012, .016, .032), z0=.55, out=.013):  # a heavy police tunic grown from the person's own body
-        b = s.b; nk = s.jn('neck'); hand = abs(s.jn('l-hand').x); body = b.vertex_groups['body'].index; keep = set()
+        b = s.b; nk = s.jn('neck'); hand = abs(s.jn('l-hand').x); body = b.vertex_groups['body'].index; keep = set(); gall = {g.index: g.name for g in b.vertex_groups}
         for v in b.data.vertices:
             p = s.p[v.index]
+            if any(re.match('finger|metacarpal|wrist', gall[g.group]) and g.weight > .25 for g in v.groups): continue
             if any(g.group == body for g in v.groups) and z0 < p.z < nk.z + .010 + max(0, p.y + .02) * .25 and abs(p.x) < hand - .012: keep.add(v.index)
         idx = {}; vs = []; fs = []
         for p in b.data.polygons:
