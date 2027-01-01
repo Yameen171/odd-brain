@@ -5,5 +5,6 @@ import {DeepReporterComposition} from "./Reporter";
 import {DeepFootprintsComposition} from "./Footprints";
 import {DeepDateComposition} from "./Dating";
 import {DeepStoneComposition} from "./Stone";
+import {DeepCaptainComposition} from "./Captain";
 
-registerRoot(() => <><DeepReporterComposition /><DeepFootprintsComposition /><DeepDateComposition /><DeepStoneComposition /></>);
+registerRoot(() => <><DeepReporterComposition /><DeepFootprintsComposition /><DeepDateComposition /><DeepStoneComposition /><DeepCaptainComposition /></>);
