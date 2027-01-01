@@ -90,3 +90,8 @@ Skills read on 1 January (code read, nothing run, all free):
 - **doorlessai/explainer-video** (MIT, 8,500 stars): best find. 2D styles with simple faces in full places, all drawn in code: `oversimplified-history-stage`, `stick-qa-history`, `nation-animated-chronicle`. Learn how they draw wood, barrels, crowds, skies, light; about 700 lines for 24 seconds. Styles imitate real channels: take the craft, never the characters or look.
 - **upbrew-tech/svg-creator-skill** (Apache 2.0): light side, dark side, coloured shadows, glow, texture; draw, look, fix, look again.
 - **SyedBahjat/claude-stickman-shorts** (MIT): vertical, Remotion; light pools, dark corners, blurred room behind close-ups, a cut every 2 to 6 seconds.
+
+Narrator, measured 1 January (crayon_capital, 3 videos, against ours on the ring script):
+- crayon: 143 to 170 words a minute, deep (101 to 106 Hz), voice moves 8 to 10 semitones up and down. George now: 194 words, 112 Hz, only 5. George in whole paragraphs: 224, 116 Hz, 6. Qwen3-TTS VoiceDesign (British man): 155, 121 Hz, 8.5, so by far the closest.
+- The owner (21:45) leans to Qwen: find a voice close to crayon_capital, a made-up one, never a copy of the real person. Aim: about 103 Hz, 155 to 165 words a minute, lively up and down. Recording waits until Claude Y's new ring script is checked. Once picked, keep one master sample and use it for every video (test that it stays the same).
+- Qwen makes 47 seconds in about 6.5 minutes here. `tools/qwen.py` is the recipe.
