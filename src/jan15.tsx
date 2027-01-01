@@ -1,0 +1,8 @@
+import React from "react";
+import {L, N, Txt} from "./film";
+// small shared pieces for 263 to 270 (Claude Y)
+export const CR = "#fffaf0", RED = "#e2574c", GOLD = "#f2b93a", P2 = (a: number, b: number, k: number) => a + (b - a) * k;
+export const wide = (s: string, z: number) => [...s].reduce((q, l) => q + ("WM".includes(l) ? 0.98 : "I.,'!1:".includes(l) ? 0.4 : l === " " ? 0.3 : 0.74), 0) * z;
+export const Tag: React.FC<{k: number; x?: number; y?: number; r?: number; z?: number; f?: string; c?: string; children: string}> = ({k, x = 540, y = 320, r = -3, z = 104, f = CR, c = N, children}) => { const w = wide(children, z) + z * 0.9; return k < 0.02 ? null : <g transform={`translate(${x} ${y}) rotate(${r}) scale(${k})`}><rect x={-w / 2} y={-z * 0.78} width={w} height={z * 1.5} rx={z * 0.24} fill={f} {...L} /><Txt y={z * 0.33} size={z} fill={c}>{children}</Txt></g>; };
+export const Eyes: React.FC<{t: number; i?: number; d?: number; r?: number; look?: [number, number]; wide?: boolean}> = ({t, i = 0, d = 20, r = 13, look = [0, 0], wide: w}) => (t * 0.5 + i * 0.37) % 1.6 < 0.05 ? <path d={`M${-d - r} 0h${r * 2}M${d - r} 0h${r * 2}`} stroke={N} strokeWidth={r * 0.45} strokeLinecap="round" /> : <g>{[-d, d].map((x) => <g key={x}><ellipse cx={x} rx={r} ry={w ? r * 1.5 : r * 1.2} fill="#fff" stroke={N} strokeWidth={r * 0.32} /><circle cx={x + look[0]} cy={r * 0.12 + look[1]} r={r * 0.5} fill={N} /></g>)}</g>;
+export const Bg: React.FC<{c: string; c2?: string; y?: number}> = ({c, c2, y = 1300}) => <g><rect x={-900} y={-900} width={2900} height={4000} fill={c} />{c2 && <rect x={-900} y={y} width={2900} height={2600} fill={c2} />}</g>;
