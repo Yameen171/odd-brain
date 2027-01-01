@@ -1,0 +1,370 @@
+{
+ "total": 74.741,
+ "lines": [
+  {
+   "text": "He's flying to California.",
+   "start": 0.0,
+   "dur": 1.409,
+   "words": [
+    0.0,
+    0.2,
+    0.46,
+    0.68
+   ]
+  },
+  {
+   "text": "And he's just landed in Ireland.",
+   "start": 2.139,
+   "dur": 1.57,
+   "words": [
+    2.139,
+    2.279,
+    2.459,
+    2.599,
+    2.939,
+    3.159
+   ]
+  },
+  {
+   "text": "It's nineteen thirty eight, and he's called Douglas Corrigan. And he's got an old plane that he's fixed up himself. And it's his dream to fly across the Atlantic.",
+   "start": 4.139,
+   "dur": 8.314,
+   "words": [
+    4.139,
+    4.359,
+    4.519,
+    4.979,
+    5.479,
+    5.599,
+    5.759,
+    5.959,
+    6.319,
+    7.359,
+    7.399,
+    7.559,
+    7.719,
+    7.839,
+    8.039,
+    8.319,
+    8.519,
+    8.699,
+    8.899,
+    9.079,
+    10.119,
+    10.199,
+    10.419,
+    10.579,
+    10.839,
+    11.079,
+    11.319,
+    11.679,
+    11.919
+   ]
+  },
+  {
+   "text": "And he asks for permission. And they look at his plane, and they say no. And he asks them again, and they say no.",
+   "start": 12.883,
+   "dur": 6.971,
+   "words": [
+    12.883,
+    13.023,
+    13.123,
+    13.403,
+    13.723,
+    14.763,
+    15.003,
+    15.103,
+    15.243,
+    15.383,
+    15.523,
+    16.323,
+    16.423,
+    16.563,
+    16.743,
+    17.523,
+    17.683,
+    17.823,
+    18.043,
+    18.263,
+    19.083,
+    19.223,
+    19.383,
+    19.563
+   ]
+  },
+  {
+   "text": "Because it's a wreck.",
+   "start": 20.584,
+   "dur": 0.891,
+   "words": [
+    20.584,
+    20.844,
+    21.104,
+    21.184
+   ]
+  },
+  {
+   "text": "So he says, fine. I'll just fly home to California then. And that's west.",
+   "start": 21.905,
+   "dur": 4.128,
+   "words": [
+    21.905,
+    22.085,
+    22.205,
+    22.625,
+    23.285,
+    23.425,
+    23.565,
+    23.805,
+    24.005,
+    24.145,
+    24.605,
+    25.305,
+    25.365,
+    25.665
+   ]
+  },
+  {
+   "text": "And he takes off from New York, and it's foggy. And everybody's watching.",
+   "start": 26.463,
+   "dur": 3.707,
+   "words": [
+    26.463,
+    26.583,
+    26.683,
+    26.883,
+    27.163,
+    27.343,
+    27.503,
+    28.043,
+    28.083,
+    28.283,
+    29.103,
+    29.203,
+    29.723
+   ]
+  },
+  {
+   "text": "And he goes east. And he just keeps going.",
+   "start": 31.0,
+   "dur": 2.189,
+   "words": [
+    31.0,
+    31.12,
+    31.2,
+    31.38,
+    32.2,
+    32.28,
+    32.4,
+    32.54,
+    32.74
+   ]
+  },
+  {
+   "text": "And there's petrol leaking onto his feet. So he gets a screwdriver, and he makes a hole in the floor, and lets it out. And he's got two boxes of fig biscuits, and two bars of chocolate.",
+   "start": 33.62,
+   "dur": 10.031,
+   "words": [
+    33.62,
+    33.74,
+    34.0,
+    34.32,
+    34.62,
+    34.96,
+    35.2,
+    35.98,
+    36.14,
+    36.24,
+    36.36,
+    36.52,
+    37.38,
+    37.5,
+    37.58,
+    37.72,
+    37.9,
+    38.08,
+    38.24,
+    38.34,
+    38.9,
+    39.06,
+    39.2,
+    39.36,
+    40.0,
+    40.18,
+    40.36,
+    40.52,
+    40.76,
+    41.18,
+    41.42,
+    41.58,
+    42.42,
+    42.52,
+    42.72,
+    42.98,
+    43.22
+   ]
+  },
+  {
+   "text": "And twenty eight hours later, he lands in Dublin. And he gets out, and he says,",
+   "start": 44.081,
+   "dur": 4.153,
+   "words": [
+    44.081,
+    44.221,
+    44.421,
+    44.681,
+    44.921,
+    45.261,
+    45.481,
+    45.741,
+    45.961,
+    46.761,
+    46.941,
+    47.021,
+    47.181,
+    47.681,
+    47.741,
+    47.861
+   ]
+  },
+  {
+   "text": "where am I?",
+   "start": 48.964,
+   "dur": 0.548,
+   "words": [
+    48.964,
+    49.184,
+    49.284
+   ]
+  },
+  {
+   "text": "And he says that it was cloudy, and he'd read his compass wrong.",
+   "start": 49.942,
+   "dur": 2.894,
+   "words": [
+    49.942,
+    50.062,
+    50.182,
+    50.342,
+    50.582,
+    50.682,
+    50.802,
+    51.542,
+    51.602,
+    51.762,
+    51.922,
+    52.102,
+    52.402
+   ]
+  },
+  {
+   "text": "And he kept a straight face.",
+   "start": 53.665,
+   "dur": 1.424,
+   "words": [
+    53.665,
+    53.785,
+    53.885,
+    54.065,
+    54.265,
+    54.505
+   ]
+  },
+  {
+   "text": "And they couldn't stop laughing. So they took his licence away for two weeks. And it took him about that long to get home on the boat.",
+   "start": 55.519,
+   "dur": 6.852,
+   "words": [
+    55.519,
+    55.639,
+    55.759,
+    56.099,
+    56.299,
+    57.399,
+    57.579,
+    57.719,
+    57.899,
+    58.059,
+    58.399,
+    58.739,
+    58.979,
+    59.199,
+    60.119,
+    60.179,
+    60.279,
+    60.419,
+    60.579,
+    60.799,
+    61.019,
+    61.279,
+    61.459,
+    61.599,
+    61.779,
+    61.939,
+    62.039
+   ]
+  },
+  {
+   "text": "And when he got to New York, there were a million people waiting for him. And one newspaper printed the whole headline backwards.",
+   "start": 62.801,
+   "dur": 6.208,
+   "words": [
+    62.801,
+    62.921,
+    63.001,
+    63.101,
+    63.301,
+    63.481,
+    63.621,
+    64.041,
+    64.101,
+    64.221,
+    64.381,
+    64.581,
+    64.961,
+    65.241,
+    65.541,
+    66.181,
+    66.341,
+    66.561,
+    66.921,
+    67.401,
+    67.601,
+    67.821,
+    68.241
+   ]
+  },
+  {
+   "text": "And people asked him about it for the rest of his life.",
+   "start": 69.439,
+   "dur": 2.307,
+   "words": [
+    69.439,
+    69.579,
+    69.839,
+    70.119,
+    70.279,
+    70.539,
+    70.679,
+    70.819,
+    70.939,
+    71.079,
+    71.279,
+    71.379
+   ]
+  },
+  {
+   "text": "And he never, ever admitted it.",
+   "start": 72.677,
+   "dur": 1.634,
+   "words": [
+    72.677,
+    72.817,
+    72.937,
+    73.457,
+    73.677,
+    74.057
+   ]
+  }
+ ]
+}
