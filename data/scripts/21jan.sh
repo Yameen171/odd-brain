@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # TikToks of 21 January, 346 to 360 (346 to 352 Claude G, 353 to 360 Claude Y). Voice George: GEORGE=path/to/python ONLY="346" bash data/scripts/21jan.sh. Facts: 21jan.md
-# TikToks of 20 January, 331 to 345 (331 to 337 Claude G, 338 to 345 Claude Y). Voice George: GEORGE=path/to/python ONLY="331" bash data/scripts/20jan.sh. Facts: 20jan.md
+cd "$(dirname "$0")/../.."; s() { n=$1; shift; [ -z "$ONLY" ] || [[ " $ONLY " == *" $n "* ]] || return 0; [ -n "$AGAIN" ] || [ ! -f src/v$n.json ] || return 0; T=${TMPDIR:-/tmp}/sayjan; mkdir -p $T; "${GEORGE:-python3}" tools/george.py $T/v$n "$@" && ffmpeg -v error -y -i $T/v$n.wav -ar 48000 public/v$n.wav && cp $T/v$n.json src/v$n.json; }
 s 346 "He's holding a mirror, and a knife." pause:0.3 "And the patient's him." \
 "It's nineteen sixty one, and he's called Leonid. And he's in Antarctica, with twelve other men. And he's their doctor." \
 "And one morning his tummy hurts. And it gets worse. And he knows exactly what it is. It's his appendix, and it's going to burst." \

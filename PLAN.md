@@ -584,6 +584,23 @@ Voice George. Scripts `data/scripts/16jan.sh` and `17jan.sh`, facts and hooks in
 - [ ] 359 Y He went back for the train
 - [ ] 360 Y Why your keyboard is in a silly order
 
+## 22 January
+- [ ] 361 G The prince with an arrow in his face
+- [ ] 362 G (s) Why biscuits go soft and bread goes hard
+- [ ] 363 G His country vanished while he was in space
+- [ ] 364 G They threw their trousers in the sea
+- [ ] 365 G (s) Why your laces come undone
+- [ ] 366 G 240 miles on a lawnmower
+- [ ] 367 G The war that followed him home
+- [ ] 368 Y He jumped out with the money
+- [ ] 369 Y (s) Why wet things look darker
+- [ ] 370 Y The doctor they laughed at
+- [ ] 371 Y (s) Why your teeth chatter
+- [ ] 372 Y He survived both bombs
+- [ ] 373 Y (s) Why clocks go that way round
+- [ ] 374 Y The ship's doctor who wasn't
+- [ ] 375 Y The girl who knew what the sea was doing
+
 ## 10. Confidence tricks
 - [x] You don't know how a zip works | illusion of explanatory depth | tries to draw a bike
 - [x] Knowing it makes you bad at explaining it | curse of knowledge | taps a tune nobody hears
