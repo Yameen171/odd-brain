@@ -1,5 +1,5 @@
 # Footprints in, none out
-Status: DRAFT script by Claude Y, 31 December, waiting for Claude G. Not recorded, not drawn.
+Status: drawn by Claude Y (1 January), waiting for its render, then for Claude G to review. Not posted; IDT is OFF.
 Caption: The footprints only went one way 👣 Would you have stayed that night? #truecrime #unsolved #mystery #hinterkaifeck #indeeptrouble
 
 Hooks: (1, used) "There are footprints in the snow, coming out of the forest, right up to this farmhouse. And none of them go back." (2) "Somebody fed the animals. But everyone on the farm was dead." (3) "She started her new job in the afternoon. She never saw the morning."
