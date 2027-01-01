@@ -27,6 +27,7 @@ import {DeadpopeComposition} from "./Deadpope";
 import {ChristieComposition} from "./Christie";
 import {NowantsComposition} from "./Nowants";
 import {FogfilmComposition} from "./Fogfilm";
+import {OverwallComposition} from "./Overwall";
 import {DeepReporterComposition} from "./deep/Reporter";
 import {DeepFacesComposition} from "./deep/Faces";
 import {DeepScareComposition} from "./deep/Scare";
@@ -556,6 +557,7 @@ export const RemotionRoot: React.FC = () => (
     <ChristieComposition />
     <NowantsComposition />
     <FogfilmComposition />
+    <OverwallComposition />
     <DeepReporterComposition />
     <LawnchairComposition />
     <SidecolourComposition />
