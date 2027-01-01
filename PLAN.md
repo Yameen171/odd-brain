@@ -454,6 +454,39 @@ Facts to keep to on 13 January:
 - [ ] The reward is in the wanting | anticipation | parcel better before opening
 - [ ] Just start for five minutes | task starting (M) | boulder that rolls once nudged
 
+## 14 January (241 to 255) and 15 January (256 to 270): chosen 1 January by Claude G
+Voice George. Long ones 62 to 80 seconds, short ones 20 to 40. Three hooks each, two sources each. Long ones are true stories that start at their strangest moment. "(s)" is short, the rest are long. G = Claude G, Y = Claude Y.
+- [ ] 241 G Your second stomach for pudding | sensory-specific satiety; the 2025 Science mouse study of sugar and full mice (breakout on 4 channels)
+- [ ] 242 G (s) Why they paint the railway white | rails get far hotter than the air; Network Rail says about 5 to 10 degrees cooler
+- [ ] 243 G The bear who joined the army | Wojtek, Polish II Corps, Monte Cassino 1944, enlisted as a private, later Edinburgh Zoo; carrying shells rests on soldiers' accounts
+- [ ] 244 G (s) Does gum stay in you for seven years? | no; it passes like other food
+- [ ] 245 G The country invaded by mistake | Swiss soldiers wander into Liechtenstein, 1 March 2007
+- [ ] 246 G Pepsi's navy | 1989 Soviet deal for old submarines and ships; "6th largest navy" is a myth, they were scrap: make that the twist
+- [ ] 247 G The army made of straw | Zhang Xun, siege of Yongqiu, 756: straw men lowered at night to collect arrows, then real men (breakout)
+- [ ] 248 Y (s) The letter they dropped from the alphabet | & was recited as the 27th letter, "and per se and"
+- [ ] 249 Y She bought a castle with one cowhide | Dido and Carthage: say it is a legend; the real maths is why a circle holds the most land (breakout)
+- [ ] 250 Y The dead man who fooled Hitler | Operation Mincemeat, 1943; gentle and respectful, name Glyndwr Michael kindly
+- [ ] 251 Y The street that flooded with beer | London, 17 October 1814; people died, so no jokes about them; drunken-crowd stories are not proved
+- [ ] 252 Y (s) Why bridges have metal teeth | expansion joints; heat makes the bridge longer (breakout)
+- [ ] 253 Y Garfield phones on a beach for 35 years | Brittany; the lost container found in a cave in 2019
+- [ ] 254 Y The cat who wrote a physics paper | F. D. C. Willard (Chester), 1975, Jack Hetherington had typed "we"
+- [ ] 255 Y (s) How a cut stops bleeding | platelets and fibrin; no medical advice, no gore (breakout)
+- [ ] 256 G The woman on the Declaration of Independence | Mary Katharine Goddard, printed it in January 1777 with her full name (breakout)
+- [ ] 257 G (s) The rat that couldn't stop pressing | Olds and Milner, 1954; wanting is not the same as liking
+- [ ] 258 G The tree that owns itself | Athens, Georgia; the deed was never found, the first tree fell in 1942, its acorn grew the second
+- [ ] 259 G The day the sun set fire to the telegraph | Carrington, September 1859; two operators talked with the batteries off
+- [ ] 260 G (s) Why you've got eyebrows | sweat, and showing what you feel; say what is only likely
+- [ ] 261 G The ship that wouldn't sink | SS Baychimo, left in the ice in 1931, seen for decades, last in 1969
+- [ ] 262 G The penguin who outranks you | Sir Nils Olav, Edinburgh Zoo, Norwegian King's Guard
+- [ ] 263 Y (s) Why ice is slippery | the old pressure answer is too weak; say what is still argued
+- [ ] 264 Y They put a dead pope on trial | Formosus, 897; strange and gentle, no gore
+- [ ] 265 Y The eleven days Agatha Christie vanished | December 1926; why is not known, accuse nobody, no talk of her mind
+- [ ] 266 Y (s) Why the sea's salty and rivers aren't | rivers carry tiny amounts, the water leaves and the salt stays
+- [ ] 267 Y The land nobody wants | Bir Tawil, between Egypt and Sudan; the two maps of 1899 and 1902; people do pass through and work there
+- [ ] 268 Y How Kodak found out about the atom bomb | fogged film in 1945, Julian Webb traced it to the straw in the packing
+- [ ] 269 Y (s) Your rumbling tummy isn't always hunger | the cleaning wave between meals
+- [ ] 270 Y They sewed a balloon to escape | Strelzyk and Wetzel families, East Germany, 16 September 1979
+
 ## 10. Confidence tricks
 - [x] You don't know how a zip works | illusion of explanatory depth | tries to draw a bike
 - [x] Knowing it makes you bad at explaining it | curse of knowledge | taps a tune nobody hears
