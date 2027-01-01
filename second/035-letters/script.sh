@@ -1,7 +1,7 @@
 # Voice for IDT 035 (George). Run from the repo root.
 "${GEORGE:-python3}" tools/george.py second/035-letters/voice \
  "This man was caught because he accused somebody else of murder. And there was just one problem. Nobody knew there had been a murder." pause:0.5 \
- "It is eighteen ninety one, in London. A famous doctor opens a letter. And it says, you poisoned a girl called Matilda Clover. Pay me, or I'll tell everybody." pause:0.5 \
+ "It is eighteen ninety one, in London. A famous doctor opens a letter. And it says, you poisoned a woman called Matilda Clover. Pay me, or I'll tell everybody." pause:0.5 \
  "The doctor has never heard of her. So he gives the letter to the police. And they put it away in a drawer." pause:0.5 \
  "Because Matilda Clover wasn't murdered. Her doctor said that it was drink. It was there, on the certificate." pause:0.5 \
  "But then, more women die in the same part of London. And now it is poison. And somebody remembers that letter." pause:0.5 \
