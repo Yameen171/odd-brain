@@ -12,9 +12,17 @@ Format: hook line | what it is | main visual idea
 - Sat 2 Jan: London Bridge moves to Arizona
 - Sun 3 Jan: the night the Leaning Tower of Pisa nearly fell
 - Mon 4 Jan: the Boston molasses flood
-- Tue 5 Jan: the Winchester Mystery House, legend against record (written, voiced, drawn; waiting to render)
-- Wed 6 Jan: the Vasa, the ship that sank in 20 minutes (written, voiced, drawn; waiting to render)
-- Thu 7 Jan: the diver under Winchester Cathedral (written, voiced, drawn; waiting to render)
+- Tue 5 Jan: the Winchester Mystery House, legend against record
+- Wed 6 Jan: the Vasa, the ship that sank in 20 minutes
+- Thu 7 Jan: the diver under Winchester Cathedral
+- Fri 8 Jan: the Tacoma Narrows bridge
+- Sat 9 Jan: the woman behind the Brooklyn Bridge
+- Sun 10 Jan: the Stone of Destiny
+- Mon 11 Jan: the Chrysler Building's hidden spire
+- Tue 12 Jan: the Eddystone Lighthouse
+- Wed 13 Jan: the Antikythera mechanism (all finished to here)
+- Thu 14 Jan: the stolen Irish Crown Jewels (to make)
+- Fri 15 Jan: the Statue of Liberty nobody would pay for (to make)
 
 ## Running order: 29 December
 Make these in this order, whatever the series rule says. If one fails its checks, swap in another topic. LONG = 62 to 80 seconds. After these, choose from the lists below.
