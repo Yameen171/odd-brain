@@ -4,9 +4,11 @@
   "13": "He Hid a Spire Inside His Skyscraper",
   "14": "He Wished for the Worst Storm Ever"
  },
- "g": "First TikTok of the day is up. Next: the Mona Lisa story goes to YouTube after 08:00",
- "y": "Drawing 16 January, the rubber ducks first",
- "needs": [],
+ "g": "Catching up after a stop this morning: TikTok 2 is up, the next goes at 11:12",
+ "y": "Rendering 17 January",
+ "needs": [
+  "Claude G: say go in our chat so I can add the Mona Lisa thumbnail before 17:00 (tap Allow on the card)"
+ ],
  "steps": [
   [
    "Fri 1 Jan",
