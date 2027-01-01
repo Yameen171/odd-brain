@@ -15,7 +15,7 @@ s 287 "Your mouth isn't burning." pause:0.3 "But your brain's rung the fire brig
 "So you've had a chilli. And now your face is red, and your nose is running, and you're sweating. And nothing's hot. You could've kept it in the fridge." \
 "But there's an alarm in your mouth. And it goes off when something's hot enough to hurt you. And the stuff in chilli sets it off." pause:0.3 "So as far as your brain knows, you've eaten a candle." \
 "So it does everything it can to cool you down." \
-"And water doesn't help. Because it's more like an oil, so you're just giving it a lift around your mouth. But milk does. It grabs hold of it, and it washes it off." \
+"And water doesn't help. Because it's more like an oil, so you're just giving it a lift around your mouth. But milk can help. It grabs hold of it, and it carries it off." \
 "And birds hardly feel it at all." pause:0.3 "So they eat the chillies, and they drop the seeds all over the place. Which is probably what the plant wanted." \
 "It wanted birds." pause:0.5 "And it got us. With a can of lager."
 s 288 "This town doesn't get any sun." pause:0.3 "So they put three giant mirrors on a mountain." \
@@ -24,12 +24,12 @@ s 288 "This town doesn't get any sun." pause:0.3 "So they put three giant mirror
 "And a man called Sam Eyde built the town, for his factory. And in nineteen thirteen, there's this idea, to put a mirror up there. And nobody knew how to do it." \
 "So they built a cable car instead. So people could go up, and stand in the sun for a bit, and come back down." \
 "And a hundred years go by. And an artist called Martin moves in. And he's got a little one. And every day, he has to push the pram a bit further down the valley, just to find some sun." \
-"So he says, can't we move it?" pause:0.4 "And a lot of people thought that it was a waste of money." \
+"So he says, can't we move it?" pause:0.4 "And it took years to get the money." \
 "But they built it. There's three big mirrors, and a computer that turns them. So they follow the sun all day. And they throw one patch of light, right onto the town square." \
-"And on the first day, everybody came out. And they had sunglasses on, and there were deckchairs." \
+"And on the first day, about a thousand people came out. And the kids had sunglasses on. And the clouds moved, and there it was. And they all cheered." \
 "And it's only the size of a couple of tennis courts." pause:0.5 "But it's the first time they'd ever had a winter sun. And they'd had to fetch it themselves."
 s 289 "This doctor's about to drink something horrible." pause:0.3 "Because nobody'll believe him." \
-"It's nineteen eighty four, in Australia, and he's called Barry Marshall. And back then, if you had a sore in your stomach, everybody knew what it was. It was stress. You need to calm down, and have some milk." \
+"It's nineteen eighty four, in Australia, and he's called Barry Marshall. And back then, if you had a sore in your stomach, everybody knew what it was. It was stress. Or you'd been eating the wrong things." \
 "And Barry's friend Robin keeps finding these tiny, curly little germs, in the stomachs of people who've got them." pause:0.3 "And they think, what if it's that?" \
 "And everybody laughs. Because nothing can live in your stomach. It's full of acid." \
 "And he can't test it on animals, because it doesn't work. And he can't just give it to somebody. So there's only one person left." pause:0.4 "So he gets a cup of the germs, and he stirs it up, and he drinks it." \
@@ -46,10 +46,10 @@ s 290 "You're blinking too much." pause:0.3 "And nobody knew why." \
 "So it might be a tiny little rest. Like a full stop." pause:0.5 "And now you're doing it on purpose, and it feels really weird."
 s 291 "He's flying to California." pause:0.3 "And he's just landed in Ireland." \
 "It's nineteen thirty eight, and he's called Douglas Corrigan. And he's got an old plane that he's fixed up himself. And it's his dream to fly across the Atlantic." \
-"And he asks for permission. And they look at his plane, and they say no. And he asks them again, and they say no." pause:0.3 "Because it's a wreck. The door's tied on with wire." \
+"And he asks for permission. And they look at his plane, and they say no. And he asks them again, and they say no." pause:0.3 "Because it's a wreck." \
 "So he says, fine. I'll just fly home to California then. And that's west." \
 "And he takes off from New York, and it's foggy. And everybody's watching." pause:0.4 "And he goes east. And he just keeps going." \
-"And there's petrol leaking onto his feet. So he gets a screwdriver, and he makes a hole in the floor, and lets it out. And he's got two boxes of fig biscuits, and some chocolate." \
+"And there's petrol leaking onto his feet. So he gets a screwdriver, and he makes a hole in the floor, and lets it out. And he's got two boxes of fig biscuits, and two bars of chocolate." \
 "And twenty eight hours later, he lands in Dublin. And he gets out, and he says," pause:0.3 "where am I?" \
 "And he says that it was cloudy, and he'd read his compass wrong." pause:0.4 "And he kept a straight face." \
 "And they couldn't stop laughing. So they took his licence away for two weeks. And it took him about that long to get home on the boat." \
@@ -70,7 +70,7 @@ s 293 "They're having a funeral." pause:0.3 "And it's for his leg. He's stood ri
 "And he was quite unpopular before that. But now he's a hero. So he makes sure that nobody forgets it." \
 "And four years later, he's back in charge. So he digs the leg up. And he puts it in a glass box, and it goes through the city in a fancy carriage. And there's cannons, and there's poems." pause:0.4 "For a leg." \
 "And it gets its own monument." \
-"But then he puts the taxes up. And everybody goes off him. So they pull down his statues. And then they go and get the leg." pause:0.4 "And they drag it round the streets." \
+"But it doesn't last. And two years later, everybody's gone off him. So they pull down his statues. And then they go and get the leg." pause:0.4 "And they drag it round the streets." \
 "So he's got a new one by now. It's made of cork, and it's got a boot on it. And he's in another war, and it's with America. And he stops for his lunch." \
 "And some American soldiers turn up. And he has to go, right now." pause:0.4 "And he gets away. And he leaves his lunch, and he leaves his leg." \
 "And the soldiers took it home with them. And it's in a museum in Illinois. And people in Texas have asked if they could have it. And they've said no." \
@@ -89,12 +89,12 @@ s 295 "This spaceship cost a hundred and twenty five million dollars." pause:0.3
 "Because one of them was working in the old American way, in pounds. And the other one thought that it was the metric way, in newtons. And nobody had said." \
 "So every time that it gave itself a little push, the numbers were wrong. It was more than four times bigger than they thought. And it was only tiny pushes. But they did it for nine months." \
 "So when it got to Mars, it was supposed to be about ninety miles up." pause:0.4 "And it was about thirty five. And it went straight into the air, and that was the end of it." \
-"And here's the bit that hurts. A couple of them had noticed. They said, it's not where it's supposed to be." pause:0.3 "And they were told that they hadn't filled in the right form." \
+"And here's the bit that hurts. A couple of them had noticed. They said, it's not where it's supposed to be." pause:0.3 "But they'd only sent emails about it. They hadn't filled in the proper form." \
 "So that's the whole thing. All that maths, and all those clever people." pause:0.5 "And nobody asked, is that in inches?"
 s 296 "This man's just eaten an aeroplane." pause:0.3 "And it took him two years." \
 "He's French, and he's called Michel Lotito. And when he was a boy, he was having a drink, and the glass broke. And he ate it. And he was fine." \
 "So then he did it for a living. And he'd go on stage, and he'd eat a bike. He ate beds, and he ate televisions, and he ate shopping trolleys." \
-"And doctors had a look at him. And the lining of his stomach was twice as thick as yours." pause:0.3 "So please don't try it." \
+"And doctors had a look at him. And they said that the lining of his stomach was really, really thick." pause:0.3 "So please don't try it." \
 "And he had a system. He'd cut it all up into little bits, and he'd have some oil first, and then loads of water. And he'd get through about two pounds of metal in a day." \
 "And then, in nineteen seventy eight, somebody gets him a plane. It's a real one. It's a little Cessna." pause:0.4 "And he gets his saw out." \
 "And by nineteen eighty, it had gone. The wheels, and the seats, and the wings. That's the story, anyway. And nobody had sat there and watched every bite." \
@@ -110,11 +110,11 @@ s 298 "This town's been on fire for more than sixty years." pause:0.3 "And you c
 "It's called Centralia, and it's in Pennsylvania. And there used to be a thousand people there. And there's coal under all of it." \
 "And in nineteen sixty two, there's a fire down at the tip. And most people think that they were just burning the rubbish. And they thought that they'd put it out." pause:0.4 "But there was a hole." \
 "And behind the hole, there's an old mine. And the coal catches light. And it's got miles and miles of it to eat." \
-"So they tried to dig it out. And they tried to fill it in. And every time, they ran out of money, and the fire just went round them." \
-"And people got used to it. They had warm cellars. And the snow melted on the grass." \
+"So they tried to dig it out. And they tried to fill it in. And they spent millions on it, and the fire just went round them." \
+"And people just got on with it. Because it was their home." \
 "And then, in nineteen eighty one, there's a boy in his gran's garden. And there's a bit of smoke, so he goes to look. And the ground opens up." pause:0.4 "And he grabs hold of a tree root. And his cousin pulls him out." \
 "So after that, they paid for everybody to move. And they knocked down the houses. And they even took away the postcode." \
-"But a few people said no. And they went to court, and they won. So they can stay there for the rest of their lives." pause:0.3 "And there's only a handful of them now." \
+"But a few people said no. And it went on for years. And in the end, they got a deal. So they can stay there for the rest of their lives." pause:0.3 "And there's only a handful of them now." \
 "And there's enough coal to keep it going for a very long time." pause:0.5 "So the streets are still there. And nobody's ever turned the heating off."
 s 299 "She's lost her son." pause:0.3 "And this man says, hello mum. It's me." \
 "It's the eighteen fifties, and Roger Tichborne's from a very rich family. And his ship goes down, and he's never seen again. But his mother won't believe it. So she puts adverts in newspapers, all over the world." \
@@ -123,10 +123,10 @@ s 299 "She's lost her son." pause:0.3 "And this man says, hello mum. It's me." \
 "And she takes one look at him." pause:0.4 "And she says, that's my boy." \
 "And she gives him a thousand pounds a year. And the rest of the family are going mad." \
 "And then she dies. So now there's nobody to say that it's him. And he wants the house, and the money. So it goes to court." \
-"And it's one of the longest trials that there's ever been. And the whole country picks a side. There's songs about it, and there's plates with his face on." \
+"And it's one of the longest trials that there's ever been. And it's all that anybody talks about." \
 "And Roger had a tattoo on his arm." pause:0.4 "And this man didn't." \
 "So they said that he was really called Arthur, and he was from London. And he got fourteen years in prison." pause:0.3 "And most people think that they were right." \
-"And when he died, he had no money at all. But the family let them put a name on his coffin." pause:0.5 "And it said, Sir Roger Tichborne."
+"And when he died, he had no money at all. But there was a name on his coffin." pause:0.5 "And it said, Sir Roger Tichborne."
 s 300 "Why's there sixty minutes in an hour?" pause:0.3 "Why isn't there a hundred?" \
 "Well, you can blame some people from about four thousand years ago, in what's now Iraq. Because we count in tens, and they counted in sixties." \
 "And it sounds mad. But try and share out a hundred between three people." pause:0.4 "It's a mess. And you can share sixty by two, and three, and four, and five, and six. And there's never any left over." \
