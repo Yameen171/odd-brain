@@ -1,3 +1,8 @@
+import {TummyComposition} from "./Tummy";
+import {SealandComposition} from "./Sealand";
+import {ScarlettComposition} from "./Scarlett";
+import {PlugholeComposition} from "./Plughole";
+import {OkeneComposition} from "./Okene";
 import {NanaComposition} from "./Nana";
 import {CorriganComposition} from "./Corrigan";
 import {BlinkyComposition} from "./Blinky";
@@ -384,6 +389,11 @@ export const RemotionRoot: React.FC = () => (
     <SwapComposition />
     <LaterComposition />
     <IfComposition />
+    <TummyComposition />
+    <SealandComposition />
+    <ScarlettComposition />
+    <PlugholeComposition />
+    <OkeneComposition />
     <NanaComposition />
     <CorriganComposition />
     <BlinkyComposition />
