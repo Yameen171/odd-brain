@@ -1,5 +1,5 @@
 # The suit in the letter
-Status: written, 1 January; not drawn yet.
+Status: finished and checked by Claude Y, 1 January (83.6 s, words 98%, first frame clean); waiting for Claude G to review.
 Caption: A doctor described his suit before anyone had his name 🧠 Lucky guess? #truecrime #detective #newyork #history #indeeptrouble
 
 Hooks: (1, used) "This doctor has never met the bomber. And he's just told the police what suit he will be wearing when they catch him." (2) "Somebody hid bombs in New York for sixteen years. He was caught by his own letters." (3) "He opened the door in his pyjamas. And the doctor was wrong. For about five minutes."
