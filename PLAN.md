@@ -534,6 +534,21 @@ Voice George. Scripts `data/scripts/16jan.sh` and `17jan.sh`, facts and hooks in
 - [ ] 313 Y Paris paid him to fart
 - [ ] 314 Y (s) Why metal feels cold
 - [ ] 315 Y The lady who did the sewing
+- [ ] 316 G The lion in the furniture shop
+- [ ] 317 G (s) Your scab is a tent
+- [ ] 318 G The coconut that saved a president
+- [ ] 319 G The postman who tripped on a palace
+- [ ] 320 G (s) Why your shower curtain attacks you
+- [ ] 321 G He sold a tenth of Apple for $800
+- [ ] 322 G The goat they burn every Christmas
+- [ ] 323 Y The worst pirate there ever was
+- [ ] 324 Y (s) Why asparagus makes your wee smell
+- [ ] 325 Y The family who were blue
+- [ ] 326 Y His chocolate melted in his pocket
+- [ ] 327 Y (s) The clock that is 15 minutes out
+- [ ] 328 Y The great moustache strike
+- [ ] 329 Y (s) Nobody else has your fingers
+- [ ] 330 Y The war everybody forgot
 
 ## 10. Confidence tricks
 - [x] You don't know how a zip works | illusion of explanatory depth | tries to draw a bike
