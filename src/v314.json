@@ -1,0 +1,174 @@
+{
+ "total": 34.108,
+ "lines": [
+  {
+   "text": "Your spoon isn't cold.",
+   "start": 0.0,
+   "dur": 1.168,
+   "words": [
+    0.0,
+    0.14,
+    0.38,
+    0.8
+   ]
+  },
+  {
+   "text": "It's exactly as warm as the table.",
+   "start": 1.898,
+   "dur": 1.852,
+   "words": [
+    1.898,
+    2.138,
+    2.438,
+    2.738,
+    2.978,
+    3.178,
+    3.338
+   ]
+  },
+  {
+   "text": "So touch something metal. And now touch something wooden. And the metal feels freezing.",
+   "start": 4.18,
+   "dur": 4.975,
+   "words": [
+    4.18,
+    4.34,
+    4.62,
+    4.96,
+    5.9,
+    6.02,
+    6.22,
+    6.46,
+    6.84,
+    7.86,
+    8.0,
+    8.1,
+    8.3,
+    8.58
+   ]
+  },
+  {
+   "text": "But they've been in the same room all night. So they're the same.",
+   "start": 9.585,
+   "dur": 2.975,
+   "words": [
+    9.585,
+    9.705,
+    9.965,
+    10.105,
+    10.245,
+    10.385,
+    10.565,
+    10.805,
+    11.085,
+    11.785,
+    11.945,
+    12.185,
+    12.285
+   ]
+  },
+  {
+   "text": "It's you. You can't feel how cold a thing is. You can only feel how fast your own heat's leaving.",
+   "start": 12.989,
+   "dur": 5.357,
+   "words": [
+    12.989,
+    13.229,
+    13.869,
+    14.049,
+    14.349,
+    14.489,
+    14.709,
+    14.949,
+    15.109,
+    15.289,
+    16.009,
+    16.089,
+    16.209,
+    16.429,
+    16.629,
+    16.889,
+    17.209,
+    17.429,
+    17.649,
+    17.989
+   ]
+  },
+  {
+   "text": "And you're warm. So you touch the wood, and the wood takes a tiny bit of your heat, and it can't be bothered to take any more. But the metal grabs it, and it runs off with it, all the way down the spoon.",
+   "start": 18.777,
+   "dur": 10.714,
+   "words": [
+    18.777,
+    18.917,
+    19.097,
+    20.037,
+    20.197,
+    20.297,
+    20.477,
+    20.737,
+    21.397,
+    21.597,
+    21.697,
+    21.897,
+    22.117,
+    22.317,
+    22.537,
+    22.737,
+    22.857,
+    22.977,
+    23.617,
+    23.797,
+    23.917,
+    24.157,
+    24.257,
+    24.557,
+    24.737,
+    24.937,
+    25.137,
+    25.897,
+    26.077,
+    26.217,
+    26.437,
+    26.717,
+    27.097,
+    27.237,
+    27.337,
+    27.537,
+    27.797,
+    27.977,
+    28.237,
+    28.437,
+    28.577,
+    28.697,
+    28.877,
+    29.057
+   ]
+  },
+  {
+   "text": "So you're not feeling the cold.",
+   "start": 29.92,
+   "dur": 1.304,
+   "words": [
+    29.92,
+    30.08,
+    30.24,
+    30.34,
+    30.64,
+    30.84
+   ]
+  },
+  {
+   "text": "You're feeling yourself getting robbed.",
+   "start": 32.154,
+   "dur": 1.524,
+   "words": [
+    32.154,
+    32.334,
+    32.514,
+    32.854,
+    33.134
+   ]
+  }
+ ]
+}
