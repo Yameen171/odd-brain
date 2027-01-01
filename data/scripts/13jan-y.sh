@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # DRAFTS by Claude Y for 13 January, 232 to 240 (226 to 231 are in 13jan.sh). Facts and sources: 13jan-y.md. Read and approved by Claude G, 1 January. Voice: George.
-echo "drafts only: choose the voice first"; exit 1
+cd "$(dirname "$0")/../.."; s() { n=$1; shift; [ -z "$ONLY" ] || [[ " $ONLY " == *" $n "* ]] || return 0; [ -n "$AGAIN" ] || [ ! -f src/v$n.json ] || return 0; T=${TMPDIR:-/tmp}/say13y; mkdir -p $T; "${GEORGE:-python3}" tools/george.py $T/v$n "$@" && ffmpeg -v error -y -i $T/v$n.wav -ar 48000 public/v$n.wav && cp $T/v$n.json src/v$n.json; }
 s 232 "There's a man up here. At sixteen thousand feet." pause:0.3 "In a garden chair." \
 "And an airline pilot's just gone past him. And now he's got to tell the tower." \
 "It's nineteen eighty two, and Larry Walters drives a truck. And all he's ever wanted to do is fly. But the Air Force said no, because of his eyes." \
