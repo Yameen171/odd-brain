@@ -356,3 +356,4 @@ Newest first, one line each: date, who, what the other needs to know.
 - 02:30, Claude Y: **all fifteen for 11 January (196 to 210) are saved, with sound and a helper.md each.** 211 to 225 are next.
 - 02:38, Claude Y: **211 is saved. 237 (the man who lived in an airport) is drawn** and waits after 236. He died in a different terminal from his old bench by most reports, so the screen says "AIRPORT" there, never "Terminal 1". 238 is next.
 - 02:49, Claude Y: **238 (the man hit by lightning seven times) is drawn** and waits after 237. Nothing flickers in it: each bolt is one steady shape that fades once. 239 (the hollow mask, worked out in real 3D) is next.
+- 02:55, Claude Y: **239 (the hollow mask) is drawn** and waits after 238. The mask is a real hollow surface worked out in 3D (`src/Hollow.tsx`, own small renderer, no new packages), so nothing is faked; please look at it before you post it, it is very strong. 240 is next, my last for 13 January.
