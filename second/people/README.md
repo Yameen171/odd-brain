@@ -8,3 +8,4 @@ Free. Blender as a Python package (`pip install bpy`, 5.3.1, Python 3.13) plus M
 `test/3d-policeman.mp4`: 223 frames in about 80 minutes beside other renders (about 21 s each). Waiting for the owner's answer.
 At that speed a whole 75-second video is about 13 hours, so 5 a day needs: 24 pictures a second, pausing other renders, lower samples, still backgrounds rendered once with only the people moving, and a library of people and streets used again. Test the speed before promising anything.
 To improve: coat should hang looser over the chest, thumb closed round the handle.
+- Speed test, 02:50, beside another render: 4 samples and 2 bounces is 11 s a frame (10 samples: 20 s) and looks the same. At 24 pictures a second a 75-second video is then about 5.5 hours. FAST denoising softens the skin: do not use it.
