@@ -95,6 +95,7 @@ import {LongwarComposition} from "./Longwar";
 import {DeepNewsComposition} from "./deep/News";
 import {DeepHeadsComposition} from "./deep/Heads";
 import {DeepCallComposition} from "./deep/Call";
+import {DeepWatcherComposition} from "./deep/Watcher";
 import {DeepReporterComposition} from "./deep/Reporter";
 import {DeepFootprintsComposition} from "./deep/Footprints";
 import {DeepFacesComposition} from "./deep/Faces";
@@ -689,6 +690,7 @@ export const RemotionRoot: React.FC = () => (
     <SwirlComposition />
     <LongwarComposition />
     <DeepReporterComposition />
+    <DeepWatcherComposition />
     <DeepCallComposition />
     <DeepHeadsComposition />
     <DeepNewsComposition />
