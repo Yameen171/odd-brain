@@ -12,5 +12,6 @@ import {DeepCallComposition} from "./Call";
 import {DeepWatcherComposition} from "./Watcher";
 import {DeepBomberComposition} from "./Bomber";
 import {DeepTentComposition} from "./Tent";
+import {DeepIcemanComposition} from "./Iceman";
 
-registerRoot(() => <><DeepReporterComposition /><DeepFootprintsComposition /><DeepDateComposition /><DeepStoneComposition /><DeepCaptainComposition /><DeepBeachComposition /><DeepKeepersComposition /><DeepCallComposition /><DeepWatcherComposition /><DeepBomberComposition /><DeepTentComposition /></>);
+registerRoot(() => <><DeepReporterComposition /><DeepFootprintsComposition /><DeepDateComposition /><DeepStoneComposition /><DeepCaptainComposition /><DeepBeachComposition /><DeepKeepersComposition /><DeepCallComposition /><DeepWatcherComposition /><DeepBomberComposition /><DeepTentComposition /><DeepIcemanComposition /></>);
