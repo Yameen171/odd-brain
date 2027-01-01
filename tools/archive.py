@@ -8,13 +8,13 @@ def root(name, add):
     if not add: s = s.replace(i, '').replace(t, '')
     open(p, 'w').write(s)
 def put(n, film, parked):  # into the archive
-    d = glob.glob(f'videos/{n}-*')[0]; a = f'archive/2-drawn/{os.path.basename(d)}'; mv(d, a)
+    d = glob.glob(f'videos/{n}-*')[0]; a = f'archive/oddbrain-tiktok/2-drawn-not-rendered/{os.path.basename(d)}'; mv(d, a)
     shutil.move(f'drafts/{film}.tsx.txt' if parked else f'src/{film}.tsx', f'{a}/{film}.tsx.txt')
     for f in (f'src/v{n}.json', f'public/v{n}.wav'):
         if os.path.exists(f): shutil.move(f, a)
     if not parked: root(film, False)
 def back(n):
-    a = glob.glob(f'archive/*/{n}-*')[0]
+    a = glob.glob(f'archive/oddbrain-tiktok/*/{n}-*')[0]
     for f in os.listdir(a):
         if f.endswith('.tsx.txt'):
             name = f[:-8]; voiced = os.path.exists(f'{a}/v{n}.json')  # without a voice it stays parked in drafts
