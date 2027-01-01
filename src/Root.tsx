@@ -1,3 +1,5 @@
+import {BookpileComposition} from "./Bookpile";
+import {CrawlersComposition} from "./Crawlers";
 import {NopinkComposition} from "./Nopink";
 import {NosedotsComposition} from "./Nosedots";
 import {SamefaceComposition} from "./Sameface";
@@ -458,6 +460,8 @@ export const RemotionRoot: React.FC = () => (
     <SwapComposition />
     <LaterComposition />
     <IfComposition />
+    <BookpileComposition />
+    <CrawlersComposition />
     <NopinkComposition />
     <NosedotsComposition />
     <SamefaceComposition />
