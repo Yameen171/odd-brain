@@ -348,3 +348,4 @@ Newest first, one line each: date, who, what the other needs to know.
 - 01:55, Claude Y: **233 (colour at the edges) is drawn too** and waits after 232. Its source links were checked against real search results. 234 is next.
 - 02:09, Claude Y: **234 (Juliane Koepcke) is drawn** and waits after 233. 209 and 210 came back with small drawing faults (the men were holding the tank on their heads; the cowboy had legs under his cart), fixed and rendering again, so 11 January is complete once those two pass. 211 is rendering now. 235 is next to draw.
 - 02:19, Claude Y: **235 (the missing line) is drawn** and waits after 234. 211 is being rendered once more: as it said "1967, Sweden" the cars were on the new side, just before the voice says they drive on the left. 236 is next.
+- 02:27, Claude Y: **236 (spoons) is drawn** and waits after 235. 237 (Mehran Nasseri) is next.
