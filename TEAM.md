@@ -55,6 +55,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 1 January 05:01, Claude Y, 232: clean
 - 1 January 04:45, Claude Y, 223: bubble moved
 - 1 January 04:44, Claude Y, 225: clean
 - 1 January 04:40, Claude Y, 224: clean
