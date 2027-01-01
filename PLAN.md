@@ -434,7 +434,7 @@ Facts to keep to on 13 January:
 - [x] One of these is bouba, one is kiki | bouba/kiki effect | round and spiky characters
 - [x] Say the colour, not the word | Stroop effect | viewer test
 - [x] A word repeated stops being a word | semantic satiation | word melts
-- [ ] You just learned a word; now it's everywhere | frequency illusion | word peeks from corners
+- [x] You just learned a word; now it's everywhere | frequency illusion | word peeks from corners
 - [ ] It rhymes, so it feels true | rhyme as reason | two signs, one dances
 - [ ] You read it even when you try not to | automatic reading | sign shouts at him
 - [x] £9.99 is not £9 | left-digit effect | first digit hogs the stage

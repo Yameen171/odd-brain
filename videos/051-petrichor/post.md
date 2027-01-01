@@ -10,3 +10,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Petrichor
 
 Voice put right on 31 December: one word was said wrong (tools/resay.py), picture unchanged.
+
+Posted: 1 January 2027, 13:40 UK. https://www.tiktok.com/@odddbrain/video/7725833658489130279
