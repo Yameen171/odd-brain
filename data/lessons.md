@@ -65,3 +65,10 @@ Share still watching, average of all 15: 71% at 1 second, 44% at 3 seconds. **Mo
 - 33 Shorts views, 97% from the Shorts feed, so the feed is open to us. 51.8% stayed, 48.2% swiped away (about 30 people: a hint only). 31 of the 33 were the tickle Short; the rest were hardly shown. All public, no notices.
 - The channel was quiet before, with motivation clips, so YouTube may not know yet who these are for.
 - Change: when picking the daily five, put most weight on the share still watching at 3 seconds on TikTok. Look again on Saturday 2 January; still near 0 means one Short uploaded by hand as a test.
+
+## 1 January, first run: what held people yesterday (15 videos of 31 December)
+- Still watching at 3 seconds: best 042 crisps by ear (70%), 040 tapping a song (69%), 033 yawning (65%), 041 rubber hand (64%), 036 frog (63%). Worst 039 dreams (43%), 038 coin flips (49%), 045 Monday (52%), 044 living in the past (53%).
+- The best five all start with one thing happening to an object or a body (a crunch, a knock, a yawn, a hand). The worst four start with a talker or an idea and nothing touched.
+- Long ones lose most people by 10 seconds (42% left at best, 27% at worst) and then hold: 031 and 043 still had 25% at 30 seconds.
+- Views: 031 (the year flying, tied to the day) leads with 1,274; the other 14 sit between 586 and 998, against 576 to 833 for 29 December. Small, steady rise.
+- Change for the next scripts: the first picture is a hand, a mouth or an object already moving, with its own sound, before any face talks.
