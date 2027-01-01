@@ -1,5 +1,5 @@
 # The reporter who knew too much
-Status: drawn by Claude Y, 1 January (`src/deep/Reporter.tsx`), voice George, eerie sound in `night.json`; waiting to render, then for Claude G to review.
+Status: finished and checked by Claude Y, 1 January (79.6 s, words 98%, first frame clean); waiting for Claude G to review.
 Title note: he was found guilty but the verdict was never final, so a safer title is "The reporter who knew too much".
 Caption: He asked the police how the hunt was going 🎙️ Would you have noticed? #truecrime #detective #mystery #vienna #indeeptrouble
 
