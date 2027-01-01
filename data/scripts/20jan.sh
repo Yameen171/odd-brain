@@ -96,7 +96,7 @@ s 340 "Her heart's stopped." pause:0.3 "And it's about to stay stopped for hours
 "It's nineteen ninety nine, in Norway. And Anna's a doctor. And she's skiing, with two friends from work. And she falls, and she goes head first through the ice on a stream." \
 "And it's freezing water. And all they can see is her skis. And they've got hold of them, and they can't pull her out." \
 "And there's a little pocket of air down there, and she finds it. And she's awake. And she keeps fighting for forty minutes." pause:0.5 "And then she stops moving." \
-"And it's another forty minutes before they cut her out. And she isn't breathing. And her heart isn't going. And she's colder than anybody they've ever brought back." pause:0.3 "Thirteen point seven degrees." \
+"And it's another forty minutes before they cut her out. And she isn't breathing. And her heart isn't going. And she's colder than anybody they'd ever brought back." pause:0.3 "Thirteen point seven degrees." \
 "And anybody else would've said, she's gone. And the doctor at the hospital says, we don't say that." pause:0.3 "Not until she's warm." \
 "So they take her blood out, and they warm it up, and they put it back in. And there's more than a hundred people working on her. And they go on for nine hours." \
 "And her heart goes." pause:0.7 "And then it goes again." \

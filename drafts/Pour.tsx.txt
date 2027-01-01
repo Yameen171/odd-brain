@@ -1,6 +1,6 @@
 import React from "react";
 import v from "./v335.json";
-import {Glow, Ink, L, N, Set as Room, Table, Txt, Win, cam, film, glide, pop, ramp, sn, tr, words} from "./film";
+import {Glow, Ink, L, N, Set as Room, Table, Txt, Win, cam, film, pop, ramp, sn, tr, words} from "./film";
 import {InkProps} from "./ink";
 
 // Hearing hot and cold water. Set piece: two streams landing side by side, tiny bubbles that go ting and fat ones that go blub.
