@@ -7,12 +7,12 @@ s 248 "There used to be another letter, after Z." pause:0.4 "And you still use i
 "And now say that quickly. You're seven, and you want to go home." pause:0.3 "And per se and. And per se and. Ampersand." \
 "So that's its name. It's not Latin, and it's not clever." pause:0.4 "It's a whole class of bored children, mumbling."
 s 249 "You can have as much land as you can cover with one cow's skin." pause:0.4 "That's the offer." \
-"And it's a joke, really. He's a king, and she's a princess who's run away from home, and she's got nothing. And her name's Dido. And this is a legend, so nobody knows if she was even real. But she looks at the cow skin, and she says," pause:0.3 "all right then." \
+"And it's a joke, really. He's a king, and she's a princess who's run away from home, and she's got nothing. And her name's Dido. And it's only a legend. But she looks at the cow skin, and she says," pause:0.3 "all right then." \
 "And she gets a knife, and she cuts it into strips. And they're as thin as a bootlace. And she ties them all together, and now she hasn't got a skin." pause:0.4 "She's got a very, very long piece of string." \
 "But now there's a better question. If you've got one bit of string, what shape do you make?" \
-"So you could do a long thin one. And that's rubbish. And you could do a square, and that's better. But if you push the corners out, and you keep on pushing, you end up with a circle. And nothing beats a circle. It's the most room that you can get, for the same bit of string." \
-"And there's the sea, right there. So she doesn't even need to go all the way round. She does half a circle, and the sea does the rest for free." \
-"And she gets a whole hill. And they say that it turned into Carthage, and that was one of the biggest cities in the world." \
+"Well, a long thin one's rubbish. And a square's better. But if you push the corners out, and you keep on pushing, you end up with a circle. And nothing beats a circle." \
+"And there's the sea, right there. So she does half a circle, and the sea does the rest for free." \
+"And she gets a whole hill. And they say that it turned into Carthage, one of the biggest cities in the world." \
 "And it took nearly two thousand years for anybody to properly prove that she was right. And they still call it Dido's problem." pause:0.5 "It wasn't her problem. It was his."
 s 250 "This man's about to fool Hitler." pause:0.4 "And he's already dead." \
 "It's nineteen forty three. And the Allies are going to land in Sicily. And it's a bit obvious. So they need the Germans to look somewhere else." \
@@ -28,7 +28,7 @@ s 251 "There's a wave coming down this street." pause:0.4 "And it's beer." \
 "And it's held together with iron hoops. And that afternoon, one of them slips off. And the man in charge of the store sees it. And he writes somebody a note, so that they can fix it later." \
 "And about an hour after that, it goes." \
 "And it takes other barrels with it. And it takes the back wall. And there's hundreds of thousands of litres, and it's all going one way. Into the houses." pause:0.5 "And eight people died. And they were women and children." \
-"Now, you might have heard the other bit. That everybody ran out with pots and pans, and got drunk, and it was all a big laugh. And people have gone back to look for that, in the newspapers from that week, and in the court papers. And they couldn't find it." pause:0.4 "Somebody added it on, later." \
+"Now, you might have heard that everybody ran out with pots and pans, and got drunk, and it was all a big laugh. And people have looked for that, in the newspapers from that week. And they couldn't find it." pause:0.4 "Somebody added it on, later." \
 "And the court said that it was nobody's fault. And the brewery got its tax back, on the beer that it had lost." pause:0.5 "And the families got next to nothing." \
 "And there's a theatre there now. And there's no sign on the wall. You'd walk straight past it." pause:0.4 "So we kept the joke, and we forgot the people."
 s 252 "Why's this bridge got teeth?" pause:0.4 "And what's it eating?" \
@@ -37,16 +37,15 @@ s 252 "Why's this bridge got teeth?" pause:0.4 "And what's it eating?" \
 "So they cut a gap in the road. And they put metal fingers across it, so that your wheels don't fall in. And in the winter, they slide apart. And in the summer, they close up." \
 "And that's the noise. That little du-dum, when you drive over." pause:0.4 "You've just driven over the weather."
 s 253 "Garfield's washed up on the beach again." pause:0.4 "He's been doing it for thirty five years." \
-"It's in France, right on the edge. And people go for a walk in the morning, and there's seaweed, and there's shells. And there's a bright orange cat, and he's a telephone." \
-"And it's every year. And sometimes it's a whole one, and sometimes it's just a paw. And nobody's got a clue where they're coming from." \
+"It's in France. And people go for a walk in the morning, and there's seaweed, and there's shells. And there's a bright orange cat, and he's a telephone." \
+"And it's every year. And nobody's got a clue where they're coming from." \
 "And they think it's a container. It must have come off a ship, in a storm. But they've never found one." \
-"So some people who clean the beaches start telling everybody about it. And it gets in the news. And there's a farmer, and he sees it. And he goes," pause:0.4 "oh. I know where that is." \
+"So it gets in the news. And there's a farmer, and he sees it. And he goes," pause:0.4 "oh. I know where that is." \
 "Because there'd been a big storm, back in the eighties, when he was about nineteen. And him and his brothers went exploring. And there's a cave, and you can only get in when the tide's right out. And there it was. A whole container, full of Garfields." \
 "So they wait for the tide, and they climb over the rocks, and they go in. And it's there. It's all smashed up, and it's stuck under the stones. And there's bits of Garfield everywhere." \
-"But it's too late to do anything. It's nearly empty. They'd all got out." \
 "So it was a mystery for thirty five years, and the answer was just up the road." pause:0.5 "And he'll still be turning up when we've all gone. Because he's made of plastic. And plastic's even lazier than he is. It never leaves."
 s 254 "This is a proper physics paper. And it's got two authors." pause:0.4 "And one of them's a cat." \
-"It's nineteen seventy five. And Jack Hetherington's finally finished it. It's all about atoms, when they're really, really cold. And he gives it to a friend to check. And his friend says, it's good. And they won't print it." \
+"It's nineteen seventy five. And Jack Hetherington's finally finished it. It's all about very cold atoms. And he gives it to a friend to check. And his friend says, it's good. And they won't print it." \
 "Because all the way through, he's put, we. We did this, and we found that. And there's only one of him. And that journal doesn't like it." \
 "And you'd just change it, wouldn't you? It'd take you two seconds." pause:0.3 "But he's done it on a typewriter. He'd have to do the whole thing again." \
 "So he looks around. And there's Chester." \
