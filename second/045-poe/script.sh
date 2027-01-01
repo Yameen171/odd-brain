@@ -2,7 +2,7 @@
 "${GEORGE:-python3}" tools/george.py second/045-poe/voice \
  "The man who invented the detective story was found in the street, in somebody else's clothes. And nobody has ever worked out why." pause:0.5 \
  "It is eighteen forty nine, in America. Edgar Allan Poe is one of the most famous writers in the country. And he's on his way home." pause:0.5 \
- "And then, for five days, he disappears." pause:0.5 \
+ "And then, for nearly a week, he disappears." pause:0.5 \
  "On the third of October, a man walks past a bar, in Baltimore. And there's somebody lying outside. He's very ill. And it's Poe." pause:0.5 \
  "But these aren't his clothes. They're dirty. And they belong to somebody else." pause:0.5 \
  "So they take him to the hospital. And he can't explain where he's been. And at night, he calls out a name. Reynolds. Reynolds." pause:0.5 \

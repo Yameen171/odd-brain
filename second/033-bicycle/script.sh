@@ -11,4 +11,4 @@
  "But they missed one. And it leads to a teacher, called Ronald Light." pause:0.5 \
  "And in court, he does something strange. He says, yes. That's my bike. I was with her. And I threw it away, because I was scared. But I didn't kill her." pause:0.5 \
  "And the jury believes him. Not guilty." pause:0.5 \
- "So nobody was ever punished for it. And a hundred years later, people still argue about one question. If you hadn't done it, would you have hidden the bike?"
+ "So nobody was ever punished for it. And a hundred years later, people still argue about him. Was he a guilty man who got lucky? Or just a frightened man, who told the truth too late?"
