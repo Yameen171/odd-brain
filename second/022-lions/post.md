@@ -1,5 +1,5 @@
 # The thing outside the tents
-Status: written, 1 January; not drawn yet.
+Status: finished and checked by Claude Y, 1 January (84.3 s, words 96%, first frame clean); waiting for Claude G to review.
 Caption: Two of them. Nine months. 🦁 Would you have got on that train? #truestory #lions #history #scary #indeeptrouble
 
 Hooks: (1, used) "Every few nights, somebody disappears from this camp. They light fires. They build fences. And it still gets in." (2) "They built a fence of thorns. The next night, it came through the fence." (3) "The workers said that they weren't lions at all."

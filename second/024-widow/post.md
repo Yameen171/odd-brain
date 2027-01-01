@@ -1,5 +1,5 @@
 # Bring all your money
-Status: written, 1 January; not drawn yet.
+Status: finished and checked by Claude Y, 1 January (83.2 s, words 98%, first frame clean); waiting for Claude G to review.
 Caption: Did she die in that fire, or did she light it? 💌 #truecrime #unsolved #history #mystery #indeeptrouble
 
 Hooks: (1, used) "All of these men answered the same advert. And none of them ever wrote home again." (2) "She asked every one of them the same two things. Bring your money. And tell nobody." (3) "He only wanted to find his brother. So he asked where the ground was soft."

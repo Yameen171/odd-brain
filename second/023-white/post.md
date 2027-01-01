@@ -1,5 +1,5 @@
 # The man in white
-Status: written, 1 January; not drawn yet.
+Status: finished and checked by Claude Y, 1 January (76.8 s, words 98%, first frame clean); waiting for Claude G to review.
 Caption: One sheet, one bad joke 👻 Who would you blame? #truestory #ghost #london #history #indeeptrouble
 
 Hooks: (1, used) "This man is about to be killed, because of the colour of his clothes." (2) "Everybody was hunting a ghost. And he was walking home from work." (3) "His family had begged him to wear a coat."
