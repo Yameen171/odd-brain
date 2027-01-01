@@ -1,7 +1,7 @@
 # The reporter who knew too much
 Status: finished and checked by Claude Y, 1 January (79.6 s, words 98%, first frame clean); waiting for Claude G to review.
 Title note: he was found guilty but the verdict was never final, so a safer title is "The reporter who knew too much".
-Posted: 1 January 2027, 21:31 UK, TikTok confirmed it, link to follow
+Posted: 1 January 2027, 21:31 UK, https://www.tiktok.com/@indeeptrouble/video/7725955213663735073
 Caption: He asked the police how the hunt was going 🎙️ Would you have noticed? #truecrime #detective #mystery #vienna #indeeptrouble
 
 Hooks: (1, used) "This reporter wants to know how close the police are to catching a killer. And the detective is telling him." (2) "An old detective reads the news, and remembers a man who should be in prison." (3) "He's the reporter." as a cold open, then back to the start.
