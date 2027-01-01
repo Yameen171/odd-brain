@@ -7,3 +7,6 @@
 - 022 Tsavo lions, 1898: two lions, hundreds of workers fled, bridge stopped. Claim 135; study 2009 about 35; railway said 28. 2024: human hair in the teeth.
 - 023 Hammersmith ghost, 1804: bricklayer Thomas Millwood in white work clothes shot by Francis Smith; guilty, then one year in prison; John Graham, shoemaker, said he was the ghost.
 - 024 Belle Gunness, Indiana 1908: adverts for a husband, farm burns, headless woman found, at least 11 bodies on the farm after Asle Helgelien came looking for his brother. Nobody knows if she died. Children died too: say nothing of them but "the family".
+
+# Facts for IDT 032 to 046 (checked 1 January, two sources or more)
+Each story's facts, sources and care points are in its own `second/NNN-topic/post.md`: 032 Campden Wonder, 033 green bicycle, 034 Skidmore, 035 Dr Cream's letter, 036 Louis Le Prince, 037 Bella in the wych elm, 038 Martin Guerre, 039 D.B. Cooper, 040 the first railway murder, 041 the Benders, 042 brides in the bath, 043 Valentich, 044 lead masks, 045 Poe's last days, 046 Georgi Markov. Unsolved or not guilty, so accuse nobody: 033, 034, 036, 037, 039, 043, 044, 045, 046. Dropped: the Phantom Barber (children among the victims).
