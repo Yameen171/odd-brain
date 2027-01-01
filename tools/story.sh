@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
 # tools/story.sh Comp out n...   renders chapters Comp0..CompN (silent) into out/, one at a time; skips finished ones
 cd "$(dirname "$0")/.."; comp=$1; out=$2; shift 2; mkdir -p "$out"; npx remotion bundle src/index.ts --out-dir "$out/bundle" --log=error >/dev/null || exit 1
-for i in "$@"; do [ -s "$out/$i.mp4" ] || { npx remotion render "$out/bundle" "$comp$i" "$out/tmp$i.mp4" --muted --concurrency=4 --log=error && mv "$out/tmp$i.mp4" "$out/$i.mp4"; echo "$(date +%T) $i"; }; done
+for i in "$@"; do [ -s "$out/$i.mp4" ] || { npx remotion render "$out/bundle" "$comp$i" "$out/tmp$i.mp4" --muted --concurrency=4 --log=error && mv "$out/tmp$i.mp4" "$out/$i.mp4" && echo "$(date +%T) $i" || echo "FAILED $comp$i $(date +%T)"; }; done
 rm -rf "$out/bundle"  # 2 GB each: they filled the disk on 31 December
