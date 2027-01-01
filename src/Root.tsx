@@ -1,3 +1,10 @@
+import {BlinkyComposition} from "./Blinky";
+import {MarshallComposition} from "./Marshall";
+import {RjukanComposition} from "./Rjukan";
+import {ChilliBComposition} from "./ChilliB";
+import {SandwichComposition} from "./Sandwich";
+import {MeatRainComposition} from "./MeatRain";
+import {NortonComposition} from "./Norton";
 import {PlaneHoleComposition} from "./PlaneHole";
 import {BobbieComposition} from "./Bobbie";
 import {GarboComposition} from "./Garbo";
@@ -359,6 +366,13 @@ export const RemotionRoot: React.FC = () => (
     <SwapComposition />
     <LaterComposition />
     <IfComposition />
+    <BlinkyComposition />
+    <MarshallComposition />
+    <RjukanComposition />
+    <ChilliBComposition />
+    <SandwichComposition />
+    <MeatRainComposition />
+    <NortonComposition />
     <PlaneHoleComposition />
     <BobbieComposition />
     <GarboComposition />
