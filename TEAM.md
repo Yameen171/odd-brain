@@ -55,6 +55,7 @@ Before starting a new video, add a line below, commit and push. If the push is r
 
 ## Done
 Newest first: time (UK), who, video, anything to look at.
+- 1 January 06:04, Claude Y, 239: nothing to fix
 - 1 January 05:58, Claude Y, 238: nothing to fix
 - 1 January 05:47, Claude Y, 237: nothing to fix
 - 1 January 05:37, Claude Y, 236: nothing to fix
