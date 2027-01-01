@@ -74,7 +74,9 @@ data['team'] = {'use': {'G': usage('g'), 'Y': usage('y')}, 'work': work, 'gn': n
 rev = {r['number']: r for r in csv.DictReader(open('second/review.csv'))} if os.path.exists('second/review.csv') else {}
 iv = []
 for r in csv.DictReader(open('second/plan.csv')):
-    f = glob.glob(f"second/{r['number']}-*"); f = f[0] if f else ''; z = rev.get(r['number'], {})
+    f = glob.glob(f"second/{r['number']}-*"); f = f[0] if f else ''; z = dict(rev.get(r['number'], {}))
+    m = re.search(r'^Posted: (\d+ \w+ \d{4}), (\d\d:\d\d)', open(f + '/post.md').read(), re.M) if f and os.path.exists(f + '/post.md') else None
+    if m: z['posted'] = datetime.datetime.strptime(m[1], '%d %B %Y').strftime('%Y-%m-%dT') + m[2]
     st = 'posted' if z.get('status', '').startswith('POSTED') else 'ready' if f and os.path.exists(f + '/video.mp4') else 'drawn' if z.get('status', '').lower().startswith('drawn') else 'planned'
     iv.append([z.get('posted', '')[11:16], r['title'], st, f"v/i{r['number']}.mp4" if 'i' + r['number'] in live else '', z.get('posted', '')[:10]])
 data['idt'] = {'on': bool(re.search(r'^ON\b', open('SECOND.md').read(), re.M)), 'start': now.get('idtStart', ''), 'slots': '12:30 15:00 17:30 19:30 21:30'.split(), 'v': iv, 'a': json.load(open('second/stats.json')) if os.path.exists('second/stats.json') else None}
