@@ -1,6 +1,6 @@
 import React from "react";
 import v from "./v346.json";
-import {Dark, Glow, Ink, L, Lamp, N, Say, Set, Stars, Table, Txt, Win, cam, film, glide, pop, ramp, sn, tr, words} from "./film";
+import {Dark, Glow, Ink, L, N, Say, Set, Stars, Txt, Win, cam, film, glide, pop, ramp, sn, tr, words} from "./film";
 import {InkProps} from "./ink";
 
 // Leonid Rogozov, Novolazarevskaya, 30 April 1961. Nothing is ever shown behind the sheet. Set piece: the hut alone in the blizzard, one yellow window.
