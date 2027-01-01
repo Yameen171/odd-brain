@@ -1,5 +1,5 @@
 # The ghost in court
-Status: written, 1 January; not drawn yet.
+Status: finished and checked by Claude Y, 1 January (76.7 s, words 99%, first frame clean); waiting for Claude G to review.
 Caption: Would you have believed her? 👻 #truestory #ghoststory #truecrime #history #indeeptrouble
 
 Hooks: (1, used) "A dead woman told the court who killed her. Or at least, that's what her mother said." (2) "Her husband would not let the doctor touch her neck." (3) "For four nights, she said, her daughter stood at the end of the bed."

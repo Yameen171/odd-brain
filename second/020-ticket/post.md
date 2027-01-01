@@ -1,5 +1,5 @@
 # A ticket on the wrong night
-Status: written, 1 January; not drawn yet.
+Status: finished and checked by Claude Y, 1 January (80.4 s, words 99%, first frame clean); waiting for Claude G to review.
 Caption: Hundreds of detectives, and one dog walker 🐕 Would you have remembered? #truecrime #newyork #detective #history #indeeptrouble
 
 Hooks: (1, used) "He frightened a whole city, for a year. And he was caught because of a parking ticket." (2) "He was too close to a fire hydrant. That was his only mistake." (3) "She was walking her dog. And he looked straight at her."
