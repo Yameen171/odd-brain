@@ -8,3 +8,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Illusory_truth_effect
 - https://link.springer.com/article/10.1186/s41235-021-00301-5
 - https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00429/full
+
+Posted: 1 January 2027, 18:20 UK. https://www.tiktok.com/@odddbrain/video/7725907410719706407
