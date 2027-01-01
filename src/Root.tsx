@@ -1,3 +1,5 @@
+import {NanaComposition} from "./Nana";
+import {CorriganComposition} from "./Corrigan";
 import {BlinkyComposition} from "./Blinky";
 import {MarshallComposition} from "./Marshall";
 import {RjukanComposition} from "./Rjukan";
@@ -373,6 +375,8 @@ export const RemotionRoot: React.FC = () => (
     <SwapComposition />
     <LaterComposition />
     <IfComposition />
+    <NanaComposition />
+    <CorriganComposition />
     <BlinkyComposition />
     <MarshallComposition />
     <RjukanComposition />
