@@ -1,5 +1,5 @@
 # One coat left behind
-Status: drawn by Claude Y, 1 January, with its eerie sound (`night.json`); waiting to render, then for Claude G to review.
+Status: finished and checked by Claude Y, 1 January (89.6 s, words 98%, first frame clean); waiting for Claude G to review.
 Caption: Three men, one coat, no answer 🌊 What would make you run outside? #truecrime #lighthouse #unsolved #mystery #indeeptrouble
 
 Hooks: (1, used) "Three men look after this lighthouse. Tonight, the light is out. And all three of them have vanished." (2) "It was the middle of winter. One of them left without his coat." (3) "The lamp was ready. The clock had stopped. And nobody was there."
