@@ -1,4 +1,5 @@
 # The clue the police washed away
+Posted: 1 January 2027, 17:30 UK, https://www.tiktok.com/@indeeptrouble/video/7725894468150316327
 Caption: They had one night to save it 🔦 Would you have wiped the wall? #truecrime #jacktheripper #unsolved #mystery #indeeptrouble
 
 Hooks: (1, used) "This wall may hold a message from Jack the Ripper. And the police are about to wash it off." (2) "The best clue in the Jack the Ripper case was destroyed by the police." (3) "Somebody left a message above a bloodstained apron. By sunrise it was gone."
