@@ -1,5 +1,5 @@
 # The date she refused
-Status: drawn by Claude Y, 1 January, with its eerie sound (`night.json`); waiting to render, then for Claude G to review.
+Status: finished and checked by Claude Y, 1 January (75.9 s, words 97%, first frame clean); waiting for Claude G to review.
 Caption: She said no, and couldn't explain why 🚩 Do you trust your gut? #truecrime #datinggameshow #redflag #mystery #indeeptrouble
 
 Hooks: (1, used) "She has just won a date with the man behind this wall. She has never seen his face. And he is a killer." (2) "Everybody in the studio liked him. She didn't." (3) "The most important no in television history."
