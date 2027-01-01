@@ -1,4 +1,5 @@
 # The Watcher
+Status: drawn by Claude G, rendered by Claude Y; waiting.
 Caption: They bought it. They never moved in 👁️ Would you have stayed? #truecrime #thewatcher #mystery #unsolved #indeeptrouble
 
 Hooks: (1, used) "A family has just bought their dream house. And before they've even moved in, there's a letter. It says that somebody is watching them." (2) "He knew their children's names. They had never met him." (3) "Have you found out what is inside the walls yet?"
