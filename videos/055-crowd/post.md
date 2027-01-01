@@ -7,3 +7,5 @@ Notes: Philpot and colleagues 2019 watched 219 real public conflicts on street c
 Sources:
 - https://www.lancaster.ac.uk/news/bystanders-will-intervene-to-help-victims-of-aggressive-public-disputes
 - https://www.sciencedaily.com/releases/2019/06/190626125049.htm
+
+Posted: 1 January 2027, 17:05 UK. https://www.tiktok.com/@odddbrain/video/7725888846583450913
