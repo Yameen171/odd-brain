@@ -7,3 +7,5 @@ Notes: Milne, Orbell and Sheeran 2002 (British Journal of Health Psychology): ad
 Sources:
 - https://pubmed.ncbi.nlm.nih.gov/14596707
 - https://jamesclear.com/implementation-intentions
+
+Posted: 1 January 2027, 21:38 UK. https://www.tiktok.com/@odddbrain/video/7725956845369691425
