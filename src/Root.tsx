@@ -1,3 +1,9 @@
+import {WayneComposition} from "./Wayne";
+import {CurtainComposition} from "./Curtain";
+import {ChevalComposition} from "./Cheval";
+import {CoconutComposition} from "./Coconut";
+import {ScabComposition} from "./Scab";
+import {LionComposition} from "./Lion";
 import {HippoComposition} from "./Hippo";
 import {HiccupsComposition} from "./Hiccups";
 import {TummyComposition} from "./Tummy";
@@ -401,6 +407,12 @@ export const RemotionRoot: React.FC = () => (
     <SwapComposition />
     <LaterComposition />
     <IfComposition />
+    <WayneComposition />
+    <CurtainComposition />
+    <ChevalComposition />
+    <CoconutComposition />
+    <ScabComposition />
+    <LionComposition />
     <HippoComposition />
     <HiccupsComposition />
     <TummyComposition />

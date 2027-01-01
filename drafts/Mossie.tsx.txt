@@ -1,6 +1,6 @@
 import React from "react";
 import v from "./v350.json";
-import {Glow, Ink, L, N, Say, Txt, cam, film, glide, pop, ramp, sn, tr, words} from "./film";
+import {Glow, Ink, L, N, Say, Txt, cam, film, glide, pop, sn, tr, words} from "./film";
 import {InkProps} from "./ink";
 
 // Why a mosquito bite itches. Set piece: your body's whole army turning up to fight one drop of dribble.
