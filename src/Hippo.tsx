@@ -1,6 +1,6 @@
 import React from "react";
 import v from "./v307.json";
-import {Glow, Ink, L, N, Say, Set as Room, Table, Txt, Win, cam, film, glide, pop, ramp, sn, tr, words} from "./film";
+import {Glow, Ink, L, N, Say, Set as Room, Table, Txt, cam, film, glide, pop, ramp, sn, tr, words} from "./film";
 import {InkProps} from "./ink";
 
 // The American hippo bill, 1910. Set piece: a hippo at the dinner table, and two men who had been told to kill each other sharing a bench.
