@@ -2,6 +2,8 @@
 
 **Where things are: `FOLDERS.md`. Keep the channels apart.** In Deep Trouble: posting is on (the owner, 1 January 21:10), finished ones only, 5 a day from 2 to 6 January in the order of `second/plan.csv`, posted by Claude Y. Nothing new is made; 032 to 046 and 001 are in `archive/in-deep-trouble`.
 
+**Oddbrain narrator (the owner, 1 January, late: "the american one is the best"): the American voice in `data/voices/american.wav`, for every Oddbrain video not recorded yet. It replaces George there.** A made-up voice (Qwen3-TTS, `tools/qwen.py`); the file is the master, and every recording copies it. Recorded videos keep their old voice. Write scripts as flowing sentences and record whole paragraphs, never line by line.
+
 **Owner, 1 January (evening): make no new Oddbrain TikToks for now.** Finished ones cover 2 to 14 January, 15 a day, in the order in PLAN.md. The 9 for 15 January, 88 drawn films and 23 scripted ideas are in `archive/` (`archive/oddbrain-tiktok`; `tools/archive.py back NNN` brings one back). Touch the archive only when the owner says so. **From 2 January posting is back on, finished videos only:** 15 TikToks a day to 14 January, 5 Shorts a day to 15 January, one story a day to 15 January. **Do not start stories 16 and 17 before Thursday 7 January, after the usage reset at 01:00 (the owner: no point using this week's usage).** The shop videos stay paused.
 
 One vertical animated video about a surprising brain or psychology fact. These go to TikTok, 15 a day. YouTube gets the best 5 from the day before as Shorts, and one 10-minute story a day.
