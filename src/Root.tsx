@@ -75,6 +75,7 @@ import {EarpopComposition} from "./Earpop";
 import {SpoonthiefComposition} from "./Spoonthief";
 import {PetomaneComposition} from "./Petomane";
 import {BlackjackComposition} from "./Blackjack";
+import {BonnetComposition} from "./Bonnet";
 import {DeepReporterComposition} from "./deep/Reporter";
 import {DeepFootprintsComposition} from "./deep/Footprints";
 import {DeepFacesComposition} from "./deep/Faces";
@@ -653,6 +654,7 @@ export const RemotionRoot: React.FC = () => (
     <SpoonthiefComposition />
     <PetomaneComposition />
     <BlackjackComposition />
+    <BonnetComposition />
     <DeepReporterComposition />
     <DeepFootprintsComposition />
     <LawnchairComposition />
