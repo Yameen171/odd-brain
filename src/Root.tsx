@@ -1,3 +1,4 @@
+import {GreenlightComposition} from "./Greenlight";
 import {SiffreComposition} from "./Siffre";
 import {DexterComposition} from "./Dexter";
 import {PourComposition} from "./Pour";
@@ -452,6 +453,7 @@ export const RemotionRoot: React.FC = () => (
     <SwapComposition />
     <LaterComposition />
     <IfComposition />
+    <GreenlightComposition />
     <SiffreComposition />
     <DexterComposition />
     <PourComposition />
