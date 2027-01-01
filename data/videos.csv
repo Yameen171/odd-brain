@@ -48,3 +48,4 @@ id,topic,posted_utc,seconds,hook_type,viewer_does,ending,style
 047,drift,2027-01-01T10:26,38,illusion,stares and pauses the video,twist,clean
 048,aglet,2027-01-01T11:11,63,can you name this,tries to find the word,twist,cinematic
 049,rule,2027-01-01T11:57,68,riddle,guesses the rule,twist,clean
+050,driver,2027-01-01T12:47,68,yes or no question,answers about themselves,joke,character

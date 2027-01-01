@@ -7,3 +7,5 @@ Notes: Ola Svenson 1981: 93% of the American group and 69% of the Swedish group 
 Sources:
 - https://gwern.net/doc/psychology/1981-svenson.pdf
 - https://open.lnu.se/index.php/metapsychology/article/view/2932
+
+Posted: 1 January 2027, 12:47 UK. https://www.tiktok.com/@odddbrain/video/7725820131896577313

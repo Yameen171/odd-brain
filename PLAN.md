@@ -604,7 +604,7 @@ Voice George. Scripts `data/scripts/16jan.sh` and `17jan.sh`, facts and hooks in
 ## 10. Confidence tricks
 - [x] You don't know how a zip works | illusion of explanatory depth | tries to draw a bike
 - [x] Knowing it makes you bad at explaining it | curse of knowledge | taps a tune nobody hears
-- [ ] Most people think they're better than average | better-than-average effect | crowded top step
+- [x] Most people think they're better than average | better-than-average effect | crowded top step
 - [ ] The least skilled can feel most sure | Dunning-Kruger (M) | tiny hill, huge flag
 - [ ] You knew it all along, didn't you? | hindsight bias | rewrites his own prediction
 - [x] You look for proof you're right | confirmation bias | detective with one-colour glasses
