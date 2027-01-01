@@ -449,7 +449,7 @@ Facts to keep to on 13 January:
 - [ ] Your mind wanders a lot | mind wandering | balloon head drifts off
 - [ ] You drove home and don't remember it | automatic behaviour | autopilot in a tiny cap
 - [ ] Make a plan with "if" | implementation intentions | dominoes set in advance
-- [ ] Habits take longer than 21 days | habit formation | 21 sign crossed out, path wears in
+- [x] Habits take longer than 21 days | habit formation | 21 sign crossed out, path wears in
 - [ ] Mondays make you want a fresh start | fresh start effect | sweeps last week off a cliff
 - [ ] The reward is in the wanting | anticipation | parcel better before opening
 - [ ] Just start for five minutes | task starting (M) | boulder that rolls once nudged

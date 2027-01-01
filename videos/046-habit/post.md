@@ -9,3 +9,5 @@ Sources:
 - https://www.surrey.ac.uk/news/does-it-really-take-66-days-form-habit-we-asked-expert-dr-pippa-lally
 - https://jamesclear.com/new-habit
 - https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/
+
+Posted on TikTok 1 January, 07:22 UK: https://www.tiktok.com/@odddbrain/video/7725736115071667489
