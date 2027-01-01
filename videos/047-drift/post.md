@@ -8,3 +8,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Peripheral_drift_illusion
 - https://omlab.berkeley.edu/microsaccades-and-blinks-trigger-illusory-rotation-in-the-rotating-snakes-illusion.html
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC11881781/
+
+Posted: 1 January 2027, 10:26 UK (ten minutes late). https://www.tiktok.com/@odddbrain/video/7725783620236905767

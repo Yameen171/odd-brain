@@ -368,7 +368,7 @@ Facts to keep to on 13 January:
 - [x] The moon isn't bigger, your brain is guessing | moon illusion | moon shrinks beside a ruler
 - [x] Stare here, then look away | afterimages | viewer test with colour flip
 - [ ] What you see changes what you hear | McGurk effect | two mouths, one sound
-- [ ] A still picture that moves | motion illusions | pattern drifts as he stares, dizzy
+- [x] A still picture that moves | motion illusions | pattern drifts as he stares, dizzy
 
 ## 3. Bad decisions
 - [x] You paid, so you stay | sunk cost | drags a growing anchor out of a cinema

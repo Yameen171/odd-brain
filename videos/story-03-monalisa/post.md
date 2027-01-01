@@ -43,3 +43,5 @@ Settings: YouTube only, private with publish_at 17:00 UK on 1 January, not made 
 Check before upload: chapter times again after the join.
 
 Voice put right on 31 December: Peruggia, Notre Dame, Béroud and Poggi were said wrong (tools/resay.py, tools/refilm.sh). Picture unchanged; every changed spot listened to.
+
+Uploaded 1 January, private, goes public 17:00 UK: https://www.youtube.com/watch?v=3yJrnaemVjo

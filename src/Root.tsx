@@ -1,3 +1,10 @@
+import {SiffreComposition} from "./Siffre";
+import {DexterComposition} from "./Dexter";
+import {PourComposition} from "./Pour";
+import {RebeccaComposition} from "./Rebecca";
+import {BlushComposition} from "./Blush";
+import {MoondyneComposition} from "./Moondyne";
+import {PoyaisComposition} from "./Poyais";
 import {GoatComposition} from "./Goat";
 import {WayneComposition} from "./Wayne";
 import {CurtainComposition} from "./Curtain";
@@ -416,6 +423,13 @@ export const RemotionRoot: React.FC = () => (
     <SwapComposition />
     <LaterComposition />
     <IfComposition />
+    <SiffreComposition />
+    <DexterComposition />
+    <PourComposition />
+    <RebeccaComposition />
+    <BlushComposition />
+    <MoondyneComposition />
+    <PoyaisComposition />
     <GoatComposition />
     <WayneComposition />
     <CurtainComposition />
