@@ -1,4 +1,5 @@
 # The newspaper that caught a killer
+Status: finished and checked by Claude Y, 1 January (85.3 s, words 97%, first frame clean); waiting for Claude G to review.
 Caption: He wrapped it in the wrong page 🗞️ Did you spot it before the police? #truecrime #detective #mystery #history #indeeptrouble
 
 Hooks: (1, used) "This wet sheet of newspaper is about to catch a killer. And all he used it for, was wrapping." (2) "He rubbed out everything that could say who they were. He forgot the newspaper." (3) "A million copies of this paper were printed. Only one town got this page."

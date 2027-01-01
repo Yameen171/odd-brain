@@ -1,4 +1,5 @@
 # Play jazz or die
+Posted: 1 January 2027, 18:30 UK, TikTok confirmed it, link to follow
 Caption: He said he'd spare any house playing jazz 🎺 Would you have played? #truecrime #axeman #neworleans #mystery #indeeptrouble
 
 Hooks: (1, used) "At a quarter past twelve tonight, a killer says he will pass over this city. And he will spare any house that is playing jazz." (2) "A whole city stayed up all night playing music, because of one letter." (3) "Do you have music playing? Good. He's outside."
