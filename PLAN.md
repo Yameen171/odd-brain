@@ -519,6 +519,21 @@ Voice George. Scripts `data/scripts/16jan.sh` and `17jan.sh`, facts and hooks in
 - [ ] 298 Y The town on fire since 1962
 - [ ] 299 Y The son who came back wrong
 - [ ] 300 Y (s) Why an hour has 60 minutes
+- [ ] 301 G The hand that grabbed the diver
+- [ ] 302 G (s) The hole in your eyelid
+- [ ] 303 G The cat who went back into the fire
+- [ ] 304 G They invaded the smallest country
+- [ ] 305 G (s) Why your tummy drops
+- [ ] 306 G He hiccuped for 68 years
+- [ ] 307 G America nearly farmed hippos
+- [ ] 308 Y The war over a pig
+- [ ] 309 Y (s) Where does fat go?
+- [ ] 310 Y He bought every lottery ticket
+- [ ] 311 Y She was hit by a rock from space
+- [ ] 312 Y (s) Why your ears pop
+- [ ] 313 Y Paris paid him to fart
+- [ ] 314 Y (s) Why metal feels cold
+- [ ] 315 Y The lady who did the sewing
 
 ## 10. Confidence tricks
 - [x] You don't know how a zip works | illusion of explanatory depth | tries to draw a bike
