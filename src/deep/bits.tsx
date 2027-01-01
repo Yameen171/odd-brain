@@ -7,8 +7,8 @@ import {BL, Fog, Row, bricks} from "./Scare";
 import {Far, GasLamp, Ground, Loom, Mid, Smoke, Stage, WallSet} from "./noirset";
 import {City, Cone, Desk, Man, Phone, Pen, Recv, Room, SIT, Seat, Shade, Street, Table, Tape, Win, talk} from "./Reporter";
 // Everything an In Deep Trouble story needs in one import, and deep(): the whole film from its list of shots (1 January, so a new story is only its own pictures).
-export {BL, Body, City, Cone, DARK, Desk, Far, Fog, G, GasLamp, Ground, Loom, Man, Mid, P, Pen, Person, Phone, Recv, Room, Row, SIT, Seat, Shade, Smoke, Stage, Street, Table, Tape, WallSet, Win, act, bricks, lampAt, loop, ramp, steps, still, talk};
-export type {Keys, Look};
+export {BL, City, Cone, DARK, Desk, Far, Fog, G, GasLamp, Ground, Loom, Man, Mid, Pen, Person, Phone, Recv, Room, Row, SIT, Seat, Shade, Smoke, Stage, Street, Table, Tape, WallSet, Win, act, bricks, lampAt, loop, ramp, steps, still, talk};
+export type {Body, Keys, Look, P};
 export const sn = Math.sin, cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x)), tr = (t: number, k: Keys, f = 0.6, z = 1) => track(t, k, f, z), blink = (t: number, s = 0) => ((t + s) % 2.9 < 0.13 ? 1 : 0);
 export const Mir: React.FC<{m: number; l: P; children: (l: P) => React.ReactNode}> = ({m, l, children}) => <g transform={`translate(${2 * m} 0) scale(-1 1)`}>{children([2 * m - l[0], l[1]])}</g>;
 export const Gone: React.FC<{b: number; children: React.ReactNode; o?: number}> = ({b, children, o = 1}) => <g style={{filter: `brightness(0) blur(${b}px)`}} opacity={o}>{children}</g>;
