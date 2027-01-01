@@ -8,3 +8,5 @@ Sources:
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/
 - https://www.nsf.gov/science-matters/scientists-break-through-wall-sleep-untapped-world-dreams
 - https://pubmed.ncbi.nlm.nih.gov/27337287/
+
+Posted: 1 January 2027, 14:31 UK. https://www.tiktok.com/@odddbrain/video/7725846779945602337

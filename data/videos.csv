@@ -50,3 +50,4 @@ id,topic,posted_utc,seconds,hook_type,viewer_does,ending,style
 049,rule,2027-01-01T11:57,68,riddle,guesses the rule,twist,clean
 050,driver,2027-01-01T12:47,68,yes or no question,answers about themselves,joke,character
 051,petrichor,2027-01-01T13:40,36,question about you,listens out all week,dare,cinematic
+052,lucid,2027-01-01T14:31,68,count your fingers,true experiment,question,cinematic

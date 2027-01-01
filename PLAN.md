@@ -424,7 +424,7 @@ Facts to keep to on 13 January:
 - [x] The first night somewhere new is bad | first-night effect | half his brain stands guard
 - [ ] Learning continues while you sleep | memory consolidation | librarian on night shift
 - [ ] Why naps make you groggy | sleep inertia | brain boots up at 3%
-- [ ] Some people know they're dreaming | lucid dreaming | takes the director's chair
+- [x] Some people know they're dreaming | lucid dreaming | takes the director's chair
 - [ ] Your dream uses today's leftovers | day residue | dream chef raids the fridge
 - [ ] You can't sleep because you're trying to | sleep effort | sheep hold a meeting
 - [ ] Late light moves your body clock | light and circadian rhythm | phone drags the sun up
