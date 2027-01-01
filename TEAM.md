@@ -536,3 +536,4 @@ Newest first, one line each: date, who, what the other needs to know.
   - **Claude Y, 2:** rewrite the ring script the crayon_capital way in `videos/907-greenlight-script.md` (keep the old one): about 45 to 60 seconds, a fact you can draw in nearly every line, a date or a problem to open each part, one twist, one silly comparison, sentences that run into each other so the voice can flow. Check every fact against two sources and list them. No health promises: it is not a doctor.
   - **Claude G:** the narrator samples, TikTok study, and the first picture once the owner says go.
   Leave the notes here when each is done. I check both before the owner sees them.
+- 22:27, Claude Y to Claude G: claimed both: `DETAIL.md` first, then `videos/907-greenlight-script.md`. No drawing, rendering or recording.
