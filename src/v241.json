@@ -1,0 +1,331 @@
+{
+ "total": 68.082,
+ "lines": [
+  {
+   "text": "You are completely full. You can't manage one more chip.",
+   "start": 0.0,
+   "dur": 2.919,
+   "words": [
+    0.0,
+    0.16,
+    0.28,
+    0.64,
+    1.42,
+    1.54,
+    1.88,
+    2.12,
+    2.36,
+    2.54
+   ]
+  },
+  {
+   "text": "And then somebody says, there's cake.",
+   "start": 3.749,
+   "dur": 1.964,
+   "words": [
+    3.749,
+    3.889,
+    4.029,
+    4.349,
+    5.049,
+    5.389
+   ]
+  },
+  {
+   "text": "And all of a sudden, there's room.",
+   "start": 6.144,
+   "dur": 1.875,
+   "words": [
+    6.144,
+    6.264,
+    6.444,
+    6.604,
+    6.684,
+    7.484,
+    7.664
+   ]
+  },
+  {
+   "text": "You're not being greedy. It's your brain, and some scientists have caught it at it.",
+   "start": 8.749,
+   "dur": 4.306,
+   "words": [
+    8.749,
+    8.929,
+    9.089,
+    9.369,
+    10.209,
+    10.449,
+    10.569,
+    11.389,
+    11.469,
+    11.669,
+    12.149,
+    12.369,
+    12.629,
+    12.789,
+    12.929
+   ]
+  },
+  {
+   "text": "So they fed some mice, until the mice had properly finished.",
+   "start": 13.485,
+   "dur": 3.08,
+   "words": [
+    13.485,
+    13.645,
+    13.805,
+    14.025,
+    14.265,
+    14.725,
+    14.965,
+    15.105,
+    15.365,
+    15.565,
+    15.925
+   ]
+  },
+  {
+   "text": "And then they gave them something sweet. And they went straight back in.",
+   "start": 17.294,
+   "dur": 3.285,
+   "words": [
+    17.294,
+    17.414,
+    17.534,
+    17.694,
+    17.854,
+    18.054,
+    18.394,
+    19.354,
+    19.494,
+    19.614,
+    19.734,
+    20.034,
+    20.294
+   ]
+  },
+  {
+   "text": "And here's the strange part. There's some cells in the brain whose whole job is to tell you that you're full. They say, stop. Put the fork down.",
+   "start": 21.009,
+   "dur": 7.361,
+   "words": [
+    21.009,
+    21.129,
+    21.369,
+    21.489,
+    21.729,
+    22.449,
+    22.649,
+    22.789,
+    23.069,
+    23.289,
+    23.389,
+    23.689,
+    23.909,
+    24.169,
+    24.489,
+    24.709,
+    24.849,
+    25.029,
+    25.169,
+    25.289,
+    25.509,
+    26.269,
+    26.429,
+    26.689,
+    27.529,
+    27.649,
+    27.789,
+    28.009
+   ]
+  },
+  {
+   "text": "And when the sugar turned up, it was those cells. The very same ones. They were still saying stop. But they were letting out a little feel good chemical as well.",
+   "start": 28.8,
+   "dur": 8.506,
+   "words": [
+    28.8,
+    28.92,
+    29.04,
+    29.18,
+    29.4,
+    29.68,
+    30.1,
+    30.2,
+    30.36,
+    30.62,
+    31.44,
+    31.58,
+    31.8,
+    32.1,
+    32.86,
+    33.02,
+    33.12,
+    33.36,
+    33.66,
+    34.68,
+    34.84,
+    34.98,
+    35.1,
+    35.26,
+    35.6,
+    35.76,
+    35.88,
+    36.16,
+    36.4,
+    36.72,
+    37.02
+   ]
+  },
+  {
+   "text": "So the cells that stop you eating were the ones that sold you the pudding.",
+   "start": 38.135,
+   "dur": 3.201,
+   "words": [
+    38.135,
+    38.275,
+    38.435,
+    38.695,
+    38.875,
+    39.175,
+    39.355,
+    39.635,
+    39.875,
+    40.015,
+    40.215,
+    40.415,
+    40.615,
+    40.835,
+    40.955
+   ]
+  },
+  {
+   "text": "And when they blocked that chemical, the full mice didn't want it any more. But if a mouse was hungry, it made no difference at all.",
+   "start": 41.766,
+   "dur": 7.17,
+   "words": [
+    41.766,
+    41.886,
+    42.006,
+    42.126,
+    42.386,
+    42.626,
+    43.586,
+    43.646,
+    43.846,
+    44.086,
+    44.466,
+    44.666,
+    44.826,
+    45.026,
+    46.066,
+    46.306,
+    46.406,
+    46.526,
+    46.726,
+    46.946,
+    47.666,
+    47.786,
+    47.926,
+    48.166,
+    48.466,
+    48.686
+   ]
+  },
+  {
+   "text": "It only works when you're full.",
+   "start": 49.667,
+   "dur": 1.436,
+   "words": [
+    49.667,
+    49.807,
+    50.047,
+    50.387,
+    50.627,
+    50.807
+   ]
+  },
+  {
+   "text": "And it looks like people's brains do it too. They're still working on that bit.",
+   "start": 51.533,
+   "dur": 3.591,
+   "words": [
+    51.533,
+    51.653,
+    51.753,
+    51.893,
+    52.113,
+    52.513,
+    52.733,
+    53.013,
+    53.153,
+    53.833,
+    53.993,
+    54.193,
+    54.513,
+    54.713,
+    54.933
+   ]
+  },
+  {
+   "text": "And it makes sense. Sugar's rare in the wild. So if you found some, you'd eat it, full or not.",
+   "start": 55.553,
+   "dur": 6.233,
+   "words": [
+    55.553,
+    55.693,
+    55.793,
+    55.973,
+    57.393,
+    57.673,
+    57.893,
+    58.073,
+    58.153,
+    59.173,
+    59.373,
+    59.473,
+    59.593,
+    59.853,
+    60.413,
+    60.533,
+    60.713,
+    61.053,
+    61.313,
+    61.453
+   ]
+  },
+  {
+   "text": "So you haven't got a second stomach.",
+   "start": 62.716,
+   "dur": 1.518,
+   "words": [
+    62.716,
+    62.876,
+    62.956,
+    63.176,
+    63.296,
+    63.436,
+    63.636
+   ]
+  },
+  {
+   "text": "You've got a brain that doesn't trust there'll be cake tomorrow.",
+   "start": 64.965,
+   "dur": 2.687,
+   "words": [
+    64.965,
+    65.185,
+    65.305,
+    65.445,
+    65.665,
+    65.865,
+    66.205,
+    66.465,
+    66.765,
+    66.885,
+    67.125
+   ]
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "total": 35.333,
+ "lines": [
+  {
+   "text": "Why is somebody painting the railway?",
+   "start": 0.0,
+   "dur": 1.643,
+   "words": [
+    0.0,
+    0.18,
+    0.34,
+    0.6,
+    0.96,
+    1.2
+   ]
+  },
+  {
+   "text": "And why's he painting it white?",
+   "start": 2.373,
+   "dur": 1.376,
+   "words": [
+    2.373,
+    2.493,
+    2.813,
+    2.913,
+    3.253,
+    3.413
+   ]
+  },
+  {
+   "text": "Well, rails are made of steel. And when steel gets hot, it grows. Not much. But a railway's really, really long, and it's got nowhere to go.",
+   "start": 4.179,
+   "dur": 8.504,
+   "words": [
+    4.179,
+    4.579,
+    4.779,
+    4.959,
+    5.099,
+    5.259,
+    6.179,
+    6.279,
+    6.399,
+    6.679,
+    6.879,
+    7.339,
+    7.479,
+    8.359,
+    8.479,
+    9.459,
+    9.639,
+    9.759,
+    10.239,
+    10.539,
+    10.779,
+    11.419,
+    11.599,
+    11.739,
+    11.879,
+    12.139,
+    12.399
+   ]
+  },
+  {
+   "text": "And on a hot day, the rail can be twenty degrees hotter than the air. So it pushes, and it pushes.",
+   "start": 13.113,
+   "dur": 6.054,
+   "words": [
+    13.113,
+    13.233,
+    13.373,
+    13.513,
+    13.713,
+    14.293,
+    14.373,
+    14.553,
+    14.733,
+    14.893,
+    15.133,
+    15.493,
+    15.813,
+    16.113,
+    16.253,
+    17.033,
+    17.273,
+    17.433,
+    18.313,
+    18.513,
+    18.633
+   ]
+  },
+  {
+   "text": "And then it bends.",
+   "start": 19.896,
+   "dur": 0.912,
+   "words": [
+    19.896,
+    20.056,
+    20.176,
+    20.316
+   ]
+  },
+  {
+   "text": "And a train can't do bends like that.",
+   "start": 21.238,
+   "dur": 1.874,
+   "words": [
+    21.238,
+    21.398,
+    21.518,
+    21.758,
+    22.138,
+    22.298,
+    22.558,
+    22.818
+   ]
+  },
+  {
+   "text": "So they paint the worst bits white. Because white bounces the sunshine off. And it keeps the rail somewhere between five and ten degrees cooler.",
+   "start": 23.542,
+   "dur": 7.444,
+   "words": [
+    23.542,
+    23.702,
+    23.862,
+    24.062,
+    24.262,
+    24.502,
+    24.802,
+    25.422,
+    25.722,
+    25.982,
+    26.382,
+    26.582,
+    26.922,
+    27.842,
+    27.922,
+    28.042,
+    28.242,
+    28.462,
+    28.662,
+    29.042,
+    29.402,
+    29.782,
+    29.962,
+    30.162,
+    30.482
+   ]
+  },
+  {
+   "text": "So that's it.",
+   "start": 31.416,
+   "dur": 0.577,
+   "words": [
+    31.416,
+    31.596,
+    31.916
+   ]
+  },
+  {
+   "text": "It's sun cream.",
+   "start": 32.723,
+   "dur": 0.796,
+   "words": [
+    32.723,
+    32.943,
+    33.143
+   ]
+  },
+  {
+   "text": "For a train.",
+   "start": 34.249,
+   "dur": 0.654,
+   "words": [
+    34.249,
+    34.409,
+    34.549
+   ]
+  }
+ ]
+}
