@@ -34,3 +34,6 @@ The owner, 19:24: "educational ones with scientific facts that will make the bra
 Scripts 901 to 908: `data/scripts/shop1.sh`, facts in `shop1.md`. Real product pictures: `public/shop/`.
 
 Old state: products chosen; needs their real pictures, then the first 8 films.
+
+Checked 1 January (TikTok's own seller pages, read through search): the ban on computer voices is for LIVE streams. Recorded shop videos may use one (TikTok even offers its own AI dubbing for them), but AI that does a real part of the pictures or voice must be labelled. So: label ON every time, and never go LIVE with these.
+Sources: seller-uk.tiktok.com knowledge_id 8913678280345345 (UK content policy), 5234615598237462 (AI content), 930573061293846 (AI dubbing).
