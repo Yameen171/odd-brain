@@ -1,0 +1,26 @@
+# Keeps the phone app's TikTok numbers fresh without any Claude. Free: GitHub runs it. Uses only public pages, no keys.
+name: Live numbers
+on:
+  schedule: [{cron: '7,22,37,52 * * * *'}]
+  workflow_dispatch:
+  push: {branches: [main], paths: ['.github/workflows/live.yml', 'tools/board/refresh.py']}
+permissions: {contents: write}
+concurrency: {group: live, cancel-in-progress: false}
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Get only the small files
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" main
+          git -C main sparse-checkout set --no-cone '/tools/board/*.py' '/data/*.csv' '/data/public.json' '/second/plan.csv'
+          git clone -q --depth 1 -b appdata "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" app
+          curl -LsSf https://astral.sh/uv/install.sh | sh; echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Read the public pages
+        run: cd main && python3 tools/board/public.py && python3 tools/board/refresh.py ../app
+      - name: Hand it to the app
+        run: |
+          cd app; git config user.name "Live numbers"; git config user.email "actions@users.noreply.github.com"
+          git diff --quiet && exit 0
+          cp data.json /tmp/d.json; git commit -qam "Live numbers, without Claude" && git push -q origin appdata || echo "the app was updated by a Claude at the same moment; next run"
