@@ -73,3 +73,5 @@ Share still watching, average of all 15: 71% at 1 second, 44% at 3 seconds. **Mo
 - Views: 031 (the year flying, tied to the day) leads with 1,274; the other 14 sit between 586 and 998, against 576 to 833 for 29 December. Small, steady rise.
 - Change for the next scripts: the first picture is a hand, a mouth or an object already moving, with its own sound, before any face talks.
 - 2 January 08:14: 14 of our 16 Shorts still show 0 to 2 views, so the hand upload test is on: 053 (not on YouTube yet) sent to the owner to upload from the phone. Do not schedule 053 by Buffer.
+
+- 2 January: Windsor's feed comes from a saved copy and our plan cannot ask for a newer one (force_refresh is refused). Look at cache_age first: pull the numbers about every 6 hours, never every hour, as it gives the same rows.
