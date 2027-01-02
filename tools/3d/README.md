@@ -10,3 +10,9 @@ Learn the craft only: never copy his scenes, titles or characters.
 
 - `people.js`: `person({lady, police, coat, hair, skin, eye, tash, hat})`, with `.walk(t)`, `.feel({worry, blink, look})`, arms that bend, hands.
 - `scene.js`: street with lamps that throw shadows, wet stones that mirror, soft corner shadows, film grain. Drawn at 810 wide and made bigger to 1080. About 1.1 seconds a frame with three running together.
+
+**The owner, 2 January 14:00 (this is the rule now):** "No why only one light lamp it doesn't matter if it takes a bit longer I want the best don't cheap out" and "I want the 3d videos to be implemented into everything now and refine it make it look insanely good".
+- 3D for EVERYTHING new: Oddbrain TikToks and Shorts, the 10-minute stories, In Deep Trouble. Finished videos still go out as they are.
+- Never save time on light or size: every lamp lit, many lamps, lit windows, lights on the walls indoors, full 1080x1920, 60 frames a second. Look for anything stretched, empty or flat before rendering.
+- Never make the suspect or stranger darker-skinned than the others: shadow hides them, not skin.
+- Files now: `lib.js` (kit: pictures, light, camera paths), `street.js` (day and night), `inside.js` (hall, upstairs, barn, kitchen, cellar, court), `people.js`. Stills: `still.cjs`. Whole film: `film2.cjs part 3 60 dir 0`, then the same with 1 for the in-between frames. Then `src/deep/ThreeD.tsx` adds voice, sound and captions.

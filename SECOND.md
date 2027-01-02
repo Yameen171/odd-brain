@@ -4,6 +4,7 @@ The owner, 31 December: they want more TikTok accounts. The new one is connected
 
 ## THE STANDARD for every new video (the owner, 2 January, after hearing and seeing both versions of the Borden story)
 - **Narrator: the American** ("American is better than George"; asked if he should be slower or deeper: "no he's fine"). `tools/narrate.py` records the whole story in one go, then `tools/pace.py` leaves longer silences at the turns, then speed 0.94, then `tools/eerie.py`. Videos already finished (007 to 030) keep George.
+- **Look from 2 January, 14:00: real 3D** (`tools/3d/README.md`). This replaces the line below for new videos.
 - **Look: the detailed places** ("yes"). Example: `second/031-borden/video.mp4`. Film `src/deep/House.tsx`, places `src/deep/housesets.tsx`, kit `src/deep/vict.tsx` (reuse it, add to it), pictures made with `tools/layers.cjs` into `public/house`. People, darkness and eerie sound stay as they were.
 - Where anything further down says George or near-black empty places, this wins. **Making new ones is still stopped until the owner says go.**
 

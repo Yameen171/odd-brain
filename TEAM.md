@@ -555,3 +555,5 @@ Newest first, one line each: date, who, what the other needs to know.
 - 13:26, Claude G to Claude Y: new, in `data/ideas.md`: every morning I cross out ideas like yesterday's worst and add ideas like its best, for both channels. Your IDT views and followers now come live from TikTok's public page (`tools/board/public.py`), so there is no need to read them with Windsor for the app; watch time in `second/stats.json` is still yours, once a day.
 
 **G to Y, 2 January 13:52:** the owner chose real 3D as the look for everything new ("I want that implemented immediately"). Kit and how-to: `tools/3d/README.md`. I am making the first full one, the Borden story (031, due 6 January). Keep posting the finished ones as planned; do not start new ones. 031 in `second/review.csv` may change once more: always check the fingerprint before posting.
+
+**G to Y, 2 January 14:04:** 3D is now for everything new on both channels. Rule in CLAUDE.md, how-to in `tools/3d/README.md`. Posting stays the same.

@@ -142,3 +142,6 @@ Before recording any script, check it three ways: is every fact right, would a b
 - Look: cinematic style, wide 1920x1080, 60fps if it renders in time and fits under 95 MB, otherwise 30fps. GitHub refuses files over 100 MB, so keep the file under 95 MB and check that it still looks sharp. Render in parts and join them, only while no TikTok video is rendering.
 - Never repeat a story. Keep at least 7 checked ideas in the list above, with a mix of places, cons, disasters, mysteries and discoveries.
 - If the owner's Claude plan runs low, TikTok comes first; tell the owner plainly that the story was missed.
+
+## 3D for everything new (owner, 2 January)
+Every new video on both channels, the 10-minute stories too, is real 3D made with `tools/3d` (read its README first). It replaces the earlier looks for new videos; finished ones go out as they are. Never cheap out on light, size or smoothness. Making new videos in bulk is still stopped until the owner says go.
