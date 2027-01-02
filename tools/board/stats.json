@@ -792,6 +792,16 @@
 24,
 1,
 0,
+25.7,
+88.0
+],
+[
+"He Walked Out With the Mona Lisa",
+12,
+"2027-01-01",
+640,
+0,
+0,
 null,
 null
 ],
@@ -812,8 +822,8 @@ null
 579,
 0,
 0,
-null,
-null
+0,
+1.7
 ],
 [
 "Which line matches? A, B or C",
@@ -840,6 +850,16 @@ null
 1,
 "2026-12-31",
 585,
+0,
+0,
+null,
+null
+],
+[
+"You taste crisps with your ears",
+1,
+"2027-01-01",
+38,
 0,
 0,
 null,
@@ -916,10 +936,10 @@ null,
 null
 ],
 [
-"You taste crisps with your ears",
+"I'm tapping a song. Name it.",
 0,
 "2027-01-01",
-38,
+62,
 0,
 0,
 null,
@@ -950,16 +970,6 @@ null
 0,
 "2027-01-01",
 32,
-0,
-0,
-null,
-null
-],
-[
-"He Walked Out With the Mona Lisa",
-0,
-"2027-01-01",
-640,
 0,
 0,
 null,

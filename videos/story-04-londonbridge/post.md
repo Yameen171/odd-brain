@@ -42,3 +42,5 @@ Better than the last one: the bridge herself is the star. She has eyes and moods
 
 Settings: YouTube only, private with publish_at 17:00 UK on 2 January, not made for kids.
 Check before upload: chapter times again after the join; listen to how McCulloch and Havasu are said.
+
+Uploaded: 2 January 2027, 08:14 UK, private, goes public 17:00 UK. https://www.youtube.com/watch?v=POTmlYe4ZCc
