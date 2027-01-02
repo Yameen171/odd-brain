@@ -1,3 +1,4 @@
+# The words below are right, but the voice is now the American: record with tools/narrate.py (see SECOND.md), not this script.
 # Voice for IDT 031 (George). Run from the repo root.
 "${GEORGE:-python3}" tools/george.py second/031-borden/voice \
  "Two people are dead, in a house that was locked. And there were only two other people at home." pause:0.5 \
