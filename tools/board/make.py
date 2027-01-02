@@ -4,7 +4,8 @@ import re, json, sys, os, base64, subprocess, csv, datetime, glob
 # Never more than 15 in any 24 hours: each post waits until the same number of yesterday's is a day old (30 December ran late, so the second goes at 10:15)
 SLOTS = '07:20 10:15 11:06 11:57 12:48 13:40 14:31 15:22 16:13 17:05 17:56 18:47 19:38 20:29 21:20'.split()
 os.chdir(os.path.join(os.path.dirname(__file__), '../..'))
-now = json.load(open(sys.argv[1])); plan = open('PLAN.md').read()
+now = json.load(open(sys.argv[1])); NOW = datetime.datetime.now(datetime.timezone.utc); now['today'] = NOW.date().isoformat(); now['storyLive'] = NOW.hour >= 17  # always the real day, never typed in
+plan = open('PLAN.md').read()
 posted = {r['video'] if 'video' in r else list(r.values())[0]: list(r.values())[2] for r in csv.DictReader(open('data/videos.csv'))}
 S = '/tmp/claude-0/s/237804757908/scratchpad'  # where the render queue keeps its parts and small.sh its list
 live = set(open(S + '/watchable.txt').read().split()) if os.path.exists(S + '/watchable.txt') else set()
@@ -37,8 +38,7 @@ for m in re.finditer(r'^## Running order: (\d+) (December|January)\n(.*?)(?=^## 
         p = s[0] + '/post.md'; ti = re.search(r'^Title: (.*)', open(p).read(), re.M)[1] if os.path.exists(p) else now.get('story', {}).get(str(k), 'Next story'); th = ''
         if os.path.exists(s[0] + '/thumbnail.png'):
             th = 'data:image/jpeg;base64,' + base64.b64encode(subprocess.run(['ffmpeg', '-v', 'error', '-i', s[0] + '/thumbnail.png', '-vf', 'scale=560:-1', '-frames:v', '1', '-q:v', '5', '-f', 'mjpeg', '-'], capture_output=True).stdout).decode()
-        story = [ti, 'posted' if d < datetime.date.fromisoformat(now['today']) or now.get('storyLive') else 'ready' if os.path.exists(s[0] + '/video.mp4') else 'drawn' if th else 'drawing', th]
-        if d > datetime.date.fromisoformat(now['today']) and story[1] == 'posted': story[1] = 'ready' if os.path.exists(s[0] + '/video.mp4') else 'drawn' if th else 'drawing'
+        story = [ti, 'posted' if d < datetime.date.fromisoformat(now['today']) or (d.isoformat() == now['today'] and now['storyLive']) else 'ready' if os.path.exists(s[0] + '/video.mp4') else 'drawn' if th else 'drawing', th]
     if story: story += [about(k, story[1]), f'v/s{k:02d}.mp4' if f's{k:02d}' in live else '']
     days.append({'d': d.isoformat(), 'v': rows, 's': story, 'y': shorts.get(d.isoformat(), [])})
 data = {'at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'), 'days': days, **{k: now[k] for k in ('today', 'g', 'y', 'needs', 'steps')}}
@@ -80,6 +80,33 @@ for r in csv.DictReader(open('second/plan.csv')):
     st = 'posted' if z.get('status', '').startswith('POSTED') else 'ready' if f and os.path.exists(f + '/video.mp4') else 'drawn' if z.get('status', '').lower().startswith('drawn') else 'planned'
     iv.append([z.get('posted', '')[11:16], r['title'], st, f"v/i{r['number']}.mp4" if 'i' + r['number'] in live else '', z.get('posted', '')[:10]])
 data['idt'] = {'on': bool(re.search(r'^ON\b', open('SECOND.md').read(), re.M)), 'start': now.get('idtStart', ''), 'slots': '12:30 15:00 17:30 19:30 21:30'.split(), 'v': iv, 'a': json.load(open('second/stats.json')) if os.path.exists('second/stats.json') else None}
+# the live public TikTok numbers (public.py) laid over the ones from Windsor, which can be hours old
+pub = json.load(open('data/public.json')) if os.path.exists('data/public.json') else {}; M = lambda t: datetime.datetime.fromisoformat(t[:16].replace(' ', 'T'))
+near = lambda k, t, mins: next((v for q, v in pub.get(k, {}).get('v', {}).items() if abs((M(q) - M(t)).total_seconds()) <= mins * 60), None)
+def lay(a, k, rows, mins):  # rows: number, title, posting time, seconds
+    a = a or {'followers': None, 'v': []}; have = {v[0]: v for v in a['v']}
+    for num, ti, t, sec in rows:
+        q = near(k, t, mins)
+        if not q: continue
+        v = have.get(num) or [num, ti, t[:10], sec, 0, 0, 0, 0, 0, 0, 0]; v += [0] * (11 - len(v))
+        v[4:8] = [max(x, y) for x, y in zip(v[4:8], q)]; v[10] = max(v[10], q[4]); have[num] = v
+    a['v'] = [have[x] for x in sorted(have)]
+    if pub.get(k, {}).get('followers') is not None: a['followers'] = pub[k]['followers']
+    a['yat'] = a.get('at'); a['at'] = pub.get('at') or a.get('at'); return a
+secs = {r['id']: int(float(r['seconds'])) for r in csv.DictReader(open('data/videos.csv'))}
+A = lay(json.load(open('tools/board/stats.json')) if os.path.exists('tools/board/stats.json') else None, 'ob', [[k, names[os.path.basename(glob.glob(f'videos/{k}-*')[0])].split(' (')[0], t, secs[k]] for k, t in posted.items() if glob.glob(f'videos/{k}-*')], 4)
+data['idt']['a'] = lay(data['idt']['a'], 'idt', [[r['number'], z[1], z[4] + 'T' + z[0], 80] for r, z in zip(csv.DictReader(open('second/plan.csv')), iv) if z[4]], 8)
+# how long the finished videos last, per channel: name, videos left, how many a day, last day they cover
+day = lambda k: (NOW.date() + datetime.timedelta(days=k)).isoformat(); rd = [x['d'] for x in days for r in x['v'] if r[4] == 'ready']; sr = [x['d'] for x in days if x['s'] and x['s'][1] == 'ready']
+ir = sum(v[2] == 'ready' for v in iv); i0 = max(0, 5 - sum(v[4] == now['today'] for v in iv)); lastT = max(rd) if rd else now['today']
+data['left'] = {'ob': [['TikTok', len(rd), '15 a day', lastT], ['YouTube Shorts', sum(r[2] != 'posted' for r in shorts.get(now['today'], [])) + 5 * max(0, (datetime.date.fromisoformat(lastT) - NOW.date()).days + 1), '5 a day, the best TikToks of the day before', (datetime.date.fromisoformat(lastT) + datetime.timedelta(days=1)).isoformat()], ['10-minute stories', len(sr), '1 a day', max(sr) if sr else now['today']]],
+                'idt': [['TikTok', ir, '5 a day', day(-(-max(0, ir - i0) // 5))]]}
+# the road to getting paid: title, done or not, note, bars [label, have, need]. Rules read 2 January (YouTube changes on 1 February 2027)
+mon = (NOW - datetime.timedelta(days=30)).strftime('%Y-%m-%dT%H:%M'); long = [v for v in A['v'] if v[3] >= 60]; hrs = now.get('ythours', 0)
+data['road'] = {'ob': [['TikTok Creator Rewards', 1, f"You are in. Only videos over a minute can earn: {len(long)} so far, with {sum(v[4] for v in long):,} views.", []],
+                       ['YouTube: tips and memberships', 0, 'Both bars have to be full. Hours from Shorts do not count, so the 10-minute stories do this job. We can only see the last 28 days of hours; YouTube Studio shows the full year.', [['Subscribers', A.get('subs') or 0, 500], ['Hours watched in a year', hrs, 3000]]],
+                       ['YouTube: money from ads', 0, 'The new rule from 1 February. It was 4,000 hours before.', [['Subscribers', A.get('subs') or 0, 1000], ['Hours watched in a year', hrs, 8000]]]],
+                'idt': [['TikTok Creator Rewards', 0, 'Both bars have to be full, then you can apply. Every story is already over a minute.', [['Followers', data['idt']['a'].get('followers') or 0, 10000], ['Views in the last 30 days', sum(v[0] for t, v in pub.get('idt', {}).get('v', {}).items() if t >= mon), 100000]]]]}
 lv = os.path.expanduser('~/.config/oddbrain/live.json'); data['live'] = json.load(open(lv)) if os.path.exists(lv) else None  # the live line (now.cjs), for a phone that has only just opened
 app = sys.argv[3] if len(sys.argv) > 3 else ''  # folder for the app's data: data.json and small thumbnails
 if app:
@@ -87,7 +114,7 @@ if app:
     for x in d2['days']:
         if x['s'] and x['s'][2]:
             f = 't' + x['d'] + '.jpg'; open(f'{app}/{f}', 'wb').write(base64.b64decode(x['s'][2].split(',')[1])); x['s'][2] = f
-    if os.path.exists('tools/board/stats.json'): d2['a'] = json.load(open('tools/board/stats.json'))
+    d2['a'] = A
     json.dump(d2, open(app + '/data.json', 'w'), ensure_ascii=False)
 html = open('tools/board/page.html').read().replace('/*DATA*/null', json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
 open(sys.argv[2], 'w').write(html)

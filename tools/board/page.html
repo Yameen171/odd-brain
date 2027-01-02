@@ -59,7 +59,7 @@ const T=D.days.find(x=>x.d===D.today)||D.days[0];
 $('big').innerHTML=T.v.map(r=>`<i class="${r[4]}">${e(r[0])}</i>`).join('');
 $('say').textContent=`${n(T,'posted')} of ${T.v.length} TikToks posted on ${dt(T.d,{weekday:'long',day:'numeric',month:'long'})}`;
 $('need').className='need'+(D.needs.length?' on':'');
-$('need').innerHTML=D.needs.length?`<b>Waiting for you</b>${D.needs.map(x=>`<p>${e(x)}</p>`).join('')}<p>Answer in the Claude G chat.</p>`:'<b>Nothing needs you</b><p>If either Claude has a question, it shows here and in the Claude G chat.</p>';
+$('need').innerHTML=D.needs.length?`<b>Waiting for you</b>${D.needs.map(x=>`<p>${e([].concat(x).join(" "))}</p>`).join('')}<p>Answer in the Claude G chat.</p>`:'<b>Nothing needs you</b><p>If either Claude has a question, it shows here and in the Claude G chat.</p>';
 $('who').innerHTML=[['Claude G',D.g],['Claude Y',D.y]].map(x=>`<div><b>${x[0]}</b><p>${e(x[1])}</p></div>`).join('');
 let cur=D.days.find(x=>x.v.some(r=>r[4]!=='posted'))||T;
 const show=()=>{$('days').innerHTML=D.days.map((x,i)=>`<button type="button" id="d${i}" aria-pressed="${x===cur}">${dt(x.d,{weekday:'short'})} ${dt(x.d,{day:'numeric'})}<small>${n(x,'posted')===x.v.length?'All posted':(n(x,'posted')+n(x,'ready'))+' of '+x.v.length}</small><span class="bar">${O.slice(0,3).map(s=>`<u class="${s}" style="width:${n(x,s)/x.v.length*100}%;background:var(--c)"></u>`).join('')}</span></button>`).join('');

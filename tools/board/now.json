@@ -1,49 +1,52 @@
 {
- "today": "2027-01-01",
  "story": {
   "13": "He Hid a Spire Inside His Skyscraper",
   "14": "He Wished for the Worst Storm Ever"
  },
- "g": "TikTok 5 is up. Posting finished videos only",
- "y": "Studying detailed drawing and rewriting the ring script",
- "needs": [],
- "steps": [
+ "g": "TikTok 6 goes up at 13:40",
+ "y": "Posting In Deep Trouble, 5 a day",
+ "needs": [
   [
-   "Fri 1 Jan",
-   "New, warmer narration voice starts",
-   0
+   "Should new videos be in 3D?",
+   "Watch the 8-second street test in the chat. Say both channels, just In Deep Trouble, or neither."
   ],
   [
-   "Mon 4 Jan",
-   "Weekly note: what is working and what is not",
+   "Upload the mug video to YouTube by hand",
+   "It shows why our Shorts get almost no views. Title: How much would you sell this mug for? Set it to Public and not made for kids, then tell Claude G."
+  ]
+ ],
+ "steps": [
+  [
+   "Every day",
+   "Claude G drops ideas that flop and adds ones like the day before's best",
    0
   ],
   [
    "Tue 5 Jan",
-   "Result of the animation style test",
+   "Result of the animation style test, and whether a third Claude is worth it",
    0
   ],
   [
-   "Sun 10 Jan",
-   "Story: They Stole the King's Stone (drawn)",
+   "Thu 7 Jan",
+   "Claude usage starts again. The last two 10-minute stories get started",
    0
   ],
   [
-   "Mon 11 Jan",
-   "Story: the spire hidden inside a skyscraper (drawn)",
-   0
-  ],
-  [
-   "Tue 12 Jan",
-   "Story: the man who wished for the worst storm (drawn)",
+   "Thu 14 Jan",
+   "Last of the finished Oddbrain TikToks",
    0
   ],
   [
    "Thu 21 Jan",
    "Reminder before the Windsor trial ends",
    0
+  ],
+  [
+   "Sun 31 Jan",
+   "Full check of everything together",
+   0
   ]
  ],
- "storyLive": true,
- "idtStart": "2027-01-01"
+ "idtStart": "2027-01-01",
+ "ythours": 0
 }

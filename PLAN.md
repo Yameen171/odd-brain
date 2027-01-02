@@ -465,7 +465,7 @@ Facts to keep to on 13 January:
 - [ ] You read it even when you try not to | automatic reading | sign shouts at him
 - [x] £9.99 is not £9 | left-digit effect | first digit hogs the stage
 - [ ] Heard often enough, it feels true | illusory truth | parrot becomes a professor
-- [ ] Your brain skips the the mistake | proofreading blindness | viewer test
+- [out, data/ideas.md] Your brain skips the the mistake | proofreading blindness | viewer test
 - [x] Your name cuts through any noise | cocktail party effect | name flies through a crowd
 
 ## 9. Focus and habits
@@ -476,7 +476,7 @@ Facts to keep to on 13 January:
 - [ ] You drove home and don't remember it | automatic behaviour | autopilot in a tiny cap
 - [x] Make a plan with "if" | implementation intentions | dominoes set in advance
 - [x] Habits take longer than 21 days | habit formation | 21 sign crossed out, path wears in
-- [ ] Mondays make you want a fresh start | fresh start effect | sweeps last week off a cliff
+- [out, data/ideas.md] Mondays make you want a fresh start | fresh start effect | sweeps last week off a cliff
 - [ ] The reward is in the wanting | anticipation | parcel better before opening
 - [ ] Just start for five minutes | task starting (M) | boulder that rolls once nudged
 
@@ -491,7 +491,7 @@ Voice George. Long ones 62 to 80 seconds, short ones 20 to 40. Three hooks each,
 - [ ] 245 G The country invaded by mistake | Swiss soldiers wander into Liechtenstein, 1 March 2007
 - [ ] 246 G Pepsi's navy | 1989 Soviet deal for old submarines and ships; "6th largest navy" is a myth, they were scrap: make that the twist
 - [ ] 247 G The army made of straw | Zhang Xun, siege of Yongqiu, 756: straw men lowered at night to collect arrows, then real men (breakout)
-- [ ] 248 Y (s) The letter they dropped from the alphabet | & was recited as the 27th letter, "and per se and"
+- [out, data/ideas.md] 248 Y (s) The letter they dropped from the alphabet | & was recited as the 27th letter, "and per se and"
 - [ ] 249 Y She bought a castle with one cowhide | Dido and Carthage: say it is a legend; the real maths is why a circle holds the most land (breakout)
 - [ ] 250 Y The dead man who fooled Hitler | Operation Mincemeat, 1943; gentle and respectful, name Glyndwr Michael kindly
 - [ ] 251 Y The street that flooded with beer | London, 17 October 1814; people died, so no jokes about them; drunken-crowd stories are not proved

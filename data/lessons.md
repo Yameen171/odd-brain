@@ -74,4 +74,4 @@ Share still watching, average of all 15: 71% at 1 second, 44% at 3 seconds. **Mo
 - Change for the next scripts: the first picture is a hand, a mouth or an object already moving, with its own sound, before any face talks.
 - 2 January 08:14: 14 of our 16 Shorts still show 0 to 2 views, so the hand upload test is on: 053 (not on YouTube yet) sent to the owner to upload from the phone. Do not schedule 053 by Buffer.
 
-- 2 January: Windsor's feed comes from a saved copy and our plan cannot ask for a newer one (force_refresh is refused). Look at cache_age first: pull the numbers about every 6 hours, never every hour, as it gives the same rows.
+- 2 January: Windsor's feed comes from a saved copy and our plan cannot ask for a newer one (force_refresh is refused). Look at cache_age first: pull the numbers about every 6 hours, never every hour, as it gives the same rows. Views, likes, comments, shares, saves and followers come live and free from TikTok's public pages instead: `tools/board/public.py` (update.sh runs it).

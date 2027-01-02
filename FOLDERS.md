@@ -10,6 +10,7 @@
 | `archive/oddbrain-youtube-10min` | Oddbrain YouTube | Set aside |
 | `archive/in-deep-trouble` | In Deep Trouble | Set aside |
 | `src/`, `public/` | both | Drawings and voices the finished videos were made from (`src/deep`, `public/deep` are In Deep Trouble) |
+| `data/ideas.md` | both | The ideas list, changed every morning: in, out, and which kinds win or lose |
 | `data/`, `tools/`, `for-owner/` | both | Numbers and scripts, tools, questions for the owner |
 
 Never mix the two channels: Oddbrain is `videos/`, In Deep Trouble is `second/`. Anything set aside goes in `archive/` under its channel.

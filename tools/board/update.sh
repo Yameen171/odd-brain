@@ -9,6 +9,7 @@ if os.environ['G']:d['g']=os.environ['G']
 if os.environ['Y']:d['y']=os.environ['Y']
 json.dump(d,open(p,'w'),ensure_ascii=False,indent=1)"
 [ -z "$1" ] || timeout 50 node tools/board/now.cjs "$1" >/dev/null 2>&1 7>&- &  # the live line, at once
+[ -n "$(find data/public.json -mmin -25 2>/dev/null)" ] || timeout 80 python3 tools/board/public.py  # live TikTok numbers, at most about twice an hour
 [ -d $S/appdata ] || git clone -q --depth 1 -b appdata "$(git remote get-url origin)" $S/appdata
 python3 tools/board/make.py tools/board/now.json $S/board/index.html $S/appdata | cut -c1-90
 cd $S/appdata && git add -A && git commit -qm "Live numbers for the phone app
