@@ -13,3 +13,6 @@
 | `data/`, `tools/`, `for-owner/` | both | Numbers and scripts, tools, questions for the owner |
 
 Never mix the two channels: Oddbrain is `videos/`, In Deep Trouble is `second/`. Anything set aside goes in `archive/` under its channel.
+
+## TikTok Shop: waiting (the owner, 2 January)
+The ring video (`archive/tiktok-shop/907-ring`, finished, approved look) waits here until the owner has joined TikTok Shop as a creator: "TikTok Shop for Creator" is missing from Monetisation in their TikTok Studio, and Link shows no Products. Bring it back when they say so; they post it by hand with the ring attached. Never switch the account to Business (Creator Rewards needs a personal one).
