@@ -9,3 +9,5 @@ Sources:
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC3153812
 
 Sound effects: yes. Checked 30 December: frames, words, sound.
+
+Posted: 2 January 2027, 13:40 UK. https://www.tiktok.com/@odddbrain/video/7726204901356834087
