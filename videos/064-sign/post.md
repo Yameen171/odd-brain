@@ -9,3 +9,5 @@ Sources:
 - https://en.wikipedia.org/wiki/Foot-in-the-door_technique
 
 Sound effects: yes. Checked 30 December: frames, words, sound.
+
+Posted: 2 January 2027, 11:58 UK. https://www.tiktok.com/@odddbrain/video/7726178360157556001

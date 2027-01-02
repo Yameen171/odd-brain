@@ -415,7 +415,7 @@ Facts to keep to on 13 January:
 - [ ] You copy people without knowing | chameleon effect (M) | mirror-image café scene
 - [ ] One mistake can make you more likeable | pratfall effect (M) | perfect statue trips, crowd warms
 - [ ] You like it because you've seen it before | mere exposure effect | shy creature moves closer daily
-- [ ] Ask for a small favour first | foot-in-the-door | tiny door, then bigger doors
+- [x] Ask for a small favour first | foot-in-the-door | tiny door, then bigger doors
 - [x] You'd give a wrong answer to fit in | Asch conformity | row of heads turn at once
 - [ ] They did you a favour, so now they like you | Ben Franklin effect (M) | borrowed book grows a heart
 - [ ] You think they're rude; you were just busy | attribution error | same scene, two captions
