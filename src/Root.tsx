@@ -39,6 +39,9 @@ import {DeepHeadsComposition} from "./deep/Heads";
 import {DeepThumbComposition} from "./deep/Thumb";
 import {DeepBordenComposition} from "./deep/Borden";
 import {DeepHouseComposition} from "./deep/House";
+import {threeD} from "./deep/ThreeD";
+import v031 from "./deep/v031am.json";
+const Borden3D = threeD("Borden3D", "031", "031am", v031, v031.total + 1.1);
 import {DeepLakeComposition} from "./deep/Lake";
 import {DeepVampireComposition} from "./deep/Vampire";
 import {DeepShopComposition} from "./deep/Shop";
@@ -600,6 +603,7 @@ export const RemotionRoot: React.FC = () => (
     <DeepLakeComposition />
     <DeepBordenComposition />
     <DeepHouseComposition />
+    <Borden3D />
     <DeepThumbComposition />
     <DeepHeadsComposition />
     <DeepNewsComposition />
