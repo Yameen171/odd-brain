@@ -72,3 +72,4 @@ Share still watching, average of all 15: 71% at 1 second, 44% at 3 seconds. **Mo
 - Long ones lose most people by 10 seconds (42% left at best, 27% at worst) and then hold: 031 and 043 still had 25% at 30 seconds.
 - Views: 031 (the year flying, tied to the day) leads with 1,274; the other 14 sit between 586 and 998, against 576 to 833 for 29 December. Small, steady rise.
 - Change for the next scripts: the first picture is a hand, a mouth or an object already moving, with its own sound, before any face talks.
+- 2 January 08:14: 15 of the 18 finished uploads still show 0 to 2 views, so the hand upload test is on: 053 (not on YouTube yet) sent to the owner to upload from the phone. Do not schedule 053 by Buffer.
