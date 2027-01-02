@@ -5,3 +5,8 @@ Run in an empty folder outside the repo: copy these files, `npm i three@0.180.0 
 Learn the craft only: never copy his scenes, titles or characters.
 
 **The owner on the street test, 2 January: "Oh wow the 3d buildings look amazing even the scenery look insane".** Not yet decided: a full video, and which channels. Still to improve: people (doll-like), walking, hands.
+
+**Decided by the owner, 2 January:** "If the 3d is gunna be like that I want that implemented immediately" and, about the people, "use them for now because they might like it the viewers". So 3D is THE LOOK for new videos, with the people in `people.js` as they are; the viewers decide. Finished videos stay as they are. Making new ones is still paused until the owner says go, apart from the first 3D one.
+
+- `people.js`: `person({lady, police, coat, hair, skin, eye, tash, hat})`, with `.walk(t)`, `.feel({worry, blink, look})`, arms that bend, hands.
+- `scene.js`: street with lamps that throw shadows, wet stones that mirror, soft corner shadows, film grain. Drawn at 810 wide and made bigger to 1080. About 1.1 seconds a frame with three running together.
