@@ -7,8 +7,12 @@
  "y": "Posting In Deep Trouble, 5 a day",
  "needs": [
   [
-   "Should new videos be in 3D?",
-   "Watch the 8-second street test in the chat. Say both channels, just In Deep Trouble, or neither."
+   "Make the first full 3D video?",
+   "You liked the street test. Say go and Claude G makes one full In Deep Trouble story in 3D for you to judge."
+  ],
+  [
+   "Add TikTok to your Buffer plan?",
+   "Optional. Then a whole day of TikToks can be lined up in one go. Check the price in Buffer first."
   ],
   [
    "Upload the mug video to YouTube by hand",
