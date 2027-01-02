@@ -430,7 +430,7 @@ Facts to keep to on 13 January:
 - [x] Smiling might lift your mood, slightly | facial feedback (M) | puppet strings on his cheeks
 - [x] Red drink tastes sweeter | colour and flavour | paint tips into a glass
 - [x] Crunchier sound, fresher crisp | sonic chip effect | headphones on a crisp
-- [ ] You feel watched, but are you? | gaze detection (M) | paintings blink
+- [x] You feel watched, but are you? | gaze detection (M) | paintings blink
 
 ## 6. Time is weird
 - [ ] Years go faster as you age | time perception (M) | birthday cakes on a speeding belt
