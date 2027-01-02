@@ -403,7 +403,7 @@ Facts to keep to on 13 January:
 - [x] Losing £10 hurts more than finding it feels good | loss aversion | lopsided seesaw
 - [x] You love it because you built it | IKEA effect | hugs a wobbly chair
 - [x] It's worth more once it's yours | endowment effect | mug grows a crown when he holds it
-- [ ] Too many options, no choice | choice overload (M) | wall of jam closes in
+- [x] Too many options, no choice | choice overload (M) | wall of jam closes in
 - [ ] You think it won't take long | planning fallacy | calendar pages bury him
 - [x] A coin doesn't remember | gambler's fallacy | coin shrugs
 - [ ] Why you picked the easy default | default effect | conveyor belt carries him along

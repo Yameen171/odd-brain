@@ -10,3 +10,5 @@ Sources:
 - https://insight.kellogg.northwestern.edu/article/what-predicts-consumer-choice-overload
 
 Sound effects: yes. Checked 30 December: frames, words, sound.
+
+Posted: 2 January 2027, 12:48 UK. https://www.tiktok.com/@odddbrain/video/7726191429558553889
