@@ -6,6 +6,7 @@ import {SamefaceComposition} from "./Sameface";
 import {BrollyComposition} from "./Brolly";
 import {DeadpillowComposition} from "./Deadpillow";
 import {GreenlightComposition} from "./Greenlight";
+import {RingComposition} from "./Ring";
 import {DeepBalloonComposition} from "./deep/Balloon";
 import {DeepNightComposition} from "./deep/Night";
 import {DeepQuestionComposition} from "./deep/Question";
@@ -394,6 +395,7 @@ export const RemotionRoot: React.FC = () => (
     <BrollyComposition />
     <DeadpillowComposition />
     <GreenlightComposition />
+    <RingComposition />
     <DeepBalloonComposition />
     <DeepRipperComposition />
     <DeepScareComposition />
