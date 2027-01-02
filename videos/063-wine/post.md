@@ -10,3 +10,5 @@ Sources:
 Sound effects: yes. Checked 30 December: frames, words, sound.
 
 Voice put right on 31 December: one word was said wrong (tools/resay.py), picture unchanged.
+
+Posted: 2 January 2027, 11:12 UK. https://www.tiktok.com/@odddbrain/video/7726166703117208865
