@@ -97,6 +97,7 @@ Same mix: 10 LONG, 5 short, 5 of each style. New Year topics first and last. Eve
 15. LONG: Make a plan with "if" [character] | "Your New Year plan's missing one word."
 
 ## Running order: 2 January
+The owner posts the ring video (907, TikTok Shop) by hand. Once it is on the account it counts as one of the 15: leave out number 14 (074-halo) and use that one on 15 January. If it does not go up by 20:00, post 074 as normal.
 Same mix: 10 LONG, 5 short, 5 of each style. Every one opens with a choice or something to try.
 1. LONG: Lost people really walk in circles [cinematic] | "Can you walk in a straight line?"
 2. LONG: 15 minutes alone, or an electric shock [character] | "Pick one."
